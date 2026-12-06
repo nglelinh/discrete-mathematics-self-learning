@@ -29,7 +29,7 @@ HikariPool-1 - Connection is not available, request timed out after 30000ms
 
 Một nghịch lý xuất hiện khiến Dũng dừng tay trước khi tăng thêm cấu hình: pool **lớn hơn** → DB **chậm hơn** → yêu cầu **chờ lâu hơn** → lỗi timeout **nhiều hơn**. Dù khách hàng doanh nghiệp đang chờ buổi demo và CTO vẫn cho rằng “nhiều kết nối hơn sẽ an toàn hơn”, số liệu thực tế lại chỉ ra điều ngược lại.
 
-Brett Wooldridge, tác giả **HikariCP**, đã tổng hợp trong bài viết [About Pool Sizing](https://github.com/brettwooldridge/HikariCP/wiki/About-Pool-Sizing) dựa trên lý thuyết hàng đợi và các bài đo hiệu năng PostgreSQL: pool quá lớn làm giảm thông lượng (throughput) vì chi phí chuyển ngữ cảnh (context switch) và tranh chấp khóa (lock contention). Thay vì ước lượng theo cảm tính, câu trả lời nằm ở **Little's Law** và công thức định cỡ kết nối dựa trên năng lực phần cứng.
+Brett Wooldridge, tác giả **HikariCP**, đã tổng hợp trong bài viết About Pool Sizing dựa trên lý thuyết hàng đợi và các bài đo hiệu năng PostgreSQL: pool quá lớn làm giảm thông lượng (throughput) vì chi phí chuyển ngữ cảnh (context switch) và tranh chấp khóa (lock contention). Thay vì ước lượng theo cảm tính, câu trả lời nằm ở **Little's Law** và công thức định cỡ kết nối dựa trên năng lực phần cứng.
 
 <figure class="image" style="align: center;">
 <p align="center">
@@ -154,7 +154,7 @@ Trong kênh xử lý sự cố chiều thứ Sáu, Dũng đề xuất cấu hìn
 
 Dũng ghi ba ý chính vào tài liệu vận hành (runbook): **người dùng đồng thời** đếm người, **$$\lambda$$** đếm truy vấn/giây, còn **pool** đếm kết nối DB đang bận — ba đại lượng hoàn toàn khác nhau. Pool lớn hơn không phải lúc nào cũng nhanh hơn; vượt ngưỡng phần cứng sẽ khiến cơ sở dữ liệu chậm đi rõ rệt do tranh chấp tài nguyên.
 
-**Đọc thêm**: [HikariCP — About Pool Sizing](https://github.com/brettwooldridge/HikariCP/wiki/About-Pool-Sizing) · [PostgreSQL Wiki — Number of connections](https://wiki.postgresql.org/wiki/Number_Of_Database_Connections)
+**Đọc thêm**: HikariCP — About Pool Sizing · [PostgreSQL Wiki — Number of connections](https://wiki.postgresql.org/wiki/Number_Of_Database_Connections)
 
 ---
 

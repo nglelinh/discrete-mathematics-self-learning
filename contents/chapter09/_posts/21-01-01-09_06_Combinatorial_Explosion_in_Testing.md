@@ -120,7 +120,7 @@ Hương gửi PM bảng 15 ca kiểm thử do PICT sinh kèm ghi chú rõ ràng:
 
 Bùng nổ tổ hợp là nguyên nhân thực tế gây trễ lịch phát hành hoặc sót lỗi khi số tham số tăng nhanh hơn thời gian kiểm thử. Pairwise không phải cách cắt giảm tùy tiện mà là **phương pháp đếm có hệ thống**, giúp nhóm kiểm soát rõ phạm vi bao phủ và mức rủi ro chấp nhận được.
 
-**Đọc thêm:** [testRigor — Combinatorial Testing](https://testrigor.com/blog/what-is-combinatorial-testing/) · [Optivem — Combinatorial Explosion](https://journal.optivem.com/p/combinatorial-explosion) · [Microsoft PICT](https://github.com/microsoft/pict)
+**Đọc thêm:** [testRigor — Combinatorial Testing](https://testrigor.com/blog/what-is-combinatorial-testing/) · [Optivem — Combinatorial Explosion](https://journal.optivem.com/p/combinatorial-explosion) · Microsoft PICT
 
 ---
 

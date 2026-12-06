@@ -204,7 +204,7 @@ Bài `09_03` phân tích bù hai và Year 2038 ở mức biểu diễn số họ
 
 **Đọc thêm:** [Ben Eater — 8-bit computer](https://eater.net/8bit/) · [Video series — từ transistor đến CPU](https://www.youtube.com/playlist?list=PLowKtXNTBypGqPEN6Wkuy-gv1SFmc-KH8)
 
-Bài tiếp theo rời khỏi tầng silicon để chuyển sang **bài toán hàng đợi trên máy chủ**: wiki [HikariCP](https://github.com/brettwooldridge/HikariCP/wiki/About-Pool-Sizing) của Brett Wooldridge — vì sao “một triệu người dùng trực tuyến” không tương đương “một triệu kết nối PostgreSQL”, và vì sao cấu hình connection pool quá lớn lại khiến cơ sở dữ liệu **chậm đi**.
+Bài tiếp theo rời khỏi tầng silicon để chuyển sang **bài toán hàng đợi trên máy chủ**: wiki HikariCP của Brett Wooldridge — vì sao “một triệu người dùng trực tuyến” không tương đương “một triệu kết nối PostgreSQL”, và vì sao cấu hình connection pool quá lớn lại khiến cơ sở dữ liệu **chậm đi**.
 
 ## Video tham khảo
 
