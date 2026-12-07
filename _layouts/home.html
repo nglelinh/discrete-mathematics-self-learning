@@ -32,11 +32,6 @@ layout: default
             {% if ch.summary %}
               <p class="textbook-toc-excerpt">{{ ch.summary | truncate: 200 }}</p>
             {% endif %}
-            {% if ch.empty %}
-              <span class="textbook-toc-badge optional">Đang cập nhật</span>
-            {% else %}
-              <span class="textbook-toc-badge required">Có bài học</span>
-            {% endif %}
           </div>
         </li>
         {% endif %}

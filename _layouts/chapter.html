@@ -47,9 +47,6 @@ layout: default
             {% if toc_excerpt != "" %}
               <p class="textbook-toc-excerpt">{{ toc_excerpt | truncate: 160 }}</p>
             {% endif %}
-            <span class="textbook-toc-badge {% if post.required %}required{% else %}optional{% endif %}">
-              {% if post.required %}Bắt buộc{% else %}Tùy chọn{% endif %}
-            </span>
           </div>
         </li>
         {% endif %}
