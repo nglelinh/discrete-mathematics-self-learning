@@ -359,7 +359,6 @@ I need to insert this in a good place in the instructions.
 
 ---
 
-**Liên hệ**: nglelinh@gmail.com  
 **Nguồn nội dung**: `contents/` + `material/`
 
 Chúc giảng dạy hiệu quả!

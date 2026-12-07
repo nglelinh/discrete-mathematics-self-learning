@@ -3,7 +3,6 @@
 
 **Tổng số tiết**: ~39 tiết × 45 phút *(tiết học có nội dung)*  
 **Phiên bản**: 2026.5 (rút gọn sau Boolean; bỏ tiết 36–44 cũ)  
-**Giảng viên**: Nguyễn Lê Linh
 
 ---
 

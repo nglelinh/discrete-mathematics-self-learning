@@ -150,4 +150,3 @@ analyzeRelation(setA, relation);
 
 **Tổng cộng**: 2,500+ commits, 15,000+ dòng code, 6 tháng phát triển
 
-*Cập nhật bởi: Nguyễn Lê Linh - nglelinh@gmail.com*

@@ -1,11 +1,5 @@
 ## Authors and Contributors
 
-### Course Instructor
-**Nguyen Le Linh**<br>
-Instructor for Discrete Mathematics for Computer Science, responsible for adapting and extending course materials with practical examples and exercises for computer science students.
-
----
-
 ### Original Authors - "Convex Optimization for All" Project https://github.com/convex-optimization-for-all/convex-optimization-for-all.github.io
 
 **Jinwoo Park** (www.jwpark.co.kr@gmail.com)<br>

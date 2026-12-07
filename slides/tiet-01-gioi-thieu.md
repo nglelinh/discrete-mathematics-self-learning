@@ -11,8 +11,6 @@ enableTimeBar: true
 
 **Tiết 1** (45 phút)
 
-Nguyễn Lê Linh
-
 ---
 
 ## Làm quen
@@ -244,7 +242,6 @@ Toán rời rạc cung cấp các công cụ toán học để:
 - Bài giảng tương tác
 - Công cụ: bảng chân trị, đồ thị, đếm...
 - Bài tập có đáp án
-- Liên hệ: **nglelinh@gmail.com**
 
 ---
 

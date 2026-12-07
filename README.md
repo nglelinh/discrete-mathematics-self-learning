@@ -97,8 +97,6 @@ Sau khi hoàn thành khóa học, sinh viên sẽ có khả năng:
 
 ## Thông tin liên hệ
 
-**Giảng viên**: Nguyễn Lê Linh  
-**Email**: nglelinh@gmail.com  
 
 ## Giấy phép và Bản quyền
 

@@ -3,7 +3,6 @@ layout: post
 title: contents
 chapter: home
 order: 1
-owner: nglelinh
 ---
 
 Khóa học toàn diện về toán rời rạc, bao gồm logic, lý thuyết tập hợp, đếm, lý thuyết đồ thị, và các ứng dụng trong khoa học máy tính.

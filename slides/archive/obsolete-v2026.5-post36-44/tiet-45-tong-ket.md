@@ -217,7 +217,6 @@ Giúp cải thiện khóa học lần sau:
 4. Slide vs `contents/` — bạn dùng nguồn nào nhiều hơn?
 5. Góp ý tự do
 
-**Liên hệ**: nglelinh@gmail.com
 
 ---
 
@@ -240,5 +239,3 @@ Giúp cải thiện khóa học lần sau:
 **Toán Rời Rạc cho Khoa học Máy tính**
 
 - 45 tiết nội dung · 6 phần · v2026.4
-- Giảng viên: **Nguyễn Lê Linh**
-- Email: nglelinh@gmail.com

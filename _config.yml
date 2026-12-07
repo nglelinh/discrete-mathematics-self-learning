@@ -33,10 +33,6 @@ t:
     switch_language: "Chuyển sang tiếng Anh"
     required: "Bắt buộc"
     optional: "Tùy chọn"
-# About/contact
-author:
-  name:              Nguyen Le Linh
-  email:             nglelinh@gmail.com
 
 # Gems
 plugins:
@@ -67,6 +63,8 @@ exclude:
   - tests
   - MEZON_LOGIN.md
   - "2026"
+  - README.md
+  - DEPLOYMENT.md
 
 # Login with Mezon (Cloudflare Pages Functions in functions/; see MEZON_LOGIN.md).
 # _config.cloudflare.yml turns it on for the Cloudflare build.

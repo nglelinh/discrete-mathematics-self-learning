@@ -3,7 +3,6 @@ layout: post
 title: introduction
 order: 3
 chapter: home
-owner: nglelinh
 ---
 
 # Chào mừng đến với khóa học Toán Rời Rạc

@@ -143,7 +143,6 @@ Khóa học **không** dành tiết riêng “luyện thi”.
 4. Slide vs website — bạn dùng nguồn nào nhiều hơn?
 5. Góp ý tự do
 
-**Email**: nglelinh@gmail.com
 
 ---
 
@@ -165,4 +164,3 @@ Khóa học **không** dành tiết riêng “luyện thi”.
 **Toán Rời Rạc cho Khoa học Máy tính**
 
 - ~39 tiết nội dung · v2026.5  
-- Giảng viên: **Nguyễn Lê Linh**
