@@ -1,0 +1,134 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.022
+Ma trận đường chéo thì dễ.
+
+2
+00:00:02.022 --> 00:00:10.108
+D bằng đường chéo năm, hai kéo trục x gấp năm, trục y gấp hai, và D mũ một trăm chỉ là luỹ thừa từng số.
+
+3
+00:00:10.108 --> 00:00:17.494
+Ma trận thường thì rối: A bằng bốn, một; hai, ba làm lưới xiên và lệch, khó đoán A mũ một trăm.
+
+4
+00:00:17.494 --> 00:00:21.615
+Câu hỏi: có hệ trục nào khiến A đơn giản như D không?
+
+5
+00:00:23.100 --> 00:00:25.987
+Tìm vectơ v mà A v cùng phương với v.
+
+6
+00:00:25.987 --> 00:00:30.279
+A v một bằng năm lần v một, A v hai bằng hai lần v hai.
+
+7
+00:00:30.279 --> 00:00:33.869
+Trị riêng năm và hai, hai vectơ riêng độc lập.
+
+8
+00:00:36.000 --> 00:00:40.585
+Các đường song song với v một và v hai làm thành lưới xiên.
+
+9
+00:00:40.585 --> 00:00:45.481
+Áp dụng A, mỗi ô bị kéo dọc v một gấp năm và dọc v hai gấp hai.
+
+10
+00:00:45.481 --> 00:00:51.154
+Trong toạ độ này A chính là đường chéo năm, hai: A bằng P D P nghịch đảo.
+
+11
+00:00:56.200 --> 00:00:57.443
+Lặp x thành A x.
+
+12
+00:00:57.443 --> 00:01:03.659
+Điểm đầu x không bằng một, không, bằng hai phần ba v một cộng một phần ba v hai.
+
+13
+00:01:03.659 --> 00:01:11.585
+Phần v một tăng nhanh hơn nhiều, nên hướng của mũi tên vàng dần tới bốn mươi lăm độ, đúng hướng v một.
+
+14
+00:01:16.900 --> 00:01:22.107
+Đổi sang toạ độ riêng y bằng P nghịch đảo x thì hai dãy số độc lập.
+
+15
+00:01:22.107 --> 00:01:27.314
+Trên thang logarit, y một tăng gấp năm mỗi bước, y hai chỉ gấp hai.
+
+16
+00:01:27.314 --> 00:01:31.977
+Hai biến không ảnh hưởng nhau, mỗi biến là một dãy nhân đều.
+
+17
+00:01:34.600 --> 00:01:40.522
+Đếm hướng riêng bằng cách quay vectơ u nửa vòng và vẽ sin góc giữa u và A u.
+
+18
+00:01:40.522 --> 00:01:43.483
+Mỗi lần chạm không là một hướng riêng.
+
+19
+00:01:43.483 --> 00:01:47.612
+Với A có hai lần chạm không: hai hướng riêng độc lập.
+
+20
+00:01:47.612 --> 00:01:55.404
+Phép trượt hai, một; không, hai chỉ chạm một lần, thiếu hướng riêng thứ hai nên không chéo hoá được.
+
+21
+00:01:55.404 --> 00:02:00.780
+Phép quay chín mươi độ không bao giờ chạm, không có hướng riêng thực.
+
+22
+00:02:00.780 --> 00:02:04.754
+Cần đủ n vectơ riêng độc lập thì mới chéo hoá được.
+
+23
+00:02:06.900 --> 00:02:12.550
+Ma trận ba nhân ba toàn hai và một có trị riêng một bội hai, bốn bội một.
+
+24
+00:02:12.550 --> 00:02:19.285
+Mặt phẳng riêng hai chiều và đường một, một, một cho ba vectơ riêng: vẫn chéo hoá được.
+
+25
+00:02:20.000 --> 00:02:23.889
+Ứng dụng: hệ phương trình vi phân x phẩy bằng A x.
+
+26
+00:02:23.889 --> 00:02:25.990
+Hai phương trình dính nhau.
+
+27
+00:02:25.990 --> 00:02:35.714
+Đổi sang toạ độ riêng thì y một phẩy bằng năm y một, y hai phẩy bằng hai y hai: tách rời, nghiệm là e mũ năm t và e mũ hai t.
+
+28
+00:02:35.714 --> 00:02:42.170
+Vòng tròn điểm đầu bị kéo thành elip, quỹ đạo uốn dần rồi chạy song song với v một.
+
+29
+00:02:42.170 --> 00:02:47.615
+Giải hệ dính nhau khó, giải hệ tách rời dễ: cùng một ý tưởng chéo hoá.
+
+30
+00:02:49.400 --> 00:02:54.654
+Câu đố: P gồm một, một; một, hai và D bằng đường chéo hai, trừ một.
+
+31
+00:02:54.654 --> 00:02:56.928
+Tính A bằng P D P nghịch đảo.
+
+32
+00:02:56.928 --> 00:03:00.379
+Giá trị định thức và vết của A là bao nhiêu?
+
+33
+00:03:00.379 --> 00:03:01.477
+Bình luận nhé.
+

@@ -1,0 +1,138 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.327
+Bốn điểm dữ liệu.
+
+2
+00:00:01.327 --> 00:00:05.385
+Nếu chỉ giữ một số cho mỗi điểm, nên chọn hướng nào?
+
+3
+00:00:07.000 --> 00:00:10.846
+Trừ trung bình một, một để đưa tâm dữ liệu về gốc.
+
+4
+00:00:16.600 --> 00:00:20.111
+Quay một trục thử và chiếu các điểm lên trục.
+
+5
+00:00:20.111 --> 00:00:23.701
+Đo độ trải của các hình chiếu bằng phương sai.
+
+6
+00:00:23.701 --> 00:00:27.446
+Đồ thị bên dưới vẽ phương sai theo góc của trục.
+
+7
+00:00:41.000 --> 00:00:45.659
+Lớn nhất bằng sáu ở bốn mươi lăm độ: thành phần chính v một.
+
+8
+00:00:45.659 --> 00:00:49.154
+Nó giải thích chín mươi phần trăm phương sai.
+
+9
+00:00:50.400 --> 00:00:54.526
+Giữ một số cho mỗi điểm: toạ độ hình chiếu lên v một.
+
+10
+00:00:54.526 --> 00:00:58.263
+Điểm số là ba, ba, trừ ba, trừ ba, chia căn hai.
+
+11
+00:00:58.263 --> 00:01:03.323
+Đường này cũng là đường khớp tốt nhất theo khoảng cách vuông góc.
+
+12
+00:01:03.800 --> 00:01:09.230
+Tóm lại: trừ trung bình, lập hiệp phương sai C, lấy vectơ riêng của C.
+
+13
+00:01:09.230 --> 00:01:13.031
+Thành phần chính là hướng có phương sai lớn nhất.
+
+14
+00:01:15.000 --> 00:01:16.335
+Tính C từng bước.
+
+15
+00:01:16.335 --> 00:01:18.456
+Bốn điểm đã trừ trung bình.
+
+16
+00:01:18.456 --> 00:01:23.640
+Tổng x bình phương là mười, y bình phương là mười, tích xy là tám.
+
+17
+00:01:23.640 --> 00:01:24.582
+Chia cho ba.
+
+18
+00:01:24.582 --> 00:01:29.923
+Trị riêng là sáu và hai phần ba: trục chính giữ chín mươi phần trăm.
+
+19
+00:01:38.300 --> 00:01:40.103
+Một trăm sáu mươi điểm.
+
+20
+00:01:40.103 --> 00:01:43.710
+Quay trục thử và đo phương sai của hình chiếu.
+
+21
+00:01:43.710 --> 00:01:45.513
+Lớn nhất ở hướng v một.
+
+22
+00:01:45.513 --> 00:01:50.531
+Elip hiệp phương sai có nửa trục căn lambda theo hai trục chính.
+
+23
+00:01:57.200 --> 00:02:02.776
+Nén hai chiều về một: chiếu mỗi điểm lên v một, mỗi điểm chỉ còn một số.
+
+24
+00:02:02.776 --> 00:02:08.508
+Sai số bình phương trung bình đúng bằng lambda hai, phần phương sai bị bỏ.
+
+25
+00:02:09.200 --> 00:02:13.254
+Ba chiều: một trăm hai mươi điểm như chiếc bánh dẹt.
+
+26
+00:02:13.254 --> 00:02:15.982
+Ba thành phần chính; v ba rất ngắn.
+
+27
+00:02:15.982 --> 00:02:20.815
+Giữ v một và v hai, nén ba số còn hai mà gần như không mất gì.
+
+28
+00:02:33.300 --> 00:02:35.331
+Quay lại bốn điểm ban đầu.
+
+29
+00:02:35.331 --> 00:02:39.862
+Mỗi điểm chỉ giữ một số z, rồi dựng lại bằng z nhân v một.
+
+30
+00:02:39.862 --> 00:02:43.612
+Mỗi sai số có bình phương độ dài không phẩy năm.
+
+31
+00:02:43.612 --> 00:02:48.300
+Tổng là hai, chia ba được hai phần ba, đúng bằng lambda hai.
+
+32
+00:02:49.200 --> 00:02:55.135
+Câu đố: ba điểm đã trừ trung bình, không, trừ một; trừ một, không; một, một.
+
+33
+00:02:55.135 --> 00:02:58.337
+Thành phần chính thứ nhất theo hướng nào?
+
+34
+00:02:58.337 --> 00:02:59.431
+Bình luận nhé.
+

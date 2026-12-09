@@ -1,0 +1,102 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.282
+Ma trận A bằng ba, không, bốn, năm biến đường tròn đơn vị thành một elip nghiêng.
+
+2
+00:00:06.282 --> 00:00:09.385
+Làm sao tách nó thành các bước đơn giản?
+
+3
+00:00:10.600 --> 00:00:14.908
+Hai hướng vuông góc có ảnh cũng vuông góc: v một, v hai.
+
+4
+00:00:16.600 --> 00:00:22.985
+Bước một: V chuyển vị quay âm bốn mươi lăm độ, đưa v một, v hai về hai trục toạ độ.
+
+5
+00:00:25.700 --> 00:00:32.069
+Bước hai: xích ma co giãn dọc hai trục, hệ số khoảng sáu phẩy bảy và hai phẩy hai.
+
+6
+00:00:32.069 --> 00:00:33.700
+Hình tròn thành elip.
+
+7
+00:00:35.800 --> 00:00:41.954
+Bước ba: U quay khoảng bảy mươi hai độ, đưa hai trục elip về hướng u một, u hai.
+
+8
+00:00:45.900 --> 00:00:50.156
+Xem lại ba bước: quay ngược về hình tròn, rồi tiến lại.
+
+9
+00:00:50.156 --> 00:00:58.900
+Lưu ý: U, V chuyển vị trong bài học là phép phản xạ; ở đây đổi dấu một cột để thành phép quay, ảnh cuối như nhau.
+
+10
+00:01:02.500 --> 00:01:05.922
+Tóm lại: nửa trục elip là các giá trị kỳ dị.
+
+11
+00:01:05.922 --> 00:01:09.500
+Hai cơ sở trực chuẩn: v ở đầu vào, u ở đầu ra.
+
+12
+00:01:13.700 --> 00:01:16.570
+Quét vectơ đơn vị x quanh đường tròn.
+
+13
+00:01:16.570 --> 00:01:22.777
+Độ dài A x lớn nhất bằng xích ma một ở v một, nhỏ nhất bằng xích ma hai ở v hai.
+
+14
+00:01:36.900 --> 00:01:42.347
+Tính xích ma: A chuyển vị A bằng hai lăm, hai mươi; hai mươi, hai lăm.
+
+15
+00:01:42.347 --> 00:01:47.248
+Trị riêng bốn lăm và năm, nên xích ma là ba căn năm và căn năm.
+
+16
+00:01:47.248 --> 00:01:50.438
+Định thức mười lăm bằng tích hai xích ma.
+
+17
+00:02:01.300 --> 00:02:03.720
+A là tổng hai ma trận hạng một.
+
+18
+00:02:03.720 --> 00:02:07.779
+Cho xích ma hai về không: elip dẹt thành đoạn thẳng.
+
+19
+00:02:07.779 --> 00:02:11.838
+Đó là xấp xỉ hạng một tốt nhất, ý tưởng của nén ảnh.
+
+20
+00:02:23.900 --> 00:02:27.255
+Ví dụ hai: phép trượt một, một; không, một.
+
+21
+00:02:27.255 --> 00:02:29.440
+Cũng là quay, co giãn, quay.
+
+22
+00:02:29.440 --> 00:02:34.746
+Hai giá trị kỳ dị là tỉ lệ vàng và nghịch đảo của nó, tích bằng một.
+
+23
+00:02:51.600 --> 00:02:54.805
+Câu đố: A bằng không, hai, trừ ba, không.
+
+24
+00:02:54.805 --> 00:03:00.198
+Các giá trị kỳ dị bằng bao nhiêu, và ảnh của đường tròn đơn vị là gì?
+
+25
+00:03:00.198 --> 00:03:01.292
+Bình luận nhé.
+

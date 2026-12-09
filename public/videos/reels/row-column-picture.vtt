@@ -1,0 +1,150 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.963
+Hai phương trình, hai ẩn.
+
+2
+00:00:01.963 --> 00:00:03.769
+Tìm x và y thoả cả hai.
+
+3
+00:00:05.200 --> 00:00:09.200
+Cách nhìn hàng: mỗi phương trình là một đường thẳng.
+
+4
+00:00:09.800 --> 00:00:13.300
+Và đây là x cộng y bằng năm.
+
+5
+00:00:13.800 --> 00:00:17.138
+Đi dọc đường thứ nhất và theo dõi x cộng y.
+
+6
+00:00:17.138 --> 00:00:22.185
+Khi nó chạm đúng năm, ta đứng ở giao điểm: x bằng hai, y bằng ba.
+
+7
+00:00:28.000 --> 00:00:31.550
+Cách nhìn thứ hai: theo cột, vế phải là điểm b.
+
+8
+00:00:31.700 --> 00:00:36.041
+Lấy hai lần cột một, cộng ba lần cột hai, ta tới đúng b.
+
+9
+00:00:36.041 --> 00:00:41.777
+Cùng một nghiệm, nhưng giờ là toạ độ của b trong lưới do hai cột dựng nên.
+
+10
+00:00:44.800 --> 00:00:49.646
+Cho b chạy đi đâu cũng được, ta luôn tìm được x và y tương ứng.
+
+11
+00:00:59.400 --> 00:01:04.520
+Nhưng nếu đường thứ hai quay dần cho song song với đường thứ nhất?
+
+12
+00:01:04.520 --> 00:01:08.631
+Giao điểm chạy ra xa mãi, rồi biến mất: hệ vô nghiệm.
+
+13
+00:01:15.500 --> 00:01:18.916
+Theo cách nhìn cột, hai cột giờ cùng phương.
+
+14
+00:01:18.916 --> 00:01:23.962
+Mọi tổ hợp chỉ nằm trên một đường thẳng, không bao giờ với tới b.
+
+15
+00:01:24.300 --> 00:01:28.263
+Hai cách nhìn của cùng một phương trình A x bằng b.
+
+16
+00:01:28.263 --> 00:01:31.915
+Khi định thức bằng không, cả hai cùng suy biến.
+
+17
+00:01:33.900 --> 00:01:35.852
+Khử Gauss nhìn theo hàng.
+
+18
+00:01:35.852 --> 00:01:43.816
+Lấy hàng hai trừ một nửa hàng một: x biến mất, đường hai quay quanh nghiệm thành nằm ngang, y bằng ba.
+
+19
+00:01:43.816 --> 00:01:47.720
+Thế ngược, đường một thành thẳng đứng, x bằng hai.
+
+20
+00:01:47.720 --> 00:01:49.515
+Giao điểm không hề dời.
+
+21
+00:01:50.600 --> 00:01:52.786
+Cùng phép khử nhìn theo cột.
+
+22
+00:01:52.786 --> 00:01:57.548
+Hai cột và vế phải đổi, nhưng hệ số hai và ba vẫn giữ nguyên.
+
+23
+00:01:57.548 --> 00:02:01.062
+Sau khử, thành phần thứ hai chỉ còn một ẩn y.
+
+24
+00:02:03.000 --> 00:02:04.066
+Quy tắc Cramer.
+
+25
+00:02:04.066 --> 00:02:08.401
+Hai cột dựng hình bình hành diện tích ba, chính là định thức.
+
+26
+00:02:08.401 --> 00:02:12.026
+Thay cột một bằng b, diện tích sáu, nên x bằng hai.
+
+27
+00:02:12.026 --> 00:02:15.650
+Thay cột hai bằng b, diện tích chín, nên y bằng ba.
+
+28
+00:02:15.800 --> 00:02:17.753
+Thêm phương trình thứ ba.
+
+29
+00:02:17.753 --> 00:02:21.892
+Nếu đường thứ ba đi qua hai, ba thì hệ vẫn có nghiệm.
+
+30
+00:02:21.892 --> 00:02:26.813
+Đổi vế phải, ba đường tạo thành tam giác, không còn điểm chung.
+
+31
+00:02:26.813 --> 00:02:30.250
+Theo cột, b nằm ngoài mặt phẳng của hai cột.
+
+32
+00:02:30.400 --> 00:02:33.890
+Cách nhìn thứ ba: x bằng A nghịch đảo nhân b.
+
+33
+00:02:33.890 --> 00:02:38.154
+A nghịch đảo là một phần ba của một, một; trừ một, hai.
+
+34
+00:02:38.154 --> 00:02:40.869
+Điểm một, năm chạy về đúng hai, ba.
+
+35
+00:02:40.869 --> 00:02:43.350
+Chỉ có khi định thức khác không.
+
+36
+00:02:43.500 --> 00:02:47.698
+Câu đố: x cộng hai y bằng ba, hai x cộng bốn y bằng k.
+
+37
+00:02:47.698 --> 00:02:50.808
+k bằng bao nhiêu thì hệ có vô số nghiệm?
+

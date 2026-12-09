@@ -1,0 +1,90 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.750
+Vectơ trong không gian n chiều: cầu nối giữa hình học trực quan và dữ liệu số hiện đại.
+
+2
+00:00:04.900 --> 00:00:09.054
+Phần một: hai cách nhìn bổ sung cho nhau về một vectơ.
+
+3
+00:00:12.600 --> 00:00:21.850
+Góc nhìn vật lý và hình học xem vectơ là một mũi tên có độ dài và hướng, giúp ta vẽ hình dung ngay trong không gian hai hoặc ba chiều.
+
+4
+00:00:22.000 --> 00:00:31.250
+Góc nhìn khoa học dữ liệu xem vectơ là một danh sách n con số, chẳng hạn tọa độ, điểm ảnh, hay đặc trưng của một văn bản.
+
+5
+00:00:31.400 --> 00:00:39.246
+Hai phép toán nền tảng nhất của không gian vectơ chỉ gồm cộng hai vectơ và nhân vectơ với một số thực.
+
+6
+00:00:41.600 --> 00:00:46.985
+Phần hai: quan sát phép cộng vectơ và co giãn vô hướng trên mặt phẳng.
+
+7
+00:00:48.100 --> 00:00:51.850
+Ta có vectơ u bằng hai, một và vectơ v bằng một, hai xuất phát từ gốc tọa độ.
+
+8
+00:00:52.000 --> 00:00:58.385
+Theo quy tắc hình bình hành, nối tiếp u và v ta thu được tổng u cộng v bằng ba, ba.
+
+9
+00:00:59.600 --> 00:01:02.555
+Bây giờ giữ nguyên hướng u và nhân với vô hướng c.
+
+10
+00:01:02.555 --> 00:01:05.450
+Khi c tăng lên hai, vectơ dài gấp đôi cùng chiều.
+
+11
+00:01:05.600 --> 00:01:14.215
+Khi c âm, bằng trừ một phẩy năm, vectơ lập tức đảo ngược chiều một trăm tám mươi độ và giãn ra một phẩy năm lần.
+
+12
+00:01:16.400 --> 00:01:21.938
+Phần ba: tự tay tính tổ hợp tuyến tính w bằng hai u trừ ba v trong R ba.
+
+13
+00:01:23.600 --> 00:01:27.677
+Bước một, nhân từng tọa độ của u với hai và v với ba.
+
+14
+00:01:33.000 --> 00:01:39.308
+Bước hai, trừ từng thành phần tương ứng để ra kết quả một, trừ mười một, mười bốn.
+
+15
+00:01:42.400 --> 00:01:52.169
+Bước ba, công thức trung điểm không phẩy năm A cộng không phẩy năm B chính là một tổ hợp lồi kinh điển, giống hệt cách pha màu.
+
+16
+00:01:52.600 --> 00:01:57.523
+Phần bốn: ứng dụng thực tế khi ảnh màu và ngôn ngữ đều là vectơ.
+
+17
+00:01:59.800 --> 00:02:08.569
+Một điểm ảnh RGB là vectơ ba chiều: đỏ cộng xanh lục ra vàng, còn làm mờ ảnh chỉ là nhân vectơ với không phẩy năm.
+
+18
+00:02:09.200 --> 00:02:18.450
+Trong xử lý ngôn ngữ, mỗi từ là một vectơ hàng trăm chiều, cho phép ta lấy vua trừ đàn ông cộng phụ nữ ra gần đúng nữ hoàng.
+
+19
+00:02:18.600 --> 00:02:27.677
+Tám tiên đề đại số như giao hoán, kết hợp, phân phối đảm bảo mọi phép rút gọn biểu thức vectơ hoạt động y hệt số thực.
+
+20
+00:02:28.800 --> 00:02:32.300
+Phần năm: câu hỏi tự kiểm nhanh.
+
+21
+00:02:35.500 --> 00:02:42.731
+Trong mặt phẳng, nếu u và v cùng xuất phát từ gốc O, thì vectơ hiệu v trừ u đi từ đâu tới đâu?
+
+22
+00:02:47.400 --> 00:02:55.015
+Đáp án là đi từ đầu mút u tới đầu mút v, vì đi theo u rồi cộng thêm v trừ u sẽ chạm đúng đầu mút v.
+

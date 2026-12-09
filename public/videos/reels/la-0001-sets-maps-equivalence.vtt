@@ -1,0 +1,110 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.750
+Chào mừng bạn đến với bài học về ánh xạ và lớp tương đương.
+
+2
+00:00:04.900 --> 00:00:08.280
+Phần một: ngôn ngữ chung của đại số tuyến tính.
+
+3
+00:00:08.280 --> 00:00:12.450
+Ma trận thực chất là một ánh xạ giữa hai không gian vectơ.
+
+4
+00:00:12.600 --> 00:00:15.771
+Đầu tiên là đơn ánh, hay còn gọi là một đối một.
+
+5
+00:00:15.771 --> 00:00:21.850
+Hai đầu vào khác nhau luôn cho hai đầu ra khác nhau, nên hệ A x bằng b có tối đa một nghiệm.
+
+6
+00:00:22.000 --> 00:00:23.492
+Thứ hai là toàn ánh.
+
+7
+00:00:23.492 --> 00:00:31.250
+Mọi điểm ở tập đích đều có ít nhất một đầu vào bắn trúng, tức là hệ A x bằng b luôn có nghiệm với mọi b.
+
+8
+00:00:31.400 --> 00:00:34.519
+Thứ ba là song ánh, vừa đơn ánh vừa toàn ánh.
+
+9
+00:00:34.519 --> 00:00:41.450
+Chỉ khi là song ánh, ta mới có ánh xạ ngược f mũ trừ một, tương ứng ma trận khả nghịch A mũ trừ một.
+
+10
+00:00:41.600 --> 00:00:47.446
+Phần hai: quan sát trực quan các mũi tên bắn từ tập nguồn X sang tập đích Y.
+
+11
+00:00:48.300 --> 00:00:56.223
+Trường hợp đầu, có hai phần tử ở X cùng trỏ vào một điểm, nên không phải đơn ánh, cũng không phủ hết Y.
+
+12
+00:00:56.600 --> 00:01:04.150
+Tiếp theo là đơn ánh: mỗi mũi tên đi tới một đích riêng biệt, nhưng vẫn còn một điểm ở Y bị bỏ trống nên chưa toàn ánh.
+
+13
+00:01:04.300 --> 00:01:10.531
+Còn đây là toàn ánh: mọi điểm ở Y đều được phủ kín, dù hai phần tử ở X trùng ảnh.
+
+14
+00:01:12.000 --> 00:01:16.114
+Cuối cùng là song ánh: ghép cặp một đối một hoàn hảo.
+
+15
+00:01:16.114 --> 00:01:20.615
+Đảo ngược chiều mọi mũi tên ta vẫn được một ánh xạ hợp lệ.
+
+16
+00:01:21.500 --> 00:01:28.550
+Phần ba: kiểm chứng bằng hàm số quen thuộc f x bằng x bình phương, chỉ cần đổi tập nguồn hoặc tập đích là tính chất thay đổi hẳn.
+
+17
+00:01:28.700 --> 00:01:37.950
+Từ R vào R: f trừ hai bằng f hai bằng bốn nên không đơn ánh, và không có số thực nào bình phương ra trừ một nên không toàn ánh.
+
+18
+00:01:38.100 --> 00:01:47.946
+Từ R vào đoạn không tới dương vô cùng: lúc này mọi y không âm đều có căn bậc hai, nên hàm đã là toàn ánh nhưng vẫn chưa đơn ánh.
+
+19
+00:01:48.100 --> 00:01:57.550
+Thu hẹp miền nguồn về không tới dương vô cùng: hàm vừa đơn ánh vừa toàn ánh, trở thành song ánh với ánh xạ ngược là căn bậc hai.
+
+20
+00:01:57.700 --> 00:02:03.546
+Phần bốn: quan hệ tương đương và phân hoạch tập hợp thành các ngăn rời nhau.
+
+21
+00:02:04.900 --> 00:02:11.515
+Một quan hệ tương đương cần ba tiên đề: phản xạ a tương đương a, đối xứng, và bắc cầu.
+
+22
+00:02:14.300 --> 00:02:23.550
+Ví dụ quen thuộc là đồng dư mô-đu-lô ba, chia toàn bộ số nguyên thành đúng ba lớp không giao nhau: dư không, dư một, và dư hai.
+
+23
+00:02:23.700 --> 00:02:33.750
+Trong đại số tuyến tính, hai ma trận đồng dạng B bằng P nghịch đảo A P thuộc cùng một lớp tương đương, nên chung định thức, vết và trị riêng.
+
+24
+00:02:33.900 --> 00:02:37.400
+Phần năm: câu hỏi tự kiểm nhanh.
+
+25
+00:02:40.600 --> 00:02:49.600
+Nếu một ánh xạ tuyến tính đi từ không gian ba chiều R ba xuống hai chiều R hai, liệu nó có thể là đơn ánh được không?
+
+26
+00:02:52.500 --> 00:02:54.049
+Đáp án là không thể.
+
+27
+00:02:54.049 --> 00:03:03.885
+Ép ba chiều xuống hai chiều buộc phải bóp dẹp ít nhất một chiều vào hạt nhân, nên vô số vectơ khác nhau cùng đi về vectơ không.
+

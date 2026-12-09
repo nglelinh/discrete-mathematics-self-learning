@@ -1,0 +1,114 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.356
+Bốn trang web và các liên kết.
+
+2
+00:00:02.356 --> 00:00:04.397
+Trang nào quan trọng nhất?
+
+3
+00:00:04.397 --> 00:00:07.538
+Đếm liên kết trỏ vào thì trang ba thắng.
+
+4
+00:00:09.100 --> 00:00:14.682
+Hình dung người lướt web: mỗi bước bấm một liên kết ra, chọn ngẫu nhiên.
+
+5
+00:00:14.682 --> 00:00:19.023
+Hạng của trang là tỷ lệ thời gian ở trang đó về lâu dài.
+
+6
+00:00:19.200 --> 00:00:24.585
+Ma trận liên kết M: mỗi cột chia đều cho các liên kết ra của trang đó.
+
+7
+00:00:25.600 --> 00:00:29.114
+Lặp r bằng G r, với alpha không phẩy tám lăm.
+
+8
+00:00:29.114 --> 00:00:31.847
+Bong bóng và cột co giãn theo hạng.
+
+9
+00:00:31.847 --> 00:00:35.908
+Sau vài bước: trang ba đứng đầu, trang một gần bằng.
+
+10
+00:00:43.600 --> 00:00:50.738
+Vì sao cần alpha: với xác suất một trừ alpha, người lướt thỉnh thoảng nhảy tới một trang bất kỳ.
+
+11
+00:00:50.738 --> 00:00:55.050
+Nhờ vậy trang bốn vẫn có hạng nhỏ, và kết quả là duy nhất.
+
+12
+00:00:55.200 --> 00:01:01.277
+Tóm lại: PageRank là phân phối dừng của ma trận Google, tính bằng lặp luỹ thừa.
+
+13
+00:01:06.400 --> 00:01:10.685
+Bảng các vòng lặp luỹ thừa từ r không bằng một phần tư.
+
+14
+00:01:10.685 --> 00:01:16.061
+Trang ba dao động rồi ổn định; trang bốn giữ không phẩy không ba tám.
+
+15
+00:01:16.061 --> 00:01:18.554
+Bốn đường cùng tiến về PageRank.
+
+16
+00:01:30.730 --> 00:01:33.457
+Vì sao trang một gần bằng trang ba?
+
+17
+00:01:33.457 --> 00:01:40.391
+Trang ba chỉ có một liên kết ra, trỏ tới trang một, nên dồn toàn bộ uy tín cho trang một.
+
+18
+00:01:40.391 --> 00:01:42.884
+Trang bốn không có liên kết vào.
+
+19
+00:01:53.030 --> 00:01:56.528
+Mô phỏng người lướt web bốn trăm bước theo G.
+
+20
+00:01:56.528 --> 00:02:00.415
+Tỷ lệ thời gian ở mỗi trang tiến về vạch PageRank.
+
+21
+00:02:15.130 --> 00:02:16.313
+Thay đổi alpha.
+
+22
+00:02:16.313 --> 00:02:19.310
+Alpha nhỏ thì các trang gần bằng nhau.
+
+23
+00:02:19.310 --> 00:02:22.623
+Alpha tiến tới một thì trang bốn về không.
+
+24
+00:02:22.623 --> 00:02:25.068
+Google chọn không phẩy tám lăm.
+
+25
+00:02:25.068 --> 00:02:27.592
+Chỉ cần nhân với ma trận thưa M.
+
+26
+00:02:48.030 --> 00:02:53.123
+Câu đố: nếu bỏ phần nhảy ngẫu nhiên, trang bốn có hạng bao nhiêu?
+
+27
+00:02:53.123 --> 00:02:55.395
+Vì sao cần alpha nhỏ hơn một?
+
+28
+00:02:55.395 --> 00:02:56.492
+Bình luận nhé.
+

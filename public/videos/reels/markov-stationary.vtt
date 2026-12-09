@@ -1,0 +1,122 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.636
+Thời tiết mỗi ngày: nắng hoặc mưa.
+
+2
+00:00:02.636 --> 00:00:08.450
+Từ nắng, ngày mai nắng với xác suất không phẩy tám; từ mưa, không phẩy bốn.
+
+3
+00:00:08.600 --> 00:00:10.397
+Hôm nay chắc chắn nắng.
+
+4
+00:00:10.397 --> 00:00:13.912
+Mỗi ngày, nhân với P để có xác suất ngày sau.
+
+5
+00:00:13.912 --> 00:00:18.677
+Các cột vàng là xác suất nắng; chúng tiến dần về hai phần ba.
+
+6
+00:00:25.000 --> 00:00:27.872
+Nếu bắt đầu từ mưa chắc chắn thì sao?
+
+7
+00:00:27.872 --> 00:00:33.692
+Đường hồng đi lên, đường vàng đi xuống, và cả hai cùng tiến về hai phần ba.
+
+8
+00:00:35.600 --> 00:00:40.754
+Sai số co lại không phẩy bốn lần mỗi ngày: đó là trị riêng thứ hai.
+
+9
+00:00:41.800 --> 00:00:47.079
+Hai phần ba, một phần ba là điểm cố định: nhân với P vẫn giữ nguyên.
+
+10
+00:00:47.079 --> 00:00:50.185
+Đó là vectơ riêng ứng với trị riêng một.
+
+11
+00:00:51.100 --> 00:00:53.683
+Mô phỏng một chuỗi sáu mươi ngày.
+
+12
+00:00:53.683 --> 00:00:55.091
+Mỗi ô là một ngày.
+
+13
+00:00:55.091 --> 00:01:00.100
+Tỷ lệ ngày nắng dao động lúc đầu, rồi ổn định quanh hai phần ba.
+
+14
+00:01:03.100 --> 00:01:08.999
+Tóm lại: phân phối dừng là vectơ riêng ứng với trị riêng một, tổng bằng một.
+
+15
+00:01:08.999 --> 00:01:11.638
+Mọi điểm xuất phát đều dẫn tới nó.
+
+16
+00:01:14.300 --> 00:01:19.202
+Về hình học, phân phối nằm trên đoạn x một cộng x hai bằng một.
+
+17
+00:01:19.202 --> 00:01:24.493
+Pi có trị riêng một; hướng một, trừ một có trị riêng không phẩy bốn.
+
+18
+00:01:24.493 --> 00:01:27.838
+Mỗi ngày độ lệch co lại không phẩy bốn lần.
+
+19
+00:01:35.400 --> 00:01:39.985
+Luỹ thừa của P: sau mười ngày, hai cột như nhau và bằng pi.
+
+20
+00:01:39.985 --> 00:01:42.938
+Thời tiết hôm nay không còn ảnh hưởng.
+
+21
+00:01:55.100 --> 00:01:59.689
+Chuỗi hai trạng thái tổng quát: pi bằng b, a chia a cộng b.
+
+22
+00:01:59.689 --> 00:02:02.023
+Kéo a và b để xem pi thay đổi.
+
+23
+00:02:17.900 --> 00:02:20.094
+Phản ví dụ: ma trận đổi chỗ.
+
+24
+00:02:20.094 --> 00:02:23.777
+Phân phối dao động mãi vì có trị riêng trừ một.
+
+25
+00:02:23.777 --> 00:02:26.285
+Chuỗi chính quy thì luôn hội tụ.
+
+26
+00:02:34.300 --> 00:02:42.283
+Bước ngẫu nhiên trên đường một, hai, ba: pi tỉ lệ với bậc, bằng một phần tư, một phần hai, một phần tư.
+
+27
+00:02:42.283 --> 00:02:44.531
+Tần suất ghé thăm tiến về pi.
+
+28
+00:02:54.130 --> 00:03:00.134
+Câu đố: P bằng không phẩy năm, không phẩy ba; không phẩy năm, không phẩy bảy.
+
+29
+00:03:00.134 --> 00:03:04.423
+Phân phối dừng là gì, trị riêng thứ hai bằng bao nhiêu?
+
+30
+00:03:04.423 --> 00:03:05.515
+Bình luận nhé.
+

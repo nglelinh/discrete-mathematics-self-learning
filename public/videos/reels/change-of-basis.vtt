@@ -1,0 +1,146 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.354
+Điểm x nằm yên trên mặt phẳng.
+
+2
+00:00:02.354 --> 00:00:03.923
+Toạ độ của nó là gì?
+
+3
+00:00:05.200 --> 00:00:10.261
+Theo hai vectơ chuẩn e một, e hai: đi ba bước ngang, ba bước dọc.
+
+4
+00:00:10.261 --> 00:00:11.585
+Toạ độ là ba, ba.
+
+5
+00:00:17.900 --> 00:00:21.878
+Giờ dựng một lưới khác từ hai vectơ b một và b hai.
+
+6
+00:00:21.878 --> 00:00:23.438
+Điểm x vẫn đứng yên.
+
+7
+00:00:25.700 --> 00:00:30.988
+Theo lưới mới: đi hai bước b một, rồi một bước b hai, ta tới đúng x.
+
+8
+00:00:30.988 --> 00:00:32.777
+Toạ độ mới là hai, một.
+
+9
+00:00:38.100 --> 00:00:39.824
+Kéo b hai đi chỗ khác.
+
+10
+00:00:39.824 --> 00:00:45.311
+Điểm không hề di chuyển, nhưng toạ độ của nó theo b thay đổi liên tục.
+
+11
+00:00:45.311 --> 00:00:46.801
+Kéo b một cũng vậy.
+
+12
+00:00:46.801 --> 00:00:50.485
+Toạ độ phụ thuộc vào cơ sở, còn điểm thì không.
+
+13
+00:01:10.900 --> 00:01:13.556
+Ghép b một, b hai thành cột của B.
+
+14
+00:01:13.556 --> 00:01:15.977
+B nhân hai, một cho lại ba, ba.
+
+15
+00:01:18.100 --> 00:01:22.177
+Chiều ngược lại: toạ độ mới bằng B nghịch đảo nhân x.
+
+16
+00:01:26.500 --> 00:01:31.962
+Tóm lại: x bằng B nhân toạ độ mới, toạ độ mới bằng B nghịch đảo nhân x.
+
+17
+00:01:35.700 --> 00:01:36.724
+Thêm ba điểm.
+
+18
+00:01:36.724 --> 00:01:39.875
+Điểm một, hai có toạ độ một, một theo B.
+
+19
+00:01:39.875 --> 00:01:42.238
+Điểm không, ba thành một, hai.
+
+20
+00:01:42.238 --> 00:01:45.231
+Điểm trừ ba, không thành trừ một, một.
+
+21
+00:01:45.231 --> 00:01:48.854
+Mỗi lần chỉ là một phép nhân với B nghịch đảo.
+
+22
+00:01:50.400 --> 00:01:53.560
+Phép biến đổi A bằng một, hai; một, không.
+
+23
+00:01:53.560 --> 00:01:56.119
+Trong toạ độ chuẩn lưới xiên lệch.
+
+24
+00:01:56.119 --> 00:02:01.086
+Nhưng A nhân b một bằng hai b một, và A nhân b hai bằng trừ b hai.
+
+25
+00:02:01.086 --> 00:02:05.450
+Trong cơ sở B, A chỉ là ma trận chéo: giãn gấp đôi và lật.
+
+26
+00:02:05.600 --> 00:02:09.815
+Ba bước: đổi y sang toạ độ B, nhân với D, rồi đổi lại.
+
+27
+00:02:09.815 --> 00:02:12.625
+Kết quả ba, một, đúng bằng A nhân y.
+
+28
+00:02:12.625 --> 00:02:16.215
+Nhờ vậy, luỹ thừa của A chỉ là luỹ thừa của D.
+
+29
+00:02:22.900 --> 00:02:29.367
+Với cơ sở trực chuẩn, toạ độ chỉ là tích vô hướng: chiếu vuông góc x lên từng trục.
+
+30
+00:02:29.367 --> 00:02:31.860
+Nghịch đảo của Q là Q chuyển vị.
+
+31
+00:02:31.860 --> 00:02:34.977
+Ở góc bốn lăm độ, q một chỉ thẳng vào x.
+
+32
+00:02:43.900 --> 00:02:49.952
+Khi b hai gần song song với b một, định thức tiến về không và toạ độ phình to.
+
+33
+00:02:49.952 --> 00:02:52.823
+Song song hẳn thì không còn là cơ sở.
+
+34
+00:02:58.500 --> 00:03:03.113
+Câu đố: cơ sở b một bằng một, một, b hai bằng một, trừ một.
+
+35
+00:03:03.113 --> 00:03:06.944
+Điểm bốn, hai có toạ độ bao nhiêu theo cơ sở này?
+
+36
+00:03:06.944 --> 00:03:08.038
+Bình luận nhé.
+

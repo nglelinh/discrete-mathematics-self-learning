@@ -1,0 +1,110 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.157
+Dời hình sang phải ba đơn vị: gốc toạ độ cũng bị dời đi.
+
+2
+00:00:04.157 --> 00:00:09.650
+Vì thế phép tịnh tiến không thể là phép nhân với một ma trận hai nhân hai.
+
+3
+00:00:09.800 --> 00:00:13.849
+Thêm một chiều W, và đặt mặt phẳng ảnh ở W bằng một.
+
+4
+00:00:13.849 --> 00:00:16.185
+Điểm x, y trở thành x, y, một.
+
+5
+00:00:19.900 --> 00:00:24.329
+Trượt không gian ba chiều: mỗi độ cao bị dời tỉ lệ với W.
+
+6
+00:00:24.329 --> 00:00:27.592
+Trên W bằng một, đó là phép dời ba đơn vị.
+
+7
+00:00:30.700 --> 00:00:37.905
+Muốn quay chín mươi độ quanh điểm c bằng hai, một: dời c về gốc, quay quanh gốc, rồi dời lại.
+
+8
+00:00:37.905 --> 00:00:41.546
+Ba ma trận nhân lại cho một ma trận ba nhân ba.
+
+9
+00:00:45.600 --> 00:00:47.715
+Thứ tự có quan trọng không?
+
+10
+00:00:47.715 --> 00:00:51.788
+Bên trái: quay rồi dời, điểm một, không tới ba, một.
+
+11
+00:00:51.788 --> 00:00:55.078
+Bên phải: dời rồi quay, nó tới không, bốn.
+
+12
+00:00:55.078 --> 00:00:58.446
+T R khác R T: nhân ma trận không giao hoán.
+
+13
+00:01:02.600 --> 00:01:07.560
+Tóm lại: toạ độ thuần nhất biến tịnh tiến thành phép tuyến tính.
+
+14
+00:01:07.560 --> 00:01:13.062
+Mọi phép affine x thành M x cộng t ứng với ma trận khối M t, không một.
+
+15
+00:01:13.800 --> 00:01:19.859
+Co giãn gấp đôi quanh điểm một, một: dời điểm đó về gốc, co giãn, rồi dời lại.
+
+16
+00:01:19.859 --> 00:01:21.646
+Điểm một, một đứng yên.
+
+17
+00:01:35.900 --> 00:01:41.365
+Điểm có thành phần cuối bằng một, vectơ có thành phần cuối bằng không.
+
+18
+00:01:41.365 --> 00:01:44.644
+Tịnh tiến dời điểm nhưng giữ nguyên vectơ.
+
+19
+00:01:44.644 --> 00:01:46.362
+Phép quay quay cả hai.
+
+20
+00:01:52.900 --> 00:01:58.097
+Nghịch đảo của ma trận affine: M nghịch đảo, và trừ M nghịch đảo t.
+
+21
+00:01:58.097 --> 00:02:02.131
+Quay âm chín mươi độ quanh c đưa ngôi nhà về chỗ cũ.
+
+22
+00:02:06.900 --> 00:02:13.592
+Phản xạ qua đường y bằng x cộng một: dời đường về qua gốc, đổi chỗ x và y, rồi dời lại.
+
+23
+00:02:23.700 --> 00:02:29.907
+Cánh tay robot hai khớp: đầu tay là tích của các ma trận quay và dời theo chuỗi.
+
+24
+00:02:29.907 --> 00:02:32.700
+Quay khớp vai kéo theo cả khúc dưới.
+
+25
+00:02:49.100 --> 00:02:55.280
+Câu đố: viết ma trận ba nhân ba của phép quay chín mươi độ quanh điểm một, một.
+
+26
+00:02:55.280 --> 00:02:57.236
+Điểm hai, một đi tới đâu?
+
+27
+00:02:57.236 --> 00:02:58.331
+Bình luận nhé.
+

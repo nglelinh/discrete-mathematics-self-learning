@@ -1,0 +1,234 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.720
+Hai trăm điểm dữ liệu.
+
+2
+00:00:01.720 --> 00:00:04.846
+Nếu chỉ giữ một số cho mỗi điểm thì sao?
+
+3
+00:00:05.200 --> 00:00:06.917
+Quay một trục qua tâm.
+
+4
+00:00:06.917 --> 00:00:10.508
+Bóng của các điểm trên trục lúc dài, lúc ngắn.
+
+5
+00:00:15.800 --> 00:00:19.300
+Vậy hướng nào giữ được nhiều thông tin nhất?
+
+6
+00:00:21.600 --> 00:00:23.476
+Đám mây đã có tâm ở gốc.
+
+7
+00:00:23.476 --> 00:00:26.446
+Độ trải theo x là mười, theo y là năm.
+
+8
+00:00:27.100 --> 00:00:29.043
+Hiệp phương sai bằng sáu.
+
+9
+00:00:29.043 --> 00:00:34.562
+Phần lớn điểm nằm ở góc phần tư một và ba: x lớn thì y cũng thường lớn.
+
+10
+00:00:36.200 --> 00:00:40.150
+Ghép ba số đó lại, ta được ma trận hiệp phương sai Sigma.
+
+11
+00:00:40.300 --> 00:00:45.146
+Tổng đường chéo là mười lăm, chính là tổng độ trải của dữ liệu.
+
+12
+00:00:45.300 --> 00:00:49.550
+Giờ chiếu mọi điểm lên một trục thử, rồi đo phương sai của hình chiếu.
+
+13
+00:00:49.550 --> 00:00:51.250
+Nó bằng u chuyển vị Sigma u.
+
+14
+00:00:51.400 --> 00:00:54.050
+Vẽ phương sai đó theo góc của trục.
+
+15
+00:00:54.200 --> 00:00:58.277
+Lớn nhất bằng mười bốn, ở góc ba mươi ba phẩy bảy độ.
+
+16
+00:01:02.100 --> 00:01:04.978
+Nhỏ nhất bằng một, ở hướng vuông góc.
+
+17
+00:01:04.978 --> 00:01:08.946
+Quay hết một vòng, ta được đường cong hình hạt đậu.
+
+18
+00:01:14.300 --> 00:01:17.992
+Bây giờ cho Sigma tác động lên các vectơ đơn vị.
+
+19
+00:01:18.200 --> 00:01:20.309
+Đường tròn biến thành elip.
+
+20
+00:01:20.309 --> 00:01:23.277
+Gần như mọi mũi tên đều bị lệch hướng.
+
+21
+00:01:24.800 --> 00:01:26.419
+Chỉ có hai hướng giữ nguyên.
+
+22
+00:01:26.419 --> 00:01:28.269
+Hướng ba, hai giãn mười bốn lần.
+
+23
+00:01:28.269 --> 00:01:30.350
+Hướng hai, trừ ba giữ nguyên độ dài.
+
+24
+00:01:30.500 --> 00:01:34.000
+Đó là các vectơ riêng: Sigma v bằng lambda v.
+
+25
+00:01:35.200 --> 00:01:38.624
+Quay vectơ u và nhìn góc giữa u với Sigma u.
+
+26
+00:01:38.624 --> 00:01:41.892
+Góc này bằng không đúng ở hai hướng riêng.
+
+27
+00:01:48.700 --> 00:01:52.149
+Ở đỉnh phương sai, Sigma u phải cùng hướng với u.
+
+28
+00:01:52.149 --> 00:01:55.950
+Nên hướng phương sai lớn nhất luôn là một vectơ riêng.
+
+29
+00:01:56.100 --> 00:02:00.049
+Tìm lambda: định thức của Sigma trừ lambda I bằng không.
+
+30
+00:02:00.049 --> 00:02:04.350
+Ta được lambda bình phương trừ mười lăm lambda cộng mười bốn.
+
+31
+00:02:04.500 --> 00:02:08.000
+Đường cong cắt trục tại một và mười bốn.
+
+32
+00:02:08.500 --> 00:02:10.561
+Tổng hai nghiệm là mười lăm, bằng vết.
+
+33
+00:02:10.561 --> 00:02:12.350
+Tích là mười bốn, bằng định thức.
+
+34
+00:02:12.500 --> 00:02:18.731
+Hướng chính giữ mười bốn phần mười lăm, khoảng chín mươi ba phần trăm phương sai.
+
+35
+00:02:19.700 --> 00:02:22.201
+Chiếu mọi điểm xuống trục chính.
+
+36
+00:02:22.201 --> 00:02:24.546
+Mỗi điểm từ hai số còn một số.
+
+37
+00:02:25.800 --> 00:02:28.117
+Phần bỏ đi là các đoạn vuông góc.
+
+38
+00:02:28.117 --> 00:02:32.750
+Trung bình bình phương của chúng đúng bằng lambda hai, tức là một.
+
+39
+00:02:32.900 --> 00:02:34.721
+So với hồi quy y theo x.
+
+40
+00:02:34.721 --> 00:02:39.350
+Đường này đo sai số theo chiều dọc, hệ số góc không phẩy sáu.
+
+41
+00:02:39.500 --> 00:02:44.192
+Hồi quy x theo y đo theo chiều ngang, hệ số góc năm phần sáu.
+
+42
+00:02:46.100 --> 00:02:48.773
+Trục chính nằm giữa, hệ số góc hai phần ba.
+
+43
+00:02:48.773 --> 00:02:53.250
+Nó đo khoảng cách vuông góc, như Pearson đề xuất năm một chín không một.
+
+44
+00:02:53.400 --> 00:02:55.191
+Cẩn thận với đơn vị đo.
+
+45
+00:02:55.191 --> 00:02:59.708
+Nếu đổi y sang đơn vị nhỏ hơn mười lần, số đo y nhân mười.
+
+46
+00:03:00.800 --> 00:03:04.306
+Trục chính gần như dựng đứng, giữ chín mươi chín phẩy năm phần trăm.
+
+47
+00:03:04.306 --> 00:03:05.750
+Do đơn vị, không do dữ liệu.
+
+48
+00:03:05.900 --> 00:03:10.552
+Vì vậy hãy chuẩn hoá: chia mỗi cột cho độ lệch chuẩn của nó.
+
+49
+00:03:10.552 --> 00:03:15.669
+Trục chính về bốn mươi lăm độ, giữ khoảng chín mươi hai phần trăm.
+
+50
+00:03:16.800 --> 00:03:23.650
+Tóm lại: trừ trung bình, lập ma trận hiệp phương sai, tìm vectơ riêng, rồi chiếu lên vài hướng đầu.
+
+51
+00:03:23.800 --> 00:03:26.819
+Hướng phương sai lớn nhất là vectơ riêng của lambda lớn nhất.
+
+52
+00:03:26.819 --> 00:03:28.650
+Phần giữ lại là lambda một chia tổng.
+
+53
+00:03:28.800 --> 00:03:31.153
+Ý tưởng có từ Pearson, năm một chín không một.
+
+54
+00:03:31.153 --> 00:03:33.250
+Tên gọi do Hotelling, năm một chín ba ba.
+
+55
+00:03:33.400 --> 00:03:36.394
+Câu đố: Sigma bằng bốn, hai, hai, một.
+
+56
+00:03:36.394 --> 00:03:40.333
+Thành phần chính thứ nhất giữ bao nhiêu phần trăm?
+
+57
+00:03:40.333 --> 00:03:42.066
+Đám mây trông thế nào?
+
+58
+00:03:42.066 --> 00:03:43.169
+Bình luận nhé.
+

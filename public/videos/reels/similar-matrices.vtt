@@ -1,0 +1,174 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.607
+Ma trận A bằng hai, một; một, hai.
+
+2
+00:00:02.607 --> 00:00:08.970
+Thử hai vectơ đặc biệt: A nhân một, một ra ba, ba; A nhân một, trừ một ra chính nó.
+
+3
+00:00:08.970 --> 00:00:14.260
+Vậy A giãn gấp ba theo đường y bằng x, giữ nguyên đường y bằng trừ x.
+
+4
+00:00:14.260 --> 00:00:19.550
+Khung dưới tính theo cơ sở B: ở đó chỉ còn giãn ba lần theo trục một.
+
+5
+00:00:19.700 --> 00:00:26.515
+Công thức: ma trận theo cơ sở B bằng P nghịch đảo nhân A nhân P, đọc từ phải sang trái.
+
+6
+00:00:26.515 --> 00:00:28.943
+P có hai cột là b một và b hai.
+
+7
+00:00:28.943 --> 00:00:32.624
+Muốn biết A làm gì, đi đường vòng qua toạ độ B.
+
+8
+00:00:32.624 --> 00:00:36.854
+Bước một, P nghịch đảo đổi toạ độ chuẩn sang toạ độ B.
+
+9
+00:00:36.854 --> 00:00:40.771
+Bước hai, đường chéo ba, một giãn theo hai trục B.
+
+10
+00:00:40.771 --> 00:00:43.199
+Bước ba, P đưa về toạ độ chuẩn.
+
+11
+00:00:43.199 --> 00:00:45.392
+Ba bước nối nhau cho đúng A.
+
+12
+00:00:48.600 --> 00:00:54.978
+Hai ma trận đồng dạng cùng ghi một phép biến đổi nên giữ nguyên định thức, vết và hạng.
+
+13
+00:00:54.978 --> 00:00:58.497
+Định thức bốn trừ một bằng ba, bằng ba nhân một.
+
+14
+00:00:58.497 --> 00:01:01.650
+Vết hai cộng hai bằng ba cộng một bằng bốn.
+
+15
+00:01:01.800 --> 00:01:04.453
+Phép chiếu lên đường y bằng hai x.
+
+16
+00:01:04.453 --> 00:01:09.603
+b một nằm trên đường thì giữ nguyên, b hai vuông góc thì về không.
+
+17
+00:01:09.603 --> 00:01:16.157
+Ma trận theo B là đường chéo một, không; A bằng một phần năm của một, hai; hai, bốn.
+
+18
+00:01:16.157 --> 00:01:18.108
+Định thức không, vết một.
+
+19
+00:01:18.500 --> 00:01:25.963
+Phản xạ qua cùng đường: giữ b một, đổi dấu b hai, nên ma trận theo B là đường chéo một, trừ một.
+
+20
+00:01:25.963 --> 00:01:29.462
+A bằng một phần năm của trừ ba, bốn; bốn, ba.
+
+21
+00:01:29.462 --> 00:01:33.115
+Định thức trừ một vì lật hướng, vết bằng không.
+
+22
+00:01:35.300 --> 00:01:36.002
+Luỹ thừa.
+
+23
+00:01:36.002 --> 00:01:41.536
+Trong cơ sở B, nhân thêm một lần A chỉ là nhân thêm đường chéo ba, một.
+
+24
+00:01:41.536 --> 00:01:48.319
+Vẽ A chia ba mũ k cho vừa khung: phần theo b hai co dần, cờ bị ép xuống đường y bằng x.
+
+25
+00:01:48.319 --> 00:01:53.853
+A mũ mười có hai mươi chín nghìn năm trăm hai mươi lăm trên đường chéo.
+
+26
+00:01:53.853 --> 00:01:58.531
+Chỉ cần luỹ thừa hai số trên đường chéo, rồi đổi lại toạ độ.
+
+27
+00:02:08.000 --> 00:02:12.062
+Chọn cơ sở khác thì ma trận khác, nhưng vẫn đồng dạng.
+
+28
+00:02:12.062 --> 00:02:20.413
+Quay b hai từ một, trừ một sang một, không: các phần tử đổi, nhưng vết luôn bằng bốn và định thức luôn bằng ba.
+
+29
+00:02:20.413 --> 00:02:24.250
+Chỉ khi b hai là một, trừ một ta mới có đường chéo.
+
+30
+00:02:24.400 --> 00:02:26.017
+Vì sao vết không đổi?
+
+31
+00:02:26.017 --> 00:02:28.173
+X là P nghịch đảo, Y là A P.
+
+32
+00:02:28.173 --> 00:02:31.252
+X nhân Y là đường chéo ba, một, vết bốn.
+
+33
+00:02:31.252 --> 00:02:33.562
+Y nhân X bằng A, vết cũng bốn.
+
+34
+00:02:33.562 --> 00:02:36.950
+Đổi thứ tự thì tích khác, vết vẫn bằng nhau.
+
+35
+00:02:37.100 --> 00:02:40.930
+Ứng dụng: trục chính của ứng suất trong tấm thép.
+
+36
+00:02:40.930 --> 00:02:43.743
+Ma trận ứng suất năm, hai; hai, hai.
+
+37
+00:02:43.743 --> 00:02:46.713
+Quay trục một góc theta, ứng suất đổi.
+
+38
+00:02:46.713 --> 00:02:54.450
+Tại hai mươi sáu phẩy năm mươi bảy độ, ứng suất cắt bằng không, còn sáu và một, chính là trị riêng.
+
+39
+00:02:54.450 --> 00:02:56.638
+Vết và định thức giữ nguyên.
+
+40
+00:02:57.700 --> 00:03:03.488
+Câu đố: A bằng bốn, một; hai, ba, và cơ sở B gồm một, một và một, trừ hai.
+
+41
+00:03:03.488 --> 00:03:07.242
+Tính ma trận theo cơ sở B bằng P nghịch đảo A P.
+
+42
+00:03:07.242 --> 00:03:10.605
+Đối chiếu vết và định thức của hai ma trận.
+
+43
+00:03:10.605 --> 00:03:11.700
+Bình luận nhé.
+

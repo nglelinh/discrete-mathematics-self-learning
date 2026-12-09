@@ -1,0 +1,134 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.971
+Hai hàng của A dựng một hình bình hành, diện tích bằng trị tuyệt đối định thức.
+
+2
+00:00:05.971 --> 00:00:09.750
+Hỏi: biến đổi hàng làm định thức thay đổi thế nào?
+
+3
+00:00:09.900 --> 00:00:15.742
+Nhân một hàng với c: đáy giữ nguyên, chiều cao gấp c lần, định thức nhân c.
+
+4
+00:00:15.742 --> 00:00:19.636
+Nhân hàng hai với hai, định thức từ bốn thành tám.
+
+5
+00:00:19.636 --> 00:00:21.895
+Nhân không phẩy năm, còn hai.
+
+6
+00:00:21.895 --> 00:00:28.515
+Nhân trừ một, hình bình hành lật sang phía bên kia, định thức đổi dấu, thành trừ bốn.
+
+7
+00:00:36.300 --> 00:00:41.206
+Cộng k lần hàng một vào hàng hai: đỉnh trượt song song với đáy.
+
+8
+00:00:41.206 --> 00:00:46.268
+Đáy và chiều cao đều giữ nguyên, nên diện tích và dấu giữ nguyên.
+
+9
+00:00:46.268 --> 00:00:48.838
+Phép này không làm đổi định thức.
+
+10
+00:00:54.200 --> 00:00:57.870
+Đổi chỗ hai hàng: hai mũi tên nội suy cho nhau.
+
+11
+00:00:57.870 --> 00:01:03.492
+Giữa chừng hai hàng bằng nhau, hình bình hành bẹp, định thức bằng không.
+
+12
+00:01:03.492 --> 00:01:05.678
+Đổi xong, định thức đổi dấu.
+
+13
+00:01:05.678 --> 00:01:09.738
+Hệ quả: hai hàng bằng nhau thì định thức bằng không.
+
+14
+00:01:10.900 --> 00:01:13.702
+Định thức tuyến tính theo từng hàng.
+
+15
+00:01:13.702 --> 00:01:20.396
+Khoảng cách tới đường của hàng hai cộng được, đáy giữ nguyên, nên diện tích cộng được.
+
+16
+00:01:20.396 --> 00:01:24.054
+Định thức của a cộng b bằng tổng hai định thức.
+
+17
+00:01:25.900 --> 00:01:33.207
+Với ma trận tam giác, hàng một nằm trên trục x, hàng hai chỉ trượt ngang, chiều cao không đổi.
+
+18
+00:01:33.207 --> 00:01:36.783
+Định thức là tích các phần tử trên đường chéo.
+
+19
+00:01:36.783 --> 00:01:40.669
+Với cấp ba: hai nhân ba nhân trừ một bằng trừ sáu.
+
+20
+00:01:45.700 --> 00:01:48.046
+Tính định thức bằng khử Gauss.
+
+21
+00:01:48.046 --> 00:01:50.080
+Rút nhân tử ba ở hàng một.
+
+22
+00:01:50.080 --> 00:01:52.426
+Trừ hàng, định thức không đổi.
+
+23
+00:01:52.426 --> 00:01:59.700
+Được ma trận tam giác trên: ba nhân một nhân trừ hai nhân trừ ba phẩy năm, bằng hai mươi mốt.
+
+24
+00:02:03.300 --> 00:02:09.817
+Khi hai hàng cùng phương, hình bình hành bẹp thành đoạn thẳng, định thức bằng không.
+
+25
+00:02:09.817 --> 00:02:14.783
+Mỗi lần hai hàng thẳng hàng, định thức đi qua không rồi đổi dấu.
+
+26
+00:02:14.783 --> 00:02:21.300
+Định thức khác không tương đương với các hàng độc lập, tương đương với A khả nghịch.
+
+27
+00:02:26.700 --> 00:02:28.221
+Vì sao dùng khử Gauss.
+
+28
+00:02:28.221 --> 00:02:35.897
+Khai triển theo định nghĩa có n giai thừa số hạng, còn khử Gauss chỉ cần khoảng n lập phương chia ba phép nhân.
+
+29
+00:02:35.897 --> 00:02:42.950
+Với n bằng hai mươi: hơn hai nhân mười mũ mười tám số hạng so với khoảng hai nghìn bảy trăm phép nhân.
+
+30
+00:02:43.100 --> 00:02:46.863
+Câu đố: biết định thức của A bằng năm, A cấp ba.
+
+31
+00:02:46.863 --> 00:02:49.842
+Tính định thức của hai A và của trừ A.
+
+32
+00:02:49.842 --> 00:02:54.310
+Đổi chỗ hàng một và hàng ba thì định thức bằng bao nhiêu?
+
+33
+00:02:54.310 --> 00:02:55.408
+Bình luận nhé.
+

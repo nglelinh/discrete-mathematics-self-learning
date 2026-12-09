@@ -1,0 +1,90 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.750
+Tại sao mọi nghiệm của một hệ phương trình tuyến tính đều có cùng một cấu trúc tách đôi rất đẹp?
+
+2
+00:00:04.900 --> 00:00:09.054
+Phần một: hệ thuần nhất A x bằng không có gì đặc biệt?
+
+3
+00:00:12.600 --> 00:00:20.446
+Hệ thuần nhất A x bằng không luôn luôn có ít nhất một nghiệm là vectơ không, gọi là nghiệm tầm thường.
+
+4
+00:00:22.000 --> 00:00:29.692
+Tập hợp mọi nghiệm của hệ thuần nhất tạo thành không gian hạt nhân Null A, luôn đi qua gốc tọa độ O.
+
+5
+00:00:31.400 --> 00:00:41.450
+Cấu trúc vàng của nghiệm tổng quát: mọi nghiệm của A x bằng b đều viết được thành một nghiệm riêng x p cộng một nghiệm thuần nhất x h.
+
+6
+00:00:41.600 --> 00:00:47.950
+Phần hai: quan sát hình học cho thấy tập nghiệm của A x bằng b chính là phép tịnh tiến Null A.
+
+7
+00:00:48.100 --> 00:00:52.177
+Ban đầu ta có đường thẳng Null A đi qua gốc tọa độ O.
+
+8
+00:00:52.800 --> 00:00:58.185
+Bây giờ tịnh tiến cả đường thẳng đó đi một đoạn bằng nghiệm riêng x p.
+
+9
+00:00:59.000 --> 00:01:03.352
+Đường thẳng mới thu được song song hoàn toàn với Null A.
+
+10
+00:01:03.352 --> 00:01:06.615
+Mọi điểm trên đó đều có dạng x p cộng x h.
+
+11
+00:01:07.900 --> 00:01:14.950
+Phần ba: tự tay tách x bằng x p cộng x h cho phương trình x một trừ hai x hai cộng ba x ba bằng sáu.
+
+12
+00:01:15.100 --> 00:01:22.638
+Bước một, đặt hai biến tự do x hai bằng s, x ba bằng t rồi rút x một bằng sáu cộng hai s trừ ba t.
+
+13
+00:01:24.500 --> 00:01:32.885
+Bước hai, tách phần hằng số ra làm nghiệm riêng x p bằng sáu, không, không, phần còn lại chứa s và t làm x h.
+
+14
+00:01:33.900 --> 00:01:42.362
+Bước ba, thử thay hai vectơ cơ sở của x h vào vế trái đều ra bằng không, xác nhận chúng nằm trọn trong Null A.
+
+15
+00:01:44.100 --> 00:01:49.023
+Phần bốn: tại sao cấu trúc x p cộng x h xuất hiện khắp toán học?
+
+16
+00:01:51.300 --> 00:01:58.838
+Trong đại số tuyến tính, nghiệm tổng quát bằng một nghiệm riêng cộng không gian nghiệm thuần nhất.
+
+17
+00:02:00.700 --> 00:02:09.950
+Trong phương trình vi phân tuyến tính, nghiệm tổng quát y cũng tách thành nghiệm riêng y p cộng nghiệm thuần nhất y h y hệt như vậy.
+
+18
+00:02:10.100 --> 00:02:19.946
+Và điều kiện nghiệm duy nhất trở nên cực gọn: hệ có nghiệm duy nhất khi và chỉ khi hạt nhân Null A chỉ gồm duy nhất vectơ không.
+
+19
+00:02:20.300 --> 00:02:23.800
+Phần năm: câu hỏi tự kiểm nhanh.
+
+20
+00:02:27.000 --> 00:02:36.308
+Nếu vế phải b khác không, liệu tập nghiệm của hệ không thuần nhất A x bằng b có phải là một không gian con của R n không?
+
+21
+00:02:38.900 --> 00:02:39.365
+Không.
+
+22
+00:02:39.365 --> 00:02:49.977
+Vì nó không chứa vectơ không nên không thể là không gian con, mà là một không gian affine thu được bằng cách tịnh tiến Null A khỏi gốc O.
+

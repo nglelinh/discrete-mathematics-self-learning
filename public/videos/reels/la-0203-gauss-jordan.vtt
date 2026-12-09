@@ -1,0 +1,94 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.750
+Khử Gauss và Gauss-Jordan: hai thuật toán xương sống để giải mọi hệ phương trình tuyến tính.
+
+2
+00:00:04.900 --> 00:00:10.285
+Phần một: phân biệt dạng bậc thang REF và dạng bậc thang rút gọn RREF.
+
+3
+00:00:12.600 --> 00:00:21.850
+Dạng bậc thang REF chỉ yêu cầu các hàng không ở dưới cùng và toàn bộ phần tử bên dưới mỗi trụ đều bằng không, sau đó thế ngược lên.
+
+4
+00:00:22.000 --> 00:00:30.769
+Dạng bậc thang rút gọn RREF đi xa hơn: mọi trụ phải bằng một và cả phía trên lẫn phía dưới mỗi trụ đều bằng không.
+
+5
+00:00:31.400 --> 00:00:40.246
+Dạng REF đủ để giải hệ nhanh trên máy tính, còn RREF là duy nhất cho mỗi ma trận nên rất tiện đọc nghiệm trực tiếp.
+
+6
+00:00:41.600 --> 00:00:46.600
+Phần hai: theo dõi hoạt ảnh khử ma trận ba nhân ba từng bước một.
+
+7
+00:00:48.100 --> 00:00:53.254
+Khởi tạo ma trận mở rộng với trụ đầu tiên bằng một ở góc trên trái.
+
+8
+00:00:55.600 --> 00:01:02.369
+Pha xuôi bước một: khử hai hàng dưới để toàn bộ cột một bên dưới trụ trở thành số không.
+
+9
+00:01:03.300 --> 00:01:10.608
+Pha xuôi bước hai: dùng trụ hai khử cột hai, đạt dạng bậc thang REF và đọc ngay được z bằng ba.
+
+10
+00:01:11.000 --> 00:01:20.350
+Pha ngược Gauss-Jordan: khử sạch cả phần bên trên các trụ, thu được ma trận đơn vị và đọc thẳng x bằng một, y bằng hai, z bằng ba.
+
+11
+00:01:20.500 --> 00:01:26.500
+Phần ba: chi phí tính toán bậc n lập phương và lý do máy tính thích khử Gauss.
+
+12
+00:01:27.700 --> 00:01:36.950
+Khử Gauss kèm thế ngược chỉ tốn khoảng hai phần ba n lập phương phép tính, giải hệ một nghìn ẩn trong khoảng mười mili-giây.
+
+13
+00:01:37.100 --> 00:01:46.350
+Gauss-Jordan khử cả phía trên nên tốn tới một nhân n lập phương phép tính, đắt hơn năm mươi phần trăm, thường dùng để tìm ma trận nghịch đảo.
+
+14
+00:01:46.500 --> 00:01:56.550
+Trên máy tính thực tế, ta luôn đổi hàng để đưa phần tử trị tuyệt đối lớn nhất lên làm trụ, tránh chia cho số gần không gây nổ sai số.
+
+15
+00:01:56.700 --> 00:02:02.700
+Phần bốn: ba dấu hiệu nhận biết ngay số nghiệm khi nhìn vào ma trận bậc thang.
+
+16
+00:02:03.900 --> 00:02:13.150
+Nếu xuất hiện hàng toàn không bên trái nhưng vế phải c khác không, đó là điều vô lý không bằng c, hệ vô nghiệm ngay lập tức.
+
+17
+00:02:13.300 --> 00:02:20.915
+Nếu không có hàng vô lý và mọi cột biến đều có trụ, không có biến tự do nào, hệ có nghiệm duy nhất.
+
+18
+00:02:22.700 --> 00:02:29.777
+Nếu có ít nhất một cột biến không có trụ, cột đó tương ứng biến tự do và hệ có vô số nghiệm.
+
+19
+00:02:32.900 --> 00:02:36.400
+Phần năm: câu hỏi tự kiểm nhanh.
+
+20
+00:02:39.600 --> 00:02:48.215
+Ma trận gồm ba hàng: một hai không, không không một, và không không không đã ở dạng bậc thang rút gọn RREF chưa?
+
+21
+00:02:51.500 --> 00:02:51.812
+Rồi.
+
+22
+00:02:51.812 --> 00:02:57.747
+Các trụ ở cột một và cột ba đều bằng một, trên và dưới mọi trụ đều là không.
+
+23
+00:02:57.747 --> 00:03:01.808
+Cột hai không có trụ là biến tự do hoàn toàn hợp lệ.
+

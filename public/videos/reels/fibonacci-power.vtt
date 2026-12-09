@@ -1,0 +1,142 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.912
+Không, một, một, hai, ba, năm, tám...
+
+2
+00:00:02.912 --> 00:00:05.272
+Mỗi số bằng tổng hai số trước.
+
+3
+00:00:05.272 --> 00:00:06.846
+Đó là dãy Fibonacci.
+
+4
+00:00:09.000 --> 00:00:11.951
+Ghép hai số liên tiếp thành một vectơ.
+
+5
+00:00:11.951 --> 00:00:17.154
+Bước tiếp theo chỉ là nhân với một ma trận A: một, một, một, không.
+
+6
+00:00:17.600 --> 00:00:21.256
+Nhân A lặp lại, mỗi lần nhảy sang điểm kế tiếp.
+
+7
+00:00:21.256 --> 00:00:24.523
+Tính F một trăm chỉ là tính A mũ một trăm.
+
+8
+00:00:26.700 --> 00:00:29.509
+Các điểm dồn dần về một đường thẳng.
+
+9
+00:00:29.509 --> 00:00:32.162
+Đó là hướng riêng phi, một, của A.
+
+10
+00:00:34.400 --> 00:00:40.015
+Nhìn kỹ: các điểm nằm xen kẽ hai bên đường riêng, và khoảng cách nhỏ dần.
+
+11
+00:00:45.200 --> 00:00:52.354
+Vì thế tỷ số hai số Fibonacci liên tiếp tiến về phi, khoảng một phẩy sáu một tám: tỷ lệ vàng.
+
+12
+00:00:54.300 --> 00:00:55.392
+Vì sao là phi?
+
+13
+00:00:55.392 --> 00:01:03.272
+Phương trình đặc trưng là lam đa bình phương trừ lam đa trừ một bằng không, có hai nghiệm phi và psi.
+
+14
+00:01:03.272 --> 00:01:05.300
+Psi có độ lớn nhỏ hơn một.
+
+15
+00:01:05.600 --> 00:01:09.794
+Phép lặp luỹ thừa: nhân A rồi chuẩn hoá độ dài về một.
+
+16
+00:01:09.794 --> 00:01:13.600
+Mũi tên lắc qua lại, rồi dừng ở hướng riêng trội.
+
+17
+00:01:23.800 --> 00:01:28.910
+Chéo hoá A bằng P D P trừ một, nên A mũ k bằng P D mũ k P trừ một.
+
+18
+00:01:28.910 --> 00:01:35.723
+Bỏ phần psi mũ k, được công thức Binet: F k là số nguyên gần phi mũ k chia căn năm nhất.
+
+19
+00:01:37.600 --> 00:01:44.369
+Tóm lại: dãy truy hồi là luỹ thừa ma trận, và trị riêng trội quyết định hành vi dài hạn.
+
+20
+00:01:48.800 --> 00:01:51.752
+A mũ k chứa ba số Fibonacci liền nhau.
+
+21
+00:01:51.752 --> 00:01:59.676
+Ảnh của ô vuông dẹt dần theo hướng riêng, nhưng diện tích luôn bằng một, vì định thức là trừ một mũ k.
+
+22
+00:01:59.676 --> 00:02:04.492
+Đó là đẳng thức Cassini: tám nhân ba trừ hai lăm bằng trừ một.
+
+23
+00:02:04.800 --> 00:02:11.391
+Tính F mười sáu nhanh bằng bình phương liên tiếp: chỉ bốn phép nhân thay vì mười lăm.
+
+24
+00:02:11.391 --> 00:02:14.415
+F mười sáu bằng chín trăm tám mươi bảy.
+
+25
+00:02:17.700 --> 00:02:21.672
+Bắt đầu từ vectơ khác, một, hai, ta được dãy Lucas.
+
+26
+00:02:21.672 --> 00:02:27.358
+Các điểm cũng bị hút về hướng riêng phi, một, nên tỉ số cũng tiến về phi.
+
+27
+00:02:27.358 --> 00:02:30.085
+Và L k bằng phi mũ k cộng psi mũ k.
+
+28
+00:02:31.000 --> 00:02:35.519
+Truy hồi khác: x k cộng một bằng x k cộng hai x k trừ một.
+
+29
+00:02:35.519 --> 00:02:39.804
+Trị riêng là hai và trừ một, nên dãy tăng như hai mũ k.
+
+30
+00:02:39.804 --> 00:02:43.077
+Trị riêng lớn nhất quyết định tốc độ tăng.
+
+31
+00:02:44.700 --> 00:02:47.491
+A mũ mười bằng A mũ năm bình phương.
+
+32
+00:02:47.491 --> 00:02:54.623
+Góc trên phải cho F mười bằng năm mươi lăm, góc trên trái cho F mười một bằng tám mươi chín.
+
+33
+00:02:54.900 --> 00:02:59.286
+Câu đố: F hai mươi bằng sáu nghìn bảy trăm sáu mươi lăm.
+
+34
+00:02:59.286 --> 00:03:02.419
+Hãy đoán F hai mươi mốt bằng tỷ lệ vàng.
+
+35
+00:03:02.419 --> 00:03:03.515
+Bình luận nhé.
+

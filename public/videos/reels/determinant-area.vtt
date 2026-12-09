@@ -1,0 +1,142 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.500
+Ma trận làm ô vuông đơn vị to ra bao nhiêu?
+
+2
+00:00:04.700 --> 00:00:08.743
+Kéo giãn: cột một dài hai, cột hai dài một phẩy năm.
+
+3
+00:00:08.743 --> 00:00:11.854
+Diện tích thành ba, đúng bằng định thức.
+
+4
+00:00:13.400 --> 00:00:15.343
+Trượt cột hai sang ngang.
+
+5
+00:00:15.343 --> 00:00:20.862
+Hình bình hành có đáy hai, chiều cao một phẩy năm: diện tích vẫn là ba.
+
+6
+00:00:22.800 --> 00:00:24.132
+Giờ quay cột hai.
+
+7
+00:00:24.132 --> 00:00:27.031
+Diện tích luôn là đáy nhân chiều cao.
+
+8
+00:00:28.200 --> 00:00:32.709
+Khi hai cột thẳng hàng, hình bẹp lại thành một đoạn thẳng.
+
+9
+00:00:32.709 --> 00:00:35.508
+Diện tích, và định thức, bằng không.
+
+10
+00:00:37.800 --> 00:00:44.877
+Quay tiếp qua bên kia: hình lật mặt, mũi tên định hướng đổi chiều, và định thức mang dấu âm.
+
+11
+00:00:48.400 --> 00:00:53.400
+Đổi chỗ hai cột cũng vậy: cùng một hình, nhưng định thức đổi dấu.
+
+12
+00:00:58.600 --> 00:01:00.000
+Không chỉ ô vuông.
+
+13
+00:01:00.000 --> 00:01:05.677
+Mọi hình, kể cả hình tròn, đều có diện tích nhân lên đúng bằng định thức.
+
+14
+00:01:12.900 --> 00:01:15.010
+Làm B, diện tích thành hai.
+
+15
+00:01:15.010 --> 00:01:18.528
+Làm tiếp A, nhân thêm một phẩy năm, thành ba.
+
+16
+00:01:18.528 --> 00:01:22.592
+Định thức của A B bằng định thức A nhân định thức B.
+
+17
+00:01:26.900 --> 00:01:34.362
+Tóm lại: định thức là a d trừ b c, hệ số co giãn diện tích có dấu, bằng không khi cột thẳng hàng.
+
+18
+00:01:35.800 --> 00:01:36.580
+Tua ngược.
+
+19
+00:01:36.580 --> 00:01:42.432
+M làm ô vuông to gấp ba, nên M nghịch đảo co diện tích lại còn một phần ba.
+
+20
+00:01:42.432 --> 00:01:46.723
+Định thức của M nhân định thức của nghịch đảo bằng một.
+
+21
+00:01:49.800 --> 00:01:51.444
+Ba phép biến đổi cột.
+
+22
+00:01:51.444 --> 00:01:57.158
+Cộng một bội của cột này vào cột kia là phép trượt: định thức giữ nguyên.
+
+23
+00:01:57.158 --> 00:02:00.368
+Nhân một cột với hai: định thức nhân hai.
+
+24
+00:02:00.368 --> 00:02:03.108
+Đổi chỗ hai cột: định thức đổi dấu.
+
+25
+00:02:08.500 --> 00:02:10.769
+Ứng dụng: diện tích tam giác.
+
+26
+00:02:10.769 --> 00:02:15.071
+Hai cạnh từ A cho định thức chín: đó là hình bình hành.
+
+27
+00:02:15.071 --> 00:02:17.731
+Tam giác là một nửa, bốn phẩy năm.
+
+28
+00:02:18.000 --> 00:02:23.964
+Dấu của định thức cho biết điểm nằm bên trái hay bên phải một đường có hướng.
+
+29
+00:02:23.964 --> 00:02:29.308
+Đồ hoạ máy tính dùng phép thử này để biết điểm có nằm trong tam giác.
+
+30
+00:02:31.200 --> 00:02:35.241
+Trong ba chiều, định thức là hệ số co giãn thể tích.
+
+31
+00:02:35.241 --> 00:02:40.603
+Với ma trận tam giác trên, nó bằng tích đường chéo: hai phẩy tám tám.
+
+32
+00:02:40.603 --> 00:02:46.431
+Kéo cột ba về mặt phẳng của hai cột kia: hộp dẹt lại, định thức bằng không.
+
+33
+00:02:48.500 --> 00:02:51.004
+Câu đố: ma trận ba, một, hai, k.
+
+34
+00:02:51.004 --> 00:02:56.559
+k bằng bao nhiêu thì diện tích bằng không, và k nào thì ô vuông bị lật?
+
+35
+00:02:56.559 --> 00:02:57.654
+Bình luận nhé.
+
