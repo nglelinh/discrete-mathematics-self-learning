@@ -9,7 +9,7 @@ lang: en
 excerpt: "Hàm chuyển đa trị của NFA, khái niệm đường chạy, ngôn ngữ chấp nhận L(N), so sánh với DFA và ví dụ chuỗi kết thúc bằng 01."
 ---
 
-> **Câu chuyện mở đầu:** Thiết kế DFA cho ngôn ngữ "ký tự thứ 10 tính từ cuối lên là `1`" đòi hỏi tới **$$2^{10} = 1024$$ trạng thái** — một cơn ác mộng vẽ tay! Nhưng nếu cho phép ô-tô-mát có "siêu năng lực" **đoán đúng thời điểm** và **phân thân chạy song song nhiều nhánh cùng lúc** (**NFA — Ô-tô-mát Không tất định**), bài toán đó chỉ cần đúng **11 trạng thái**! Bài học này giới thiệu sức mạnh thiết kế kỳ diệu của NFA.
+> **Câu chuyện mở đầu:** Thiết kế DFA cho ngôn ngữ "ký tự thứ 10 tính từ cuối lên là `1`" đòi hỏi tới **$$2^{10} = 1024$$ trạng thái** — một cơn ác mộng vẽ tay! Nhưng nếu cho phép ô-tô-mát có "siêu năng lực" **đoán đúng thời điểm** và **phân thân chạy song song nhiều nhánh cùng lúc** (**NFA — Ô-tô-mát Không tất định**), bài toán đó chỉ cần đúng **11 trạng thái**! Bài học này giới thiệu sức mạnh thiết kế linh hoạt của NFA.
 
 <div class="textbook-epigraph" markdown="1">
 

@@ -19,7 +19,7 @@ excerpt: "Giới thiệu hàm sinh (generating function) — công cụ đóng g
 </div>
 
 
-Hãy hình dung bạn có cả một dãy số vô hạn $$a_0, a_1, a_2, \dots$$ — thay vì giữ từng con số rời rạc trong đầu, bạn "treo" chúng lên một sợi dây phơi vô hạn gắn nhãn $$1, x, x^2, x^3, \dots$$ để tạo thành một biểu thức duy nhất $$G(x) = \sum_{n=0}^{\infty} a_n x^n$$. Phép đóng gói kỳ diệu ấy — gọi là **hàm sinh (generating function)** — biến những bài toán đếm tổ hợp hóc búa thành các phép nhân, chia đa thức hoàn toàn cơ học!
+Hãy hình dung bạn có cả một dãy số vô hạn $$a_0, a_1, a_2, \dots$$ — thay vì giữ từng con số rời rạc trong đầu, bạn "treo" chúng lên một sợi dây phơi vô hạn gắn nhãn $$1, x, x^2, x^3, \dots$$ để tạo thành một biểu thức duy nhất $$G(x) = \sum_{n=0}^{\infty} a_n x^n$$. Phép đóng gói gọn gàng ấy — gọi là **hàm sinh (generating function)** — biến những bài toán đếm tổ hợp hóc búa thành các phép nhân, chia đa thức hoàn toàn cơ học!
 
 **Mạch bài học:** Định nghĩa **hàm sinh thường (OGF)** và **chuỗi lũy thừa hình thức** $$\longrightarrow$$ từ điển ánh xạ giữa phép toán dãy và phép toán trên $$G(x)$$ $$\longrightarrow$$ các **hàm sinh chuẩn** (cấp số nhân, nhị thức mở rộng) $$\longrightarrow$$ ứng dụng đếm nghiệm nguyên và tổ hợp có ràng buộc.
 

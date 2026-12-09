@@ -9,7 +9,7 @@ lang: en
 excerpt: "Xây dựng half adder, full adder, bộ cộng lan truyền nhớ (ripple-carry) n-bit, mạch nhân không dấu bằng tích riêng phần, cùng các khối tổ hợp MUX, decoder và comparator."
 ---
 
-> **Câu chuyện mở đầu:** Máy tính của bạn vừa cộng hai số nguyên 64-bit chỉ trong **chưa đầy một phần tỷ giây** — làm thế nào những cổng AND, OR, XOR vô tri lại biết "cộng có nhớ" như học sinh tiểu học? Bí mật nằm ở cấu trúc xếp tầng kỳ diệu của **mạch tổ hợp**: ghép đúng **2 cổng (XOR + AND)** thành một bộ nửa cộng (Half Adder), ghép tiếp thành bộ cộng đủ (Full Adder), rồi giải quyết nút thắt "truyền nhớ gợn sóng" bằng mạch **Carry Lookahead** để tăng tốc vượt bậc!
+> **Câu chuyện mở đầu:** Máy tính của bạn vừa cộng hai số nguyên 64-bit chỉ trong **chưa đầy một phần tỷ giây** — làm thế nào những cổng AND, OR, XOR vô tri lại biết "cộng có nhớ" như học sinh tiểu học? Bí mật nằm ở cấu trúc xếp tầng gọn gàng của **mạch tổ hợp**: ghép đúng **2 cổng (XOR + AND)** thành một bộ nửa cộng (Half Adder), ghép tiếp thành bộ cộng đủ (Full Adder), rồi giải quyết nút thắt "truyền nhớ gợn sóng" bằng mạch **Carry Lookahead** để tăng tốc vượt bậc!
 
 <div class="textbook-epigraph" markdown="1">
 
@@ -624,7 +624,7 @@ Số đối của $$B$$ trong biểu diễn bù 2 là $$\bar B + 1$$. Do đó, t
 
 1. Half adder: $$S = A \oplus B$$, $$C = AB$$ (không có bit nhớ vào).  
 2. Full adder: $$S = A \oplus B \oplus C_{in}$$, $$C_{out} = AB + AC_{in} + BC_{in}$$.  
-3. Bộ cộng $$n$$-bit lan truyền nhớ (ripple-carry) ghép nối tiếp $$n$$ tầng full adder, có độ trễ nhớ tỉ lệ tuyến tính theo $$n$$.  
+3. Bộ cộng $$n$$-bit lan truyền nhớ (ripple-carry) ghép nối tiếp $$n$$ tầng full adder, có độ trễ nhớ tỷ lệ tuyến tính theo $$n$$.  
 4. Mạch nhân mảng không dấu dùng $$n^2$$ cổng AND tạo tích riêng phần kết hợp mạng cộng theo cột.  
 5. MUX, decoder và comparator thực hiện các chức năng chọn kênh, giải mã one-hot và so sánh trong datapath.
 

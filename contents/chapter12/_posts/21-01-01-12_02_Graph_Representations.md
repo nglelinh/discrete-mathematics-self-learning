@@ -135,7 +135,7 @@ Tổng độ dài tất cả các danh sách bằng $$2\vert E\vert  = 8$$ do m�
 
 | Tiêu chí | Ma trận kề | Danh sách kề |
 |:---|:---|:---|
-| Bộ nhớ | $$O(n^2)$$ — cố định theo số đỉnh | $$O(n+m)$$ — tỉ lệ với số đỉnh và số cạnh |
+| Bộ nhớ | $$O(n^2)$$ — cố định theo số đỉnh | $$O(n+m)$$ — tỷ lệ với số đỉnh và số cạnh |
 | Kiểm tra cạnh | $$O(1)$$ | $$O(\deg)$$ |
 | Duyệt toàn bộ đồ thị (BFS/DFS) | Quét tới $$O(n^2)$$ ô | Chỉ xét đúng các cạnh hiện có: $$O(n+m)$$ |
 | Đồ thị $$n = 10^6$$, $$m \approx 3\cdot 10^6$$ | Hàng terabyte — không khả thi | Cỡ vài chục megabyte cộng chi phí quản lý |
@@ -301,7 +301,7 @@ Thao tác trả về tham chiếu đến danh sách mất $$O(1)$$; việc duy�
 ## Tóm tắt
 
 1. **Ma trận kề** cho phép kiểm tra cạnh trong $$O(1)$$ với chi phí bộ nhớ $$O(n^2)$$.
-2. **Danh sách kề** chiếm bộ nhớ $$O(n+m)$$ và duyệt láng giềng tỉ lệ với bậc đỉnh, phù hợp cho đồ thị thưa và các thuật toán duyệt như BFS/DFS.
+2. **Danh sách kề** chiếm bộ nhớ $$O(n+m)$$ và duyệt láng giềng tỷ lệ với bậc đỉnh, phù hợp cho đồ thị thưa và các thuật toán duyệt như BFS/DFS.
 3. Lựa chọn biểu diễn ảnh hưởng trực tiếp đến **độ phức tạp thuật toán**, không chỉ là chi tiết cài đặt.
 4. Với đồ thị có hướng và có trọng số, cả hai biểu diễn đều mở rộng tự nhiên bằng cách giữ đúng hướng cạnh và lưu thêm cặp $$(j,w)$$.
 

@@ -18,7 +18,7 @@ excerpt: "Trình bày lực lượng tập hợp, tập lũy thừa, nguyên lý
    Hai tập $$A$$ và $$B$$ có cùng lực lượng ($$\vert A \vert = \vert B \vert$$) khi và chỉ khi tồn tại một ánh xạ 1–1 và lên (song ánh) giữa chúng—một định nghĩa hoạt động mượt mà cho cả tập hữu hạn lẫn vô hạn!
 
 2. **Tập đếm được (Countable — $$\aleph_0$$)**:
-   Một tập vô hạn là **đếm được** nếu ta có thể lập danh sách đánh số $$a_1, a_2, a_3, \dots$$ khớp 1–1 với $$\mathbb{N}$$. Điều kỳ diệu: tập số nguyên $$\mathbb{Z}$$ và cả tập phân số $$\mathbb{Q}$$ đều **đếm được** (cùng kích thước với $$\mathbb{N}$$!).
+   Một tập vô hạn là **đếm được** nếu ta có thể lập danh sách đánh số $$a_1, a_2, a_3, \dots$$ khớp 1–1 với $$\mathbb{N}$$. Điểm đáng chú ý: tập số nguyên $$\mathbb{Z}$$ và cả tập phân số $$\mathbb{Q}$$ đều **đếm được** (cùng kích thước với $$\mathbb{N}$$!).
 
 3. **Tập không đếm được (Uncountable) & Lập luận đường chéo Cantor**:
    Tập số thực $$\mathbb{R}$$ và tập lũy thừa $$\mathcal{P}(\mathbb{N})$$ là **không đếm được**: mọi nỗ lực lập danh sách toàn bộ chúng đều bỏ sót ít nhất một phần tử mới tạo ra bằng cách lật chữ số/bit trên đường chéo chính.

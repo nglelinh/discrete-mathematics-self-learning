@@ -26,7 +26,7 @@ Sau các bài 20.1–20.13, bạn đã có **ngôn ngữ chuẩn** để đọc 
 ![Lộ trình Nghiên cứu Độ phức tạp Tính toán]({{ site.baseurl }}/img/course/complexity_research_roadmap.svg)
 
 1. **Từ Bài toán Thực tế đến Khung phân tích Độ phức tạp**:
-   Khi gặp một bài toán mới (ví dụ xếp lịch thi, định tuyến xe điện), nhà nghiên cứu luôn chạy qua 4 câu hỏi theo thứ tự: (1) Có thuộc $$P$$ không? (2) Nếu NP-hard, có tham số nhỏ $$k$$ để thiết kế thuật toán FPT không? (3) Có thuật toán xấp xỉ tỉ lệ hằng số không? (4) Mã hóa sang SAT/ILP chạy thực nghiệm ra sao?
+   Khi gặp một bài toán mới (ví dụ xếp lịch thi, định tuyến xe điện), nhà nghiên cứu luôn chạy qua 4 câu hỏi theo thứ tự: (1) Có thuộc $$P$$ không? (2) Nếu NP-hard, có tham số nhỏ $$k$$ để thiết kế thuật toán FPT không? (3) Có thuật toán xấp xỉ tỷ lệ hằng số không? (4) Mã hóa sang SAT/ILP chạy thực nghiệm ra sao?
 2. **Công cụ thực nghiệm (CDCL SAT Solver & ILP/CP-SAT)**:
    Hiểu cách mã hóa ràng buộc thực tế sang CNF (dùng `PySAT`, `Z3`, `OR-Tools`) giúp biến các bộ giải công nghiệp hàng đầu thế giới thành "động cơ giải thuê" cho bài toán NP-hard của mình.
 3. **Kỷ luật viết chứng minh & Đọc bài báo theo tầng**:
@@ -79,7 +79,7 @@ Các bộ giải tiêu biểu gồm: **SAT** (Kissat, Glucose), **SMT** (Z3) và
 |:---:|:---|:---|
 | 1–2 | Ôn 20.1–20.6 và làm lại các bài chứng minh | Sổ tay tổng hợp bổ đề |
 | 3–4 | Học 20.7–20.10 | 2 phép rút gọn viết tay hoàn chỉnh |
-| 5 | Ôn 20.11 (VC tỉ lệ 2) và đọc Christofides | 1 chứng minh + 1 bản tóm tắt |
+| 5 | Ôn 20.11 (VC tỷ lệ 2) và đọc Christofides | 1 chứng minh + 1 bản tóm tắt |
 | 6 | Học 20.12 (FPT cho VC) và 1 kỹ thuật kernel | Mã nguồn thuật toán cây tìm kiếm |
 | 7 | Học 20.13 (ETH và năm thế giới Impagliazzo) | Bài viết tổng hợp khoảng 1500 từ |
 | 8 | Hệ thống lại Sipser và Arora–Barak | Bản tóm tắt cô đọng 4 trang |
@@ -136,7 +136,7 @@ Giả sử bạn gặp bài toán **Xếp lịch coi thi đại học** sao cho 
 
 ## Bài tập cuối chương
 
-1. **Hồ sơ chứng minh:** biên soạn một tệp PDF gọn gồm 3 chứng minh đầy đủ (tính bắc cầu của $$\le_p$$, xấp xỉ tỉ lệ 2 cho VC và rút gọn $$3\mathrm{SAT}\le_p\mathrm{IS}$$).
+1. **Hồ sơ chứng minh:** biên soạn một tệp PDF gọn gồm 3 chứng minh đầy đủ (tính bắc cầu của $$\le_p$$, xấp xỉ tỷ lệ 2 cho VC và rút gọn $$3\mathrm{SAT}\le_p\mathrm{IS}$$).
 2. **Bản đồ tài liệu:** chọn 1 bài toán từ danh mục Garey–Johnson và khảo sát 5 trích dẫn nghiên cứu gần đây về nó.
 3. **Đề cương 4 trang:** viết đề cương nghiên cứu theo cấu trúc khung bài báo ở trên.
 4. **Trình bày seminar:** chuẩn bị bài nói 25 phút về định lý Cook–Levin hoặc một phép rút gọn dùng gadget.

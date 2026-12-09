@@ -11,7 +11,7 @@ excerpt: "Bài đọc mở rộng nối nền tảng lý thuyết hàm số vớ
 ---
 
 
-Thập niên 1930 chứng kiến một cuộc hội tụ kỳ diệu trong lịch sử khoa học máy tính: Alonzo Church định nghĩa tính toán bằng phép gọi hàm thuần túy (*Lambda Calculus*), còn Alan Turing mô hình hóa nó bằng một cỗ máy băng giấy cơ học—và cả hai thế giới tưởng chừng đối lập ấy hóa ra lại tương đương nhau tuyệt đối. Từ nền móng đó, khái niệm **hàm số** đã tiến hóa xuyên suốt gần một thế kỷ để trở thành xương sống của lập trình hàm (`map`/`filter`/`reduce`), hàm băm mật mã SHA-256, thiết kế API và các mạng nơ-ron học sâu ngày nay.
+Thập niên 1930 chứng kiến một sự gặp gỡ quan trọng trong lịch sử khoa học máy tính: Alonzo Church định nghĩa tính toán bằng phép gọi hàm thuần túy (*Lambda Calculus*), còn Alan Turing mô hình hóa nó bằng một cỗ máy băng giấy cơ học—và cả hai thế giới tưởng chừng đối lập ấy hóa ra lại tương đương nhau tuyệt đối. Từ nền móng đó, khái niệm **hàm số** đã tiến hóa xuyên suốt gần một thế kỷ để trở thành xương sống của lập trình hàm (`map`/`filter`/`reduce`), hàm băm mật mã SHA-256, thiết kế API và các mạng nơ-ron học sâu ngày nay.
 
 Ở các mục trước, chúng ta đã xây dựng nền tảng lý thuyết về hàm số. Mục bổ sung này kết nối khái niệm hàm toán học với hàm tính toán được, lập trình hàm, hàm băm mật mã, thiết kế API và mô hình học máy.
 

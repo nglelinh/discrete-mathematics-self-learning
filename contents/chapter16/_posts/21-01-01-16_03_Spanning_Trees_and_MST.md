@@ -9,7 +9,7 @@ lang: en
 excerpt: "Cây khung, cây khung nhỏ nhất (MST), tính chất tham lam (cut property), thuật toán Kruskal (Union–Find) và Prim (hàng đợi ưu tiên), độ phức tạp và ứng dụng mạng."
 ---
 
-> **Câu chuyện mở đầu:** Công ty điện lực cần kéo cáp quang kết nối $$n$$ thành phố với **tổng chi phí thấp nhất**. Họ không cần mọi cặp thành phố đều có đường nối trực tiếp — chỉ cần tất cả thông suốt với nhau (một **cây khung nhỏ nhất — MST**). Kỳ diệu thay, dù phần lớn các bài toán tối ưu trên đồ thị đều rất khó, với MST thì **chiến lược tham lam (Greedy)** lại cho ra **đáp án tối ưu toàn cục 100%** nhờ hai thuật toán kinh điển **Kruskal** và **Prim**!
+> **Câu chuyện mở đầu:** Công ty điện lực cần kéo cáp quang kết nối $$n$$ thành phố với **tổng chi phí thấp nhất**. Họ không cần mọi cặp thành phố đều có đường nối trực tiếp — chỉ cần tất cả thông suốt với nhau (một **cây khung nhỏ nhất — MST**). Điểm thuận lợi là dù phần lớn các bài toán tối ưu trên đồ thị đều rất khó, với MST thì **chiến lược tham lam (Greedy)** lại cho ra **đáp án tối ưu toàn cục 100%** nhờ hai thuật toán kinh điển **Kruskal** và **Prim**!
 
 <div class="textbook-epigraph" markdown="1">
 

@@ -27,7 +27,7 @@ excerpt: "Áp dụng hàm sinh để giải quan hệ truy hồi theo quy trình
 <p class="textbook-figure-caption" data-figure="11.6">Dãy Fibonacci $$F_n=F_{n-1}+F_{n-2}$$ — ví dụ kinh điển cho phương pháp giải truy hồi bằng hàm sinh.</p>
 ![Hàm sinh của dãy Fibonacci]({{ site.baseurl }}/img/course/Contour_graph_of_generating_function_for_Fibonacci_numbers.png)
 
-<p class="textbook-figure-caption" data-figure="11.7">Đồ thị đường mức của hàm sinh Fibonacci: nhân truy hồi với $$x^n$$ rồi lấy tổng theo $$n$$ giúp chuyển hệ thức đệ quy thành phương trình theo $$G(x)$$.</p>
+<p class="textbook-figure-caption" data-figure="11.7">Đồ thị đường đồng mức của hàm sinh Fibonacci: nhân truy hồi với $$x^n$$ rồi lấy tổng theo $$n$$ giúp chuyển hệ thức đệ quy thành phương trình theo $$G(x)$$.</p>
 ![Khai triển chuỗi lũy thừa]({{ site.baseurl }}/img/course/Za_by_Power_Series_Expansion.png)
 
 ## Mục tiêu học tập

@@ -21,7 +21,7 @@ excerpt: "Định nghĩa hình thức máy Turing bộ 7, cấu hình và bướ
 
 <p class="textbook-figure-caption" data-figure="18.6">Băng đọc/ghi vô hạn cung cấp bộ nhớ không bị giới hạn như ở DFA.</p>
 
-Năm 1936, khi máy tính điện tử còn chưa ra đời, Alan Turing ngồi tự hỏi: *"Một người tính toán cầm bút chì và cuốn vở kẻ ô có thể làm được những phép tính nào?"* Để trả lời câu hỏi đó, ông rút gọn toàn bộ hành động tính toán của con người thành một thiết bị cực kỳ tối giản: một cuộn băng giấy dài vô hạn chia thành từng ô, một đầu đọc/ghi chỉ di chuyển từng ô sang trái hoặc phải, và một bảng quy tắc hữu hạn. Điều kỳ diệu là mô hình tưởng chừng thô sơ ấy lại mạnh ngang ngửa với mọi siêu máy tính hiện đại ngày nay.
+Năm 1936, khi máy tính điện tử còn chưa ra đời, Alan Turing ngồi tự hỏi: *"Một người tính toán cầm bút chì và cuốn vở kẻ ô có thể làm được những phép tính nào?"* Để trả lời câu hỏi đó, ông rút gọn toàn bộ hành động tính toán của con người thành một thiết bị cực kỳ tối giản: một cuộn băng giấy dài vô hạn chia thành từng ô, một đầu đọc/ghi chỉ di chuyển từng ô sang trái hoặc phải, và một bảng quy tắc hữu hạn. Điều đáng chú ý là mô hình tưởng chừng đơn giản ấy lại mạnh ngang ngửa với mọi siêu máy tính hiện đại ngày nay.
 
 ## Kiến thức cần nhớ: Ba trụ cột của Máy Turing
 

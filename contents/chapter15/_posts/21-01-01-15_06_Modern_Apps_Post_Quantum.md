@@ -34,7 +34,7 @@ FIPS 203 quy định các bộ tham số ML-KEM-512, ML-KEM-768 và ML-KEM-1024.
 
 ### Kiến thức cần nhớ: Chuẩn Mật mã Hậu lượng tử NIST (2024) và Bài toán Mạng tinh thể (LWE)
 - **Nguy cơ từ Thuật toán Shor:** Máy tính lượng tử đủ lớn có thể giải phân tích thừa số (RSA) và logarit rời rạc (ECC) trong thời gian đa thức. Tháng 8/2024, NIST chính thức ban hành các chuẩn hậu lượng tử đầu tiên: **ML-KEM (FIPS 203 — Kyber)** cho trao đổi khóa và **ML-DSA (FIPS 204 — Dilithium)**, **SLH-DSA (FIPS 205)** cho chữ ký số.
-- **Bài toán Học có Nhiễu (LWE — Learning With Errors):** Giải hệ tuyến tính $$A\mathbf{s} \equiv \mathbf{b} \pmod q$$ bằng khử Gauss cực dễ, nhưng chỉ cần cộng thêm một vectơ **nhiễu nhỏ $$\mathbf{e}$$** ($$\mathbf{b} \equiv A\mathbf{s} + \mathbf{e} \pmod q$$), bài toán trở nên khó tương đương tìm vectơ ngắn nhất trên mạng tinh thể nhiều chiều — chống chịu được cả máy tính lượng tử!
+- **Bài toán Học có Nhiễu (LWE — Learning With Errors):** Giải hệ tuyến tính $$A\mathbf{s} \equiv \mathbf{b} \pmod q$$ bằng khử Gauss cực dễ, nhưng chỉ cần cộng thêm một vector **nhiễu nhỏ $$\mathbf{e}$$** ($$\mathbf{b} \equiv A\mathbf{s} + \mathbf{e} \pmod q$$), bài toán trở nên khó tương đương tìm vector ngắn nhất trên mạng tinh thể nhiều chiều — chống chịu được cả máy tính lượng tử!
 
 ### Ví dụ tính tay làm từng bước: Quan sát Nhiễu LWE làm hỏng Khử Gauss modulo $$q = 17$$
 Giả sử khóa bí mật là $$\mathbf{s} = (3, 5)^\top \in \mathbb{Z}_{17}^2$$:

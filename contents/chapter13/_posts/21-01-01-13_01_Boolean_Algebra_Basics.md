@@ -24,7 +24,7 @@ Năm 1854, George Boole xuất bản cuốn *The Laws of Thought* với tham v�
 
 ## Kiến thức cần nhớ: Đại số Boole trừu tượng khác gì đại số số thực thông thường?
 
-- **Tính phân phối kép (Dual Distributivity):** Trong số thực, phép nhân phân phối qua phép cộng ($$a(b+c)=ab+ac$$) nhưng phép cộng **không** phân phối qua phép nhân. Trong đại số Boole, **cả hai chiều đều đúng**: $$x + (y \cdot z) = (x + y)(x + z)$$ — nguồn gốc của nhiều phép rút gọn mạch kỳ diệu!
+- **Tính phân phối kép (Dual Distributivity):** Trong số thực, phép nhân phân phối qua phép cộng ($$a(b+c)=ab+ac$$) nhưng phép cộng **không** phân phối qua phép nhân. Trong đại số Boole, **cả hai chiều đều đúng**: $$x + (y \cdot z) = (x + y)(x + z)$$ — nguồn gốc của nhiều phép rút gọn mạch hiệu quả!
 - **Nguyên lý Đối ngẫu (Duality Principle):** Nếu một đẳng thức đúng trong mọi đại số Boole, thì khi ta hoán đổi đồng thời $$+ \leftrightarrow \cdot$$ và $$0 \leftrightarrow 1$$, đẳng thức mới thu được **tự động đúng mà không cần chứng minh lại**!
 - **Đẳng cấu giữa ba thế giới (Logic – Tập hợp – Mạch số):** Đại số mệnh đề ($$\lor, \land, \neg, F, T$$), đại số tập hợp ($$\cup, \cap, \overline{\cdot}, \emptyset, U$$) và mạch cổng số ($$\text{OR}, \text{AND}, \text{NOT}, 0, 1$$) thực chất là **cùng một cấu trúc đại số Boole** khoác ba chiếc áo ký hiệu khác nhau.
 

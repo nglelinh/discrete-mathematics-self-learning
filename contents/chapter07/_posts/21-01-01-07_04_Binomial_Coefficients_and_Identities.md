@@ -11,7 +11,7 @@ excerpt: "Hệ số nhị thức, định lý nhị thức, tam giác Pascal và
 ---
 
 
-Khai triển đa thức $$(a+b)^5$$ cho dãy hệ số `1, 5, 10, 10, 5, 1`; đếm số tập con theo kích thước của tập 5 phần tử cũng ra đúng `1, 5, 10, 10, 5, 1`; đếm số đường đi ngắn nhất trên lưới ô vuông cũng chạm lại đúng hàng số ấy. **Hệ số nhị thức $$\binom{n}{k}$$** là sợi dây kỳ diệu nối liền đại số đa thức với tư duy tổ hợp—nơi nhiều đồng nhất thức tưởng như phức tạp bỗng trở nên trong suốt chỉ bằng một câu chuyện đếm hai cách.
+Khai triển đa thức $$(a+b)^5$$ cho dãy hệ số `1, 5, 10, 10, 5, 1`; đếm số tập con theo kích thước của tập 5 phần tử cũng ra đúng `1, 5, 10, 10, 5, 1`; đếm số đường đi ngắn nhất trên lưới ô vuông cũng chạm lại đúng hàng số ấy. **Hệ số nhị thức $$\binom{n}{k}$$** là cầu nối trực tiếp giữa đại số đa thức với tư duy tổ hợp—nơi nhiều đồng nhất thức tưởng như phức tạp bỗng trở nên trong suốt chỉ bằng một câu chuyện đếm hai cách.
 
 Ở mục trước, chúng ta đã học nguyên lý bù trừ. Mục này giới thiệu **hệ số nhị thức** và các **đồng nhất thức tổ hợp** — cầu nối trực tiếp giữa đại số và phép đếm.
 
