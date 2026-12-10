@@ -83,6 +83,13 @@
       {% endfor %}
     </div>
 
+    <div class="sidebar-section">
+      <h4 class="sidebar-section-heading">Tài liệu bổ trợ</h4>
+      <a class="sidebar-nav-item{% if page.url == '/nand2tetris/' %} active{% endif %}" href="{{ '/nand2tetris/' | absolute_url }}">
+        <span class="sidebar-nav-label">Nand2Tetris: Xây máy tính từ NAND</span>
+      </a>
+    </div>
+
     <span class="sidebar-nav-item">Currently v{{ site.version }}</span>
   </nav>
 

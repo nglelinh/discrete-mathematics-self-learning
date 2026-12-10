@@ -80,3 +80,8 @@ Mỗi mục trong giáo trình tuân theo cùng một khung: *mục tiêu học 
 </div>
 
 Phần còn lại của trang liệt kê đầy đủ hai mươi chương cùng tóm tắt nội dung từng chương. Chúng ta bắt đầu từ **Chương 1 — Logic Mệnh đề**.
+<div class="note-box" markdown="1">
+
+**Tài liệu bổ trợ — Nand2Tetris.** Muốn thấy đại số Boole, số bù hai, máy trạng thái và văn phạm biến thành một chiếc máy tính chạy được? Xem trang [Nand2Tetris: Xây máy tính từ cổng NAND]({{ '/nand2tetris/' | relative_url }}) — giới thiệu 12 project của khoá học và đối chiếu từng project với các bài trong giáo trình này.
+
+</div>
