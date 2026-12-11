@@ -153,6 +153,14 @@ Một trường đại học cấp mã sinh viên gồm 2 chữ cái in hoa (A�
 
 Quy tắc nhân thực chất là hệ quả trực tiếp của công thức tính lực lượng tích Descartes. Khi một tác vụ gồm $$k$$ bước nối tiếp, trong đó bước thứ $$i$$ có $$n_i$$ lựa chọn, mỗi cách hoàn thành tác vụ tương ứng với một phần tử trong tích Descartes của $$k$$ tập hợp có kích thước lần lượt là $$n_1, n_2, \ldots, n_k$$.
 
+### Video ngắn: Quy tắc cộng và quy tắc nhân (video)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/add-mult.mp4"></video>
+</div>
+
+Video dài 2 phút 47 giây (thuyết minh sẽ được thêm sau): chọn một món thì cộng (3+2=5), chọn combo thì nhân (3×2=6); Hà Nội–Đà Nẵng: 3 chuyến thẳng cộng 4×2 quá cảnh bằng 11 cách. Đố: PIN có ít nhất một chữ 9, có được cộng bốn vị trí không?
+
 ### Thử nghiệm: cây quy tắc cộng và nhân
 
 Tính số cách từ các nút lá lên gốc và quan sát lý do quy tắc cộng đòi hỏi các trường hợp phải rời nhau.
