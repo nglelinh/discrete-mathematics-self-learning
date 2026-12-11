@@ -53,6 +53,8 @@ markdown: kramdown
 
 # Analytics
 google_analytics_id: ""
+# Cloudflare Web Analytics (site token, public)
+cloudflare_analytics_token: "3fef8069a9e2442aa884d03715c68f40"
 
 # Explainer toolchain (Svelte/Vite source). Built bundles live in public/js/explainers/.
 exclude:
