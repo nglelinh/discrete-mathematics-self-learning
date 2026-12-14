@@ -23,7 +23,7 @@ Hãy tưởng tượng một máy bán nước tự động: nếu bạn bấm n
 
 Trong chương này, chúng ta nghiên cứu **hàm số** — ánh xạ gán cho mỗi phần tử thuộc miền xác định đúng một phần tử thuộc miền đích. Từ một mã định danh người dùng (user ID) trả về hồ sơ tương ứng, từ một chuỗi đầu vào tính ra giá trị băm, đến việc dùng chỉ số mảng để truy xuất đúng một phần tử, tất cả đều dựa trên cùng một ý tưởng toán học. Mục 6.1 bắt đầu từ định nghĩa hàm số, miền xác định, miền đích và các cách biểu diễn cơ bản.
 
-Trong toán rời rạc, hàm là một quan hệ đặc biệt thỏa mãn tính tồn tại và tính duy nhất; còn trong khoa học máy tính, hàm là mô hình đứng sau lời gọi hàm, ánh xạ khóa–giá trị, biến đổi dữ liệu và mã hóa. Điểm phần chính của hàm số là tính xác định: cùng một đầu vào phải luôn cho ra đúng một đầu ra.
+Trong toán rời rạc, hàm là một quan hệ đặc biệt thỏa mãn tính tồn tại và tính duy nhất; còn trong khoa học máy tính, hàm là mô hình đứng sau lời gọi hàm, ánh xạ khóa–giá trị, biến đổi dữ liệu và mã hóa. Điểm chính của hàm số là tính xác định: cùng một đầu vào phải luôn cho ra đúng một đầu ra.
 
 ## Kiến thức cần nhớ: Bốn phần chính định nghĩa nên khái niệm Hàm số
 

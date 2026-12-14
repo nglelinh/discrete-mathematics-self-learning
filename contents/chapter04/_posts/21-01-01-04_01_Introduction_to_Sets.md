@@ -62,7 +62,7 @@ Mọi đối tượng trong toán học rời rạc—từ đồ thị, quan h�
 
 ![Georg Cantor — cha đẻ lý thuyết tập hợp]({{ site.baseurl }}/img/course/Georg_Cantor_1894.jpg)
 
-<p class="textbook-figure-caption" data-figure="4.1">Georg Cantor (1845–1918), nhà toán học người Đức, người làm cơ sở cho lý thuyết tập hợp hiện đại.</p>
+<p class="textbook-figure-caption" data-figure="4.1">Georg Cantor (1845–1918), nhà toán học người Đức, người mở đường cho lý thuyết tập hợp hiện đại.</p>
 ### Ký hiệu cơ bản
 
 - Tập hợp: $$A, B, C, \ldots$$ (chữ cái in hoa).

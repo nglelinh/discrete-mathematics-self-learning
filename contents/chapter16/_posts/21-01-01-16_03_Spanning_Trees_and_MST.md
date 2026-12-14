@@ -53,7 +53,7 @@ Bài toán kết nối toàn bộ các trạm với **tổng chi phí cáp nhỏ
 
 Cho đồ thị vô hướng 4 đỉnh với 5 cạnh có trọng số:
 $$(A, B) = 1,\quad (B, C) = 2,\quad (A, C) = 3,\quad (C, D) = 4,\quad (B, D) = 5.$$
-Ta cần chọn hợp lý $$V - 1 = 3$$ cạnh theo thứ tự trọng số tăng dần:
+Ta cần chọn đúng $$V - 1 = 3$$ cạnh theo thứ tự trọng số tăng dần:
 1. Xét $$(A, B) = 1$$: $$A$$ và $$B$$ ở hai tập rời nhau $$\implies$$ **CHỌN** (nhóm: $$\{A,B\}, \{C\}, \{D\}$$).
 2. Xét $$(B, C) = 2$$: $$B$$ và $$C$$ ở hai tập rời nhau $$\implies$$ **CHỌN** (nhóm: $$\{A,B,C\}, \{D\}$$).
 3. Xét $$(A, C) = 3$$: $$A$$ và $$C$$ đã chung nhóm $$\{A,B,C\}$$ (thêm vào sẽ tạo chu trình $$A-B-C$$!) $$\implies$$ **BỎ QUA**!

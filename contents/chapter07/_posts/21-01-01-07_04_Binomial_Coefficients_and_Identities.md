@@ -210,7 +210,7 @@ $$
 $$
 <span class="textbook-equation-number" aria-hidden="true"></span>
 </div>
-**Chứng minh tổ hợp**: Xét bài toán chọn $$r$$ người từ một lớp gồm $$m$$ nam và $$n$$ nữ. Nếu chọn hợp lý $$i$$ nam và $$r-i$$ nữ thì có $$\binom{m}{i}\binom{n}{r-i}$$ cách. Cộng theo mọi $$i$$ từ $$0$$ đến $$r$$ cho tổng số cách bằng việc chọn trực tiếp $$r$$ người từ $$m+n$$ người.
+**Chứng minh tổ hợp**: Xét bài toán chọn $$r$$ người từ một lớp gồm $$m$$ nam và $$n$$ nữ. Nếu chọn đúng $$i$$ nam và $$r-i$$ nữ thì có $$\binom{m}{i}\binom{n}{r-i}$$ cách. Cộng theo mọi $$i$$ từ $$0$$ đến $$r$$ cho tổng số cách bằng việc chọn trực tiếp $$r$$ người từ $$m+n$$ người.
 
 ### Từ tam giác Pascal ra $$\pi$$
 

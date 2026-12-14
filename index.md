@@ -23,7 +23,7 @@ Bên dưới mọi mô hình trí tuệ nhân tạo, hệ cơ sở dữ liệu h
 
 $$\text{Đặc tả Logic \& Bất biến} \;\Longleftrightarrow\; \text{Cấu trúc Tổ hợp \& Đồ thị} \;\Longleftrightarrow\; \text{Thuật toán \& Giới hạn Tính toán}$$
 
-*Hiểu trực quan qua bài toán 30 giây:* Nếu $$n = 30$$ máy chủ trong trung tâm dữ liệu cần nối cáp trực tiếp đôi một với nhau (kiến trúc *full-mesh*), ta cần bao nhiêu sợi cáp? Dưới cách nhìn **Tổ hợp**, mỗi cặp máy chủ là một tổ hợp chập 2 nên cần $$\binom{30}{2} = \frac{30 \times 29}{2} = 435$$ sợi cáp. Dưới cách nhìn **Đồ thị**, đó là số cạnh của đồ thị đầy đủ $$K_{30}$$ — quá tốn kém so với một *cây khung* chỉ cần đúng $$n - 1 = 29$$ cạnh để giữ toàn mạng thông suốt. Và dưới cách nhìn **Độ phức tạp**, tốc độ tăng $$\Theta(n^2)$$ cảnh báo ngay vì sao kiến trúc mạng ngang hàng không thể mở rộng trực tiếp lên hàng triệu nút!
+*Hiểu trực quan qua bài toán 30 giây:* Nếu $$n = 30$$ máy chủ trong trung tâm dữ liệu cần nối cáp trực tiếp đôi một với nhau (kiến trúc *full-mesh*), ta cần bao nhiêu sợi cáp? Theo cách nhìn **Tổ hợp**, mỗi cặp máy chủ là một tổ hợp chập 2 nên cần $$\binom{30}{2} = \frac{30 \times 29}{2} = 435$$ sợi cáp. Theo cách nhìn **Đồ thị**, đó là số cạnh của đồ thị đầy đủ $$K_{30}$$ — quá tốn kém so với một *cây khung* chỉ cần đúng $$n - 1 = 29$$ cạnh để giữ toàn mạng thông suốt. Và theo cách nhìn **Độ phức tạp**, tốc độ tăng $$\Theta(n^2)$$ cảnh báo ngay vì sao kiến trúc mạng ngang hàng không thể mở rộng trực tiếp lên hàng triệu nút!
 
 </div>
 

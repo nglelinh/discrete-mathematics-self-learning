@@ -59,7 +59,7 @@ Georg Cantor làm cơ sở cho lý thuyết tập hợp hiện đại, và câu 
 
 ![Georg Cantor]({{ site.baseurl }}/img/course/Georg_Cantor_1894.jpg)
 
-<p class="textbook-figure-caption" data-figure="4.21">Georg Cantor (1845–1918) — người làm cơ sở cho lý thuyết tập hợp.</p>
+<p class="textbook-figure-caption" data-figure="4.21">Georg Cantor (1845–1918) — người mở đường cho lý thuyết tập hợp.</p>
 
 Tuy nhiên, Bertrand Russell đã chỉ ra một **nghịch lý** khi định nghĩa tập hợp một cách tự do không ràng buộc: xét tập hợp tất cả các tập hợp **không** chứa chính nó. Nếu tập hợp này chứa chính nó thì theo định nghĩa nó không được chứa chính nó; ngược lại, nếu nó không chứa chính nó thì theo định nghĩa nó lại phải chứa chính nó, dẫn đến mâu thuẫn logic.
 

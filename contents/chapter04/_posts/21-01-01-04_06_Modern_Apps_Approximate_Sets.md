@@ -36,7 +36,7 @@ Một tập hữu hạn $$S \subseteq U$$ được xác định hoàn toàn bở
 
 Trong bài báo trên *ACM JEA* năm 2022, Graf và Lemire đề xuất *binary fuse filter* với dung lượng lưu trữ chỉ cách cận dưới lý thuyết thông tin khoảng **13%** (còn khoảng **8%** nếu chấp nhận truy vấn chậm hơn), đồng thời có tốc độ xây dựng thường nhanh gấp hơn hai lần so với xor filter. Nhóm tác giả cũng so sánh cấu trúc này với Bloom filter, blocked Bloom, cuckoo, ribbon và xor filter.
 
-Dưới cách nhìn toán rời rạc: đối tượng được lưu vẫn là một cách biểu diễn của **tập hợp**; dương tính giả là hệ quả tất yếu của nguyên lý chuồng bồ câu khi số bit lưu trữ nhỏ hơn $$\log_2 \binom{\vert U\vert}{\vert S\vert}$$; và các tham số kỹ sư lựa chọn — gồm $$\vert S\vert$$, độ rộng dấu vân tay (fingerprint) và xác suất sai số — vẫn là những tham số của bài toán biểu diễn tập hợp.
+Theo cách nhìn toán rời rạc: đối tượng được lưu vẫn là một cách biểu diễn của **tập hợp**; dương tính giả là hệ quả tất yếu của nguyên lý chuồng bồ câu khi số bit lưu trữ nhỏ hơn $$\log_2 \binom{\vert U\vert}{\vert S\vert}$$; và các tham số kỹ sư lựa chọn — gồm $$\vert S\vert$$, độ rộng dấu vân tay (fingerprint) và xác suất sai số — vẫn là những tham số của bài toán biểu diễn tập hợp.
 
 Bạn nên đọc phần này sau các mục tập hợp bắt buộc để thấy một ví dụ từ năm 2022 về cách hệ thống thực tế mã hóa tập hợp khi bộ nhớ RAM bị giới hạn.
 

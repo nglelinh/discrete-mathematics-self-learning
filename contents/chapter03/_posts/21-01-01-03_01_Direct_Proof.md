@@ -67,7 +67,7 @@ Chạy thử một hàm với 1.000 số chẵn thấy bình phương của chú
 
 ![Chân dung Euclid]({{ site.baseurl }}/img/course/Euclid.jpg)
 
-<p class="textbook-figure-caption" data-figure="3.1">Euclid — tác giả *Elements*, người làm cơ sở cho mô hình chứng minh trực tiếp từ giả thiết đến kết luận qua các bước suy luận hợp lệ.</p>
+<p class="textbook-figure-caption" data-figure="3.1">Euclid — tác giả *Elements*, người mở đường cho mô hình chứng minh trực tiếp từ giả thiết đến kết luận qua các bước suy luận hợp lệ.</p>
 #### Minh họa trực quan: Cấu trúc chứng minh như một "đường hầm"
 
 ```

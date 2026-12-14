@@ -6,7 +6,7 @@ date: 2021-01-01
 order: 12
 required: false
 lang: en
-excerpt: "Phân tích bài toán mã đi tuần (Knight's Tour) dưới cách nhìn đồ thị Hamilton, hiện tượng bùng nổ tổ hợp trong quay lui (backtracking) và quy tắc heuristic Warnsdorf."
+excerpt: "Phân tích bài toán mã đi tuần (Knight's Tour) theo cách nhìn đồ thị Hamilton, hiện tượng bùng nổ tổ hợp trong quay lui (backtracking) và quy tắc heuristic Warnsdorf."
 ---
 
 Một quân mã nhỏ bé nhảy theo hình chữ L trên bàn cờ vua 64 ô có thể đi qua **đúng mọi ô mỗi ô một lần** hay không? Câu đố giải trí từ thế kỷ thứ 9 này thực ra là bài toán kinh điển mở cửa vào hai phần chính lớn của khoa học máy tính: **tìm kiếm quay lui (backtracking)** và **độ phức tạp NP-hard của đường đi Hamilton**.

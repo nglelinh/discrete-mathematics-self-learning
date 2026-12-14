@@ -135,7 +135,7 @@ Như đã trình bày ở Mục 1.4, mọi công thức Boolean đều có thể
 2. **Dễ phát hiện mâu thuẫn**: Nếu xuất hiện đồng thời clause $$(p)$$ và $$(\neg p)$$ thì công thức chắc chắn không thỏa mãn.
 3. **Hỗ trợ lan truyền đơn vị (unit propagation)**: Nếu một clause chỉ còn đúng 1 literal chưa gán, ta buộc phải gán giá trị làm literal đó đúng.
 
-### Minh họa: CNF dưới cách nhìn ràng buộc
+### Minh họa: CNF theo cách nhìn ràng buộc
 
 ```python
 # CNF: (p ∨ q) ∧ (¬p ∨ r) ∧ (q ∨ ¬r)

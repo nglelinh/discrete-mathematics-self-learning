@@ -23,7 +23,7 @@ Một danh sách sinh viên và một danh sách môn học đứng tách rời 
 
 Trong chương này, chúng ta nghiên cứu **quan hệ** — cấu trúc toán học mô tả cách các đối tượng liên kết với nhau. Trong cơ sở dữ liệu, đồ thị hay hệ thống phân quyền, điều quan trọng không chỉ là tập hợp có những phần tử nào, mà còn là chúng **liên hệ** với nhau ra sao. Mục 5.1 giới thiệu định nghĩa quan hệ như tập con của tích Descartes, các cách biểu diễn cơ bản và những ứng dụng trực tiếp trong khoa học máy tính.
 
-Dưới cách nhìn toán học, quan hệ hai ngôi là một tập con của tích Descartes $$A \times B$$; dưới cách nhìn khoa học máy tính, đây là nền tảng của mô hình cơ sở dữ liệu quan hệ, ma trận kề, mô hình trạng thái và hệ thống phân quyền. Khi đã biểu diễn bài toán dưới dạng quan hệ, ta có thể phân tích các tính chất như phản xạ, đối xứng, bắc cầu và suy diễn thêm các liên kết mới ở các mục tiếp theo.
+Theo cách nhìn toán học, quan hệ hai ngôi là một tập con của tích Descartes $$A \times B$$; theo cách nhìn khoa học máy tính, đây là nền tảng của mô hình cơ sở dữ liệu quan hệ, ma trận kề, mô hình trạng thái và hệ thống phân quyền. Khi đã biểu diễn bài toán dưới dạng quan hệ, ta có thể phân tích các tính chất như phản xạ, đối xứng, bắc cầu và suy diễn thêm các liên kết mới ở các mục tiếp theo.
 
 ## Kiến thức cần nhớ: Bốn cách nhìn chính về Quan hệ Hai ngôi
 

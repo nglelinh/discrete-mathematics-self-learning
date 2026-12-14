@@ -236,7 +236,7 @@ $$
 $$
 <span class="textbook-equation-number" aria-hidden="true"></span>
 </div>
-Mỗi hạng tử thu được bằng cách chọn một biến từ mỗi ngoặc rồi nhân lại. Để nhận hạng tử $$x_1^{k_1}x_2^{k_2}\cdots x_m^{k_m}$$ với $$k_1+\cdots+k_m=n$$, ta phải chọn hợp lý $$k_1$$ ngoặc lấy $$x_1$$, $$k_2$$ ngoặc lấy $$x_2$$, …, và $$k_m$$ ngoặc lấy $$x_m$$. Số cách chọn chính là số hoán vị của đa tập gồm $$n$$ bước chọn, trong đó có $$k_i$$ bước cùng lấy $$x_i$$:
+Mỗi hạng tử thu được bằng cách chọn một biến từ mỗi ngoặc rồi nhân lại. Để nhận hạng tử $$x_1^{k_1}x_2^{k_2}\cdots x_m^{k_m}$$ với $$k_1+\cdots+k_m=n$$, ta phải chọn đúng $$k_1$$ ngoặc lấy $$x_1$$, $$k_2$$ ngoặc lấy $$x_2$$, …, và $$k_m$$ ngoặc lấy $$x_m$$. Số cách chọn chính là số hoán vị của đa tập gồm $$n$$ bước chọn, trong đó có $$k_i$$ bước cùng lấy $$x_i$$:
 
 <div class="textbook-equation" markdown="1">
 $$

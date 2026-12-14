@@ -79,7 +79,7 @@ Các phép toán như chọn (selection), chiếu (projection), kết nối (joi
 
 ## Phần 3: Quan hệ trong mạng xã hội và đồ thị
 
-### Mạng xã hội dưới cách nhìn quan hệ
+### Mạng xã hội theo cách nhìn quan hệ
 
 Trên các nền tảng như Facebook, LinkedIn hay X, mỗi người dùng là một đỉnh và mỗi tương tác giữa họ là một cặp thuộc một quan hệ, chẳng hạn `follows(A, B)`, `friends(A, B)`, `works_with(A, B)` hoặc `likes(A, Post42)`. Khi số lượng bản ghi tăng lên hàng tỷ, các quan hệ này trở thành đối tượng của phân tích đồ thị ở quy mô công nghiệp.
 

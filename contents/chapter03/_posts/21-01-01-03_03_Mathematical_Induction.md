@@ -167,7 +167,7 @@ Chú ý điểm khởi đầu không phải lúc nào cũng là $$n = 1$$! Với
 3. **Không nêu rõ mục tiêu**: Biến đổi dài dòng nhưng không ghi rõ biểu thức cần chứng minh cho $$P(k+1)$$.
 4. **Thay chứng minh bằng ví dụ**: Kiểm tra một số giá trị đầu không thể thay thế chứng minh quy nạp.
 5. **Nhầm chiều suy luận**: Phải đi từ giả thiết $$P(k)$$ để suy ra $$P(k+1)$$, không được giả sử cả hai cùng đúng.
-6. **Bỏ qua điều kiện miền giá trị**: Có những mệnh đề chỉ đúng từ một ngưỡng nhất định (ví dụ $$n \ge 4$$ hoặc $$n \ge 5$$), nên phải chọn hợp lý $$n_0$$ ở bước cơ sở.
+6. **Bỏ qua điều kiện miền giá trị**: Có những mệnh đề chỉ đúng từ một ngưỡng nhất định (ví dụ $$n \ge 4$$ hoặc $$n \ge 5$$), nên phải chọn đúng $$n_0$$ ở bước cơ sở.
 
 ## Ví dụ 1: Tổng của $$n$$ số tự nhiên đầu tiên
 

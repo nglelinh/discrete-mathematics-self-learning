@@ -52,7 +52,7 @@ Georg Cantor đã xây dựng lý thuyết tập hợp thành ngôn ngữ chung 
 
 ![Georg Cantor]({{ site.baseurl }}/img/course/Georg_Cantor_1894.jpg)
 
-<p class="textbook-figure-caption" data-figure="9.18">Georg Cantor (1845–1918) — người làm cơ sở cho lý thuyết tập hợp hiện đại.</p>
+<p class="textbook-figure-caption" data-figure="9.18">Georg Cantor (1845–1918) — người mở đường cho lý thuyết tập hợp hiện đại.</p>
 
 Không lâu sau đó, Bertrand Russell chỉ ra một nghịch lý nổi tiếng: xét tập hợp chứa tất cả các tập hợp **không** chứa chính nó. Tập này có chứa chính nó không? Nếu có thì trái định nghĩa; nếu không thì theo định nghĩa nó lại phải chứa chính nó. Mâu thuẫn này buộc toán học phải xây dựng lý thuyết tập hợp chặt chẽ hơn.
 

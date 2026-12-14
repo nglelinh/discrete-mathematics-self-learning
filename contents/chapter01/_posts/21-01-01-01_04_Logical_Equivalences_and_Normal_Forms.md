@@ -415,7 +415,7 @@ $$
 
 #### Minh họa: CNF như danh sách ràng buộc
 
-Xét CNF dưới cách nhìn lập trình:
+Xét CNF theo cách nhìn lập trình:
 
 ```python
 # CNF: (p ∨ q) ∧ (¬p ∨ r) ∧ (q ∨ ¬r)
