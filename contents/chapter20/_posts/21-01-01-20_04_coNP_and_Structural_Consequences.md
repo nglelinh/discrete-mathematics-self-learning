@@ -27,7 +27,7 @@ Nếu lớp $$NP$$ đặc trưng cho các bài toán có chứng chỉ ngắn ch
 
 1. **Định nghĩa $$\mathrm{coNP} = \{L \mid \overline{L} \in NP\}$$**:
    Một bài toán thuộc $$\mathrm{coNP}$$ khi các trường hợp trả lời **KHÔNG (NO-instance)** có chứng chỉ ngắn kiểm tra được trong thời gian đa thức (ví dụ: 1 phép gán làm công thức sai là chứng chỉ ngắn bác bỏ `TAUTOLOGY`).
-2. **Bốn định lý cấu trúc phần chính**:
+2. **Bốn định lý cấu trúc chính**:
    - $$P \subseteq NP \cap \mathrm{coNP}$$ (vì $$P$$ đóng dưới phần bù).
    - Nếu $$P = NP$$ thì $$NP = \mathrm{coNP}$$ (nên chứng minh $$NP \neq \mathrm{coNP}$$ sẽ lập tức giải quyết luôn $$P \neq NP$$!).
    - Nếu tồn tại một bài toán NP-complete thuộc $$\mathrm{coNP}$$ thì toàn bộ $$NP = \mathrm{coNP}$$.

@@ -22,7 +22,7 @@ Năm 1736, cư dân thành phố Königsberg đố nhau xem có thể đi dạo 
 
 **Mạch bài học:** Định nghĩa hình thức $$G = (V, E)$$ $$\longrightarrow$$ phân loại đồ thị (đơn, đa đồ thị, có hướng, có trọng số) $$\longrightarrow$$ **bậc đỉnh** (degree, in-degree, out-degree) $$\longrightarrow$$ **Định lý Bắt tay (Handshaking Lemma)** và ứng dụng trong tin học.
 
-## Kiến thức cần nhớ: Lý thuyết đồ thị mở đầu bằng những khái niệm phần chính nào?
+## Kiến thức cần nhớ: Lý thuyết đồ thị mở đầu bằng những khái niệm chính nào?
 
 - **Trừu tượng hóa quan hệ nhị phân (Graph Abstraction $$G=(V,E)$$):** Mọi hệ thống gồm các thực thể và kết nối giữa chúng — từ mạng xã hội, định tuyến Internet, phụ thuộc gói phần mềm (`npm`/`pip`) đến bản đồ đường đi — đều thu gọn về tập đỉnh $$V$$ và tập cạnh $$E$$.
 - **Phân loại cấu trúc cạnh (Graph Taxonomy):** Phân biệt đồ thị vô hướng vs. có hướng (digraph), đồ thị đơn (không khuyên, không cạnh song song) vs. đa đồ thị (multigraph), và đồ thị có trọng số (weighted graph) để chọn thuật toán tương ứng.

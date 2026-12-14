@@ -25,7 +25,7 @@ Lớp $$P$$ là ngôi nhà của những thuật toán hiệu quả nhất mà k
 
 ![Lớp P và Định lý Phân cấp Thời gian]({{ site.baseurl }}/img/course/class_p_time_hierarchy.svg)
 
-1. **Những bài toán phần chính trong $$P$$**:
+1. **Những bài toán chính trong $$P$$**:
    `PATH` (BFS/DFS $$O(V+E)$$), `2SAT` (đồ thị kéo theo $$O(n+m)$$), `PRIMES` (thuật toán AKS 2002), `LP` (phương pháp Ellipsoid/điểm trong), `RELPRIME` (Euclid $$O(\log^2 N)$$).
 2. **Tính đóng đại số của $$P$$**:
    $$P$$ đóng dưới hợp, giao, phần bù, nối và phép hợp thành đa thức — nghĩa là ghép hai thuật toán chạy nhanh nối tiếp nhau vẫn cho một thuật toán chạy nhanh.

@@ -41,7 +41,7 @@ excerpt: "Đồng dư a ≡ b (mod n), phép toán modulo, phương trình đồ
 
 </div>
 
-## Kiến thức cần nhớ: Số học Modulo và ba Định lý Phần chính
+## Kiến thức cần nhớ: Số học Modulo và ba Định lý chính
 
 ### 1. Vành $$\mathbb{Z}_m$$ & Nghịch đảo Modulo
 - **Bản chất:** $$a \equiv b \pmod m$$ nghĩa là $$m \mid (a - b)$$. Ta cộng, trừ, nhân tự do theo modulo $$m$$, nhưng **phép chia chỉ tồn tại khi $$\gcd(a, m) = 1$$**: khi đó tồn tại duy nhất nghịch đảo $$a^{-1} \bmod m$$ tìm bằng Thuật toán Euclid mở rộng!
