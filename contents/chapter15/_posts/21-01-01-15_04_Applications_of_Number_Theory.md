@@ -31,7 +31,7 @@ Các bài trước đã giới thiệu những công cụ số học cơ bản c
 
 **Mục tiêu học tập.** Sau bài học này, sinh viên có thể:
 
-- **Nêu** các yêu cầu phần chính của hàm băm mật mã (kháng tiền ảnh, kháng va chạm, hiệu ứng thác lũ).
+- **Nêu** các yêu cầu chính của hàm băm mật mã (kháng tiền ảnh, kháng va chạm, hiệu ứng thác lũ).
 - **Mô tả** bộ sinh LCG và giải thích hạn chế của nó trong bảo mật.
 - **Giải thích** cách CRT giúp tăng tốc phép lũy thừa modulo trong RSA.
 - **So sánh** kích thước khóa giữa RSA và ECC ở mức bảng đối chiếu.

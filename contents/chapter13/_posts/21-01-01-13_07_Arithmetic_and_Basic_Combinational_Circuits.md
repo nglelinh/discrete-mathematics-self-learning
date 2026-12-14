@@ -47,7 +47,7 @@ Các phép toán `a + b` hay `a * b` trong ngôn ngữ lập trình được hi�
 
 </div>
 
-## Kiến thức cần nhớ: Các khối Mạch Tổ hợp phần chính của CPU
+## Kiến thức cần nhớ: Các khối Mạch Tổ hợp chính của CPU
 
 ### 1. Mạch Tổ hợp (Combinational) vs. Mạch Tuần tự (Sequential)
 - **Mạch tổ hợp:** Đầu ra tại thời điểm $$t$$ chỉ phụ thuộc **duy nhất vào đầu vào tại đúng thời điểm $$t$$** (không có bộ nhớ/vòng hồi tiếp): Half Adder, Full Adder, Bộ cộng nhiều bit, Multiplexer (MUX), Decoder, Encoder.

@@ -97,7 +97,7 @@ $$
 
 George Boole (1815–1864) không thiết kế máy tính. Trong tác phẩm *The Laws of Thought* (1854), ông mô tả các phép suy luận trên mệnh đề bằng ký hiệu đại số — cộng, nhân và bù — tuân theo những quy luật riêng như $$1 + 1 = 1$$ trong ngữ cảnh logic.
 
-Đóng góp phần chính của ông đối với khoa học máy tính là cho thấy suy luận có thể viết thành **biểu thức hình thức** và biến đổi theo quy tắc đại số, thay vì chỉ diễn đạt bằng ngôn ngữ tự nhiên.
+Đóng góp chính của ông đối với khoa học máy tính là cho thấy suy luận có thể viết thành **biểu thức hình thức** và biến đổi theo quy tắc đại số, thay vì chỉ diễn đạt bằng ngôn ngữ tự nhiên.
 
 ![George Boole]({{ site.baseurl }}/img/course/George_Boole.jpg)
 

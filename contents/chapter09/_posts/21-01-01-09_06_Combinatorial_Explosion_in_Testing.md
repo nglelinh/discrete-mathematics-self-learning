@@ -16,7 +16,7 @@ Một yêu cầu tưởng rất hợp lý trong buổi họp sprint — *"nhớ 
 ## Kiến thức cần nhớ: Toán tổ hợp trong kiểm thử phần mềm nghiên cứu gì?
 
 - **Quy tắc nhân & Tích Descartes (Product Rule):** Với $$k$$ tham số độc lập mà tham số thứ $$i$$ có $$v_i$$ giá trị, không gian cấu hình đầy đủ là tích Descartes $$S_1 \times \cdots \times S_k$$ có lực lượng $$N = \prod_{i=1}^k v_i$$ — tăng theo hàm mũ theo số tham số $$k$$.
-- **Mảng phủ $$t$$-chiều (Covering Arrays $$CA(N; t, k, v)$$):** Đối tượng phần chính của tổ hợp ứng dụng: tìm tập con nhỏ nhất gồm $$N$$ dòng cấu hình sao cho với mọi nhóm $$t$$ cột bất kỳ (thường $$t=2$$, tức *pairwise*), **mọi bộ giá trị $$t$$-chiều có thể đều xuất hiện ít nhất một lần**.
+- **Mảng phủ $$t$$-chiều (Covering Arrays $$CA(N; t, k, v)$$):** Đối tượng chính của tổ hợp ứng dụng: tìm tập con nhỏ nhất gồm $$N$$ dòng cấu hình sao cho với mọi nhóm $$t$$ cột bất kỳ (thường $$t=2$$, tức *pairwise*), **mọi bộ giá trị $$t$$-chiều có thể đều xuất hiện ít nhất một lần**.
 - **Đánh đổi độ phủ và chi phí (Coverage–Cost Trade-off):** Dùng chứng cứ thực nghiệm (như nghiên cứu của NIST cho thấy phần lớn lỗi thực tế bị kích hoạt bởi tương tác 1–2 tham số) để phân bổ ngân sách kiểm thử có cơ sở toán học thay vì chọn cảm tính.
 
 Ở bài connection pool, chúng ta đã thấy tác hại của việc nhầm lẫn giữa các đại lượng đếm (DAU, RPS và kết nối bận). Mục này xét một bài toán đếm khác trong **kiểm thử phần mềm**: **bùng nổ tổ hợp** (combinatorial explosion). Khi kết hợp nhiều tham số môi trường (trình duyệt × hệ điều hành × thiết bị × …), số cấu hình kiểm thử vét cạn (exhaustive) tăng theo **tích** chứ không theo tổng. Câu hỏi “vì sao không kiểm thử hết mọi tổ hợp?” thường xuất phát từ việc chưa tính trực tiếp tích $$N = \prod v_i$$.

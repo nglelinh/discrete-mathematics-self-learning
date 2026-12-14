@@ -24,7 +24,7 @@ Trong chương này, chúng ta nghiên cứu **phép đếm** và **tổ hợp**
 
 Quy tắc cộng được áp dụng khi các lựa chọn loại trừ lẫn nhau; quy tắc nhân được áp dụng khi một quá trình gồm nhiều bước thực hiện nối tiếp. Hai nguyên tắc này là cơ sở cho hầu hết các kỹ thuật đếm về sau. Sai lầm trong bài toán đếm thường không đến từ công thức phức tạp, mà từ việc xác định nhầm cấu trúc bài toán: đâu là lựa chọn "hoặc" và đâu là chuỗi bước "và".
 
-## Kiến thức cần nhớ: Bốn nguyên lý phần chính của Nghệ thuật Đếm cơ bản
+## Kiến thức cần nhớ: Bốn nguyên lý chính của Nghệ thuật Đếm cơ bản
 
 1. **Quy tắc Cộng (Addition Principle) — "Hoặc trường hợp này, hoặc trường hợp kia"**:
    Nếu một công việc có thể hoàn thành theo một trong $$k$$ phương án **đôi một rời nhau** ($$A_i \cap A_j = \emptyset$$), thì tổng số cách là tổng số cách của từng phương án: $$\lvert A_1 \cup \dots \cup A_k \rvert = \sum \lvert A_i \rvert$$.

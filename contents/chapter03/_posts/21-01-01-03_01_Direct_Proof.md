@@ -106,7 +106,7 @@ Trong chứng minh trực tiếp, ta không được giả sử kết luận $$Q
 </div>
 
 <div class="content-box insight-box textbook-block" markdown="1">
-Bước Điểm chính là bước 2 — triển khai định nghĩa "số chẵn" thành dạng $$n = 2k$$. Nếu không mở định nghĩa, ta không có biểu thức cụ thể để biến đổi; đây là kỹ năng phần chính của mọi phép chứng minh.
+Bước Điểm chính là bước 2 — triển khai định nghĩa "số chẵn" thành dạng $$n = 2k$$. Nếu không mở định nghĩa, ta không có biểu thức cụ thể để biến đổi; đây là kỹ năng chính của mọi phép chứng minh.
 </div>
 
 <div class="reel-video" style="text-align:center;margin:1.5rem 0;">
