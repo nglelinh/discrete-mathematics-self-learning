@@ -203,7 +203,7 @@ def sat_backtracking(clauses, vars, assignment):
 
 ### DPLL (Davis–Putnam–Logemann–Loveland)
 
-DPLL cải tiến thuật toán quay lui bằng hai kỹ thuật Điểm chính:
+DPLL cải tiến thuật toán quay lui bằng hai kỹ thuật quan trọng:
 
 1. **Unit Propagation (lan truyền đơn vị)**: Nếu một clause chỉ còn 1 literal chưa gán, buộc phải gán giá trị làm literal đó đúng.
 2. **Pure Literal Elimination (loại bỏ literal thuần)**: Nếu một biến chỉ xuất hiện dưới một dạng duy nhất (chỉ khẳng định hoặc chỉ phủ định) trong toàn bộ công thức, có thể gán ngay giá trị làm các clause chứa nó đều đúng.
