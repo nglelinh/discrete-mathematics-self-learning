@@ -17,7 +17,7 @@ excerpt: "Tổng hợp mạch kiến thức 18.1–18.13, các nhánh nghiên c�
 
 </div>
 
-Sau 13 bài học từ DFA nhỏ bé đến bài toán dừng bất khả quyết định của Turing, bạn đã đi qua gần một thế kỷ cơ sở của Khoa học Máy tính lý thuyết. Nhưng lý thuyết automata không hề nằm yên trong sách giáo khoa cổ điển: nó đang sống động trong các công cụ kiểm chứng phần cứng chip bán dẫn, bộ biên dịch hiện đại, xác minh giao thức mạng và cả việc phân tích giới hạn của mạng nơ-ron.
+Sau 13 bài học từ DFA nhỏ bé đến bài toán dừng bất khả quyết định của Turing, bạn đã đi qua gần một thế kỷ phát triển của Khoa học Máy tính lý thuyết. Nhưng lý thuyết automata không hề nằm yên trong sách giáo khoa cổ điển: nó đang sống động trong các công cụ kiểm chứng phần cứng chip bán dẫn, bộ biên dịch hiện đại, xác minh giao thức mạng và cả việc phân tích giới hạn của mạng nơ-ron.
 
 ## Kiến thức cần nhớ: Bốn nhánh nghiên cứu mở rộng từ Chương 18
 

@@ -313,7 +313,7 @@ Giải và viết $$\rho$$, $$\theta$$ (arctan nếu cần):
 
 ---
 
-## Liên kết HTTH
+## Liên hệ với HTTH
 
 Cho nghiệm đặc trưng $$r=2+3i$$ (và liên hợp).
 

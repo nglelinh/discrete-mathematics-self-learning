@@ -55,7 +55,7 @@ Một lỗi thường gặp trong thực tế là chiến dịch email gửi hai
 
 ## Cantor, Russell và bài học về định nghĩa tập hợp
 
-Georg Cantor làm cơ sở cho lý thuyết tập hợp hiện đại, và câu hỏi "phần tử có thuộc tập hay không" xuất hiện khắp nơi trong lập trình. Khi viết `SELECT DISTINCT`, hệ quản trị cơ sở dữ liệu loại bỏ các bản ghi trùng lặp trong một tập bộ; khi khai báo `type ID = string | number`, ta mô tả **hợp** của hai tập giá trị hợp lệ.
+Georg Cantor mở đường cho lý thuyết tập hợp hiện đại, và câu hỏi "phần tử có thuộc tập hay không" xuất hiện khắp nơi trong lập trình. Khi viết `SELECT DISTINCT`, hệ quản trị cơ sở dữ liệu loại bỏ các bản ghi trùng lặp trong một tập bộ; khi khai báo `type ID = string | number`, ta mô tả **hợp** của hai tập giá trị hợp lệ.
 
 ![Georg Cantor]({{ site.baseurl }}/img/course/Georg_Cantor_1894.jpg)
 
@@ -293,7 +293,7 @@ Cả ba đều kiểm tra cùng một câu hỏi: một giá trị có **thuộc
 
 ## Tóm tắt
 
-- **Cantor** làm cơ sở cho khái niệm phần tử thuộc tập; **Russell** chỉ ra nguy cơ của tự tham chiếu không kiểm soát; **Codd** xây dựng cơ sở dữ liệu quan hệ dựa trên tập các bộ có cấu trúc.
+- **Cantor** mở đường cho khái niệm phần tử thuộc tập; **Russell** chỉ ra nguy cơ của tự tham chiếu không kiểm soát; **Codd** xây dựng cơ sở dữ liệu quan hệ dựa trên tập các bộ có cấu trúc.
 - Trong SQL: bảng tương ứng tập các bộ; `WHERE` chọn tập con; `UNION` là phép hợp (loại trùng) khác với `UNION ALL` (đa tập); `INTERSECT` và `EXCEPT` là phép giao và hiệu; `JOIN` là tích Descartes có lọc.
 - Kiểu `set` trong Python dùng trực tiếp `|`, `&`, `-`, `in` cho các phép toán tập hợp.
 - **Bloom filter** và **bảng băm** hỗ trợ kiểm tra phần tử thuộc tập với sự đánh đổi giữa bộ nhớ, tốc độ và độ chính xác.

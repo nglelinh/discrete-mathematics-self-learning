@@ -43,7 +43,7 @@ Năm 1970, Edgar F. Codd công bố bài báo về mô hình quan hệ cho các 
 
 ![Mô hình quan hệ của E. F. Codd]({{ site.baseurl }}/img/course/Database.svg)
 
-<p class="textbook-figure-caption" data-figure="5.31">E. F. Codd (1970) làm cơ sở cho mô hình quan hệ — dữ liệu được tổ chức thành các bảng và thao tác bằng đại số quan hệ.</p>
+<p class="textbook-figure-caption" data-figure="5.31">E. F. Codd (1970) mở đường cho mô hình quan hệ — dữ liệu được tổ chức thành các bảng và thao tác bằng đại số quan hệ.</p>
 ---
 
 ## Phần 2: Thiết kế cơ sở dữ liệu — Khi quan hệ trở thành hạ tầng

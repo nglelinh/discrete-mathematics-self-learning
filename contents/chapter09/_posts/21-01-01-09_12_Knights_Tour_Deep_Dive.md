@@ -259,7 +259,7 @@ Giả sử quân mã xuất phát tại góc $$(0, 0)$$.
 1. **Bước 1 — Ngõ cụt thường sinh ra ở biên và góc:** Các ô ở góc bàn cờ chỉ có bậc 2 (1 lối vào, 1 lối ra). Nếu các ô trung tâm bị thăm hết trước, các ô góc sẽ bị cô lập và làm sập toàn bộ nhánh tìm kiếm ở độ sâu 50–60.
 2. **Bước 2 — Warnsdorf giải quyết nút thắt cổ chai ngay lập tức:** Luôn đi vào ô có số lối thoát nhỏ nhất buộc quân mã quét sát mép ngoài theo hình xoắn ốc vào trong, giữ lại vùng trung tâm giàu kết nối (bậc 6–8) làm "vùng đệm linh hoạt" cho những nước đi cuối cùng.
 3. **Bước 3 — Chi phí tính heuristic siêu rẻ so với lợi ích:** Tại mỗi bước chỉ cần kiểm tra tối đa $$8 \times 8 = 64$$ phép tính lân cận — thời gian $$O(1)$$ — nhưng đổi lại cắt gần như 100% số lần quay lui trên bàn $$8\times 8$$.
-4. **Bước 4 — Bài học tổng quát trong AI & SAT/CSP:** Cùng một nguyên lý *Fail-First / MRV* (chọn biến ít lựa chọn nhất trước) chính là điều quan trọng tăng tốc cho bộ giải Sudoku, lập lịch và bài toán thỏa mãn ràng buộc.
+4. **Bước 4 — Bài học tổng quát trong AI & SAT/CSP:** Cùng một nguyên lý *Fail-First / MRV* (chọn biến ít lựa chọn nhất trước) chính là cách tăng tốc cho bộ giải Sudoku, lập lịch và bài toán thỏa mãn ràng buộc.
 
 $$\text{Backtracking thuần: } O(8^{64}) \;\xrightarrow{\text{Warnsdorf (chọn } \min \deg_{\text{rem}} \text{)}}\; \text{Tìm tour } 8\times 8 \text{ gần như tuyến tính } O(n^2).$$
 

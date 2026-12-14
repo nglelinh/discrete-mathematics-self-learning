@@ -45,7 +45,7 @@ excerpt: "Chứng minh SAT là NP-complete bằng bảng cấu hình (tableau): 
 
 ## Bước 1: $$\mathrm{SAT}\in NP$$
 
-![Stephen Cook — người xây dựng cơ sở định lý Cook–Levin]({{ site.baseurl }}/img/course/stephen_cook.svg)
+![Stephen Cook — người đưa ra định lý Cook–Levin]({{ site.baseurl }}/img/course/stephen_cook.svg)
 
 Chọn chứng chỉ là một phép gán chân trị cho các biến của công thức $$\varphi$$. Bộ kiểm chứng chỉ cần thay giá trị vào và tính công thức trong thời gian tuyến tính theo $$\lvert\varphi\rvert$$. Vậy $$\mathrm{SAT}\in NP$$. $$\square$$
 

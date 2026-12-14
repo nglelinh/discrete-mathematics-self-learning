@@ -12,7 +12,7 @@ excerpt: "Mở rộng cách nhìn về các phương pháp chứng minh trong to
 
 Từ bộ *Cơ sở (Elements)* của Euclid hơn 2.300 năm trước đến bộ kiểm chứng phần mềm hàng không và giao thức TLS bảo vệ tài khoản ngân hàng của bạn hôm nay, nghệ thuật chứng minh toán học chưa bao giờ đứng yên trong tháp ngà. Trong kỹ nghệ phần mềm hiện đại, Edsger Dijkstra từng nói câu bất hủ: *"Kiểm thử chỉ có thể cho thấy sự hiện diện của lỗi, không bao giờ chứng minh được sự vắng mặt của lỗi."*
 
-## Kiến thức cần nhớ: Bốn chuyển từ Chứng minh Toán học sang Kỹ nghệ Phần mềm & Mật mã
+## Kiến thức cần nhớ: Bốn bước chuyển từ Chứng minh Toán học sang Kỹ nghệ Phần mềm & Mật mã
 
 1. **Hệ tiên đề Euclid → Đặc tả hình thức (Formal Specification)**:
    Mọi chứng minh đều bắt đầu từ các tiên đề không cần chứng minh và xây chồng định lý lên nhau—giống hệt cách đặc tả giao thức mạng hay bộ tập lệnh CPU định nghĩa tập bất biến nền tảng.

@@ -39,7 +39,7 @@ Tiết 28, 29 — Thời gian: **25 phút**
 - Dạng đại số, liên hợp, modulus, argument
 - Cực / mũ, De Moivre
 - PT bậc 2 nghiệm phức
-- Liên kết HTTH: $$\rho^{n}(A\cos n\theta+B\sin n\theta)$$
+- Liên hệ với HTTH: $$\rho^{n}(A\cos n\theta+B\sin n\theta)$$
 ---
 
 **Hệ thức truy hồi**
@@ -79,7 +79,7 @@ c) So khớp hai kết quả.
 
 ## Câu 3 (2 điểm)
 
-**PT bậc 2 nghiệm phức & liên kết HTTH** (tiết 28)
+**PT bậc 2 nghiệm phức & liên hệ với HTTH** (tiết 28)
 
 Giải $$z^{2}-2z+5=0$$.
 

@@ -29,7 +29,7 @@ Không tài liệu · Tự luận trên giấy
 |:---:|:---|:---:|
 | 1 | Số phức: $$\bar z$$, $$\lvert z\rvert$$, $$\arg$$, dạng mũ | 2 |
 | 2 | $$z^{3}$$ bằng đại số **và** De Moivre; so khớp | 2 |
-| 3 | PT bậc 2 nghiệm phức; $$\rho,\theta$$; liên kết $$a_n=\rho^{n}(\cdots)$$ | 2 |
+| 3 | PT bậc 2 nghiệm phức; $$\rho,\theta$$; liên hệ với $$a_n=\rho^{n}(\cdots)$$ | 2 |
 | 4 | (a) Phân loại HTTH không thuần nhất · (b) Giải thuần nhất (dạng TQ) | 2 |
 | 5 | Không thuần nhất hằng: $$a^{(p)}$$, cộng hưởng?, $$a^{(h)}+a^{(p)}$$ | 2 |
 

@@ -9,7 +9,7 @@ lang: en
 excerpt: "Kết nối lý thuyết tập hợp (Chương 4) với thực hành SQL (UNION, INTERSECT, EXCEPT, JOIN), Python set, Bloom filter, chỉ mục cơ sở dữ liệu và hệ thống kiểu (type system)."
 ---
 
-Một lỗi gửi email quảng cáo hai lần cho cùng một khách hàng thường bị đổ cho "nhầm câu SQL". Nhưng gốc rễ của nó lại nằm ở sự phân biệt tinh tế của lý thuyết tập hợp: **tập hợp (set)** không chứa phần tử lặp, còn **đa tập (multiset / bag)** thì có. Khi Edgar F. Codd làm cơ sở cho cơ sở dữ liệu quan hệ năm 1970, toàn bộ SQL, bảng băm, hệ thống kiểu dữ liệu và Bloom filter đều lớn lên từ các phép toán tập hợp cơ bản này.
+Một lỗi gửi email quảng cáo hai lần cho cùng một khách hàng thường bị đổ cho "nhầm câu SQL". Nhưng gốc rễ của nó lại nằm ở sự phân biệt tinh tế của lý thuyết tập hợp: **tập hợp (set)** không chứa phần tử lặp, còn **đa tập (multiset / bag)** thì có. Khi Edgar F. Codd mở đường cho cơ sở dữ liệu quan hệ năm 1970, toàn bộ SQL, bảng băm, hệ thống kiểu dữ liệu và Bloom filter đều lớn lên từ các phép toán tập hợp cơ bản này.
 
 **Mạch bài học:** Từ lý thuyết tập hợp Cantor–Codd $$\longrightarrow$$ khác biệt giữa **Set (`UNION`)** và **Bag (`UNION ALL`)** trong SQL $$\longrightarrow$$ phép hợp–giao–hiệu $$O(1)$$ trên `set` Python & bảng băm $$\longrightarrow$$ tập hợp xấp xỉ **Bloom filter** và kiểu dữ liệu như tập giá trị.
 
@@ -60,7 +60,7 @@ Không lâu sau đó, Bertrand Russell chỉ ra một nghịch lý nổi tiếng
 
 <p class="textbook-figure-caption" data-figure="9.19">Bertrand Russell — người chỉ ra nguy cơ mâu thuẫn từ tự tham chiếu không kiểm soát trong định nghĩa tập hợp.</p>
 
-Bài học từ nghịch lý Russell cũng có ý nghĩa trực tiếp trong kỹ thuật dữ liệu: một lược đồ cho phép tự tham chiếu tùy tiện dễ dẫn đến mâu thuẫn hoặc vòng lặp vô hạn (như JSON tham chiếu vòng hay khóa ngoại vòng `A → B → A`). Năm 1970, E. F. Codd làm cơ sở cho **mô hình cơ sở dữ liệu quan hệ** dựa trên tập hợp có cấu trúc chặt chẽ: mỗi bảng là tập các bộ (tuple) xác định theo lược đồ, và mỗi cột chỉ nhận giá trị thuộc một miền (domain) cụ thể.
+Bài học từ nghịch lý Russell cũng có ý nghĩa trực tiếp trong kỹ thuật dữ liệu: một lược đồ cho phép tự tham chiếu tùy tiện dễ dẫn đến mâu thuẫn hoặc vòng lặp vô hạn (như JSON tham chiếu vòng hay khóa ngoại vòng `A → B → A`). Năm 1970, E. F. Codd mở đường cho **mô hình cơ sở dữ liệu quan hệ** dựa trên tập hợp có cấu trúc chặt chẽ: mỗi bảng là tập các bộ (tuple) xác định theo lược đồ, và mỗi cột chỉ nhận giá trị thuộc một miền (domain) cụ thể.
 
 ---
 

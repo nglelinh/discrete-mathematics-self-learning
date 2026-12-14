@@ -338,7 +338,7 @@ Cả hai cách cùng đếm đúng một tập hợp nên luôn bằng nhau: $$\
 
 ![Blaise Pascal — nhà toán học Pháp]({{ site.baseurl }}/img/course/Blaise_Pascal_Versailles.JPG)
 
-<p class="textbook-figure-caption" data-figure="7.20">Blaise Pascal (1623–1662) — cùng Fermat làm cơ sở cho lý thuyết xác suất và tổ hợp hiện đại.</p>
+<p class="textbook-figure-caption" data-figure="7.20">Blaise Pascal (1623–1662) — cùng Fermat mở đường cho lý thuyết xác suất và tổ hợp hiện đại.</p>
 Hệ số nhị thức xuất hiện trong phân tích thuật toán chia để trị, xác suất Bernoulli, mã sửa lỗi, học máy và bài toán sinh ngẫu nhiên tập con. Trong kiểm thử phần mềm, nếu cần chọn mọi tập con gồm $$k$$ tính năng từ $$n$$ tính năng để kiểm tra tương tác, số nhóm cần xét là $$\binom{n}{k}$$.
 
 ```python

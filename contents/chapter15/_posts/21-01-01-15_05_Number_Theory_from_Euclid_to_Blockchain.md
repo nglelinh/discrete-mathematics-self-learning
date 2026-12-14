@@ -9,7 +9,7 @@ lang: en
 excerpt: "Bài khảo sát tổng hợp Chương 15: từ Euclid và Gauss đến RSA, HTTPS, hàm băm, mã Reed–Solomon, chứng minh không tiết lộ thông tin (zero-knowledge), blockchain và hậu lượng tử."
 ---
 
-> **Câu chuyện mở đầu:** Ít có câu chuyện nào trong lịch sử khoa học kịch tính như cú lật kèo của Lý thuyết Số: năm 1940, nhà toán học lừng danh G. H. Hardy từng viết đầy tự hào rằng *"chưa ai từng tìm ra ứng dụng thực tế nào cho lý thuyết số"*. Chỉ 37 năm sau, RSA ra đời; và đến thế kỷ XXI, chính các đường cong elliptic, bài toán logarit rời rạc và cây băm Merkle đã trở thành **phần chính niềm tin của toàn bộ Internet, thương mại điện tử và Blockchain**!
+> **Câu chuyện mở đầu:** Ít có câu chuyện nào trong lịch sử khoa học kịch tính như cú lật kèo của Lý thuyết Số: năm 1940, nhà toán học lừng danh G. H. Hardy từng viết đầy tự hào rằng *"chưa ai từng tìm ra ứng dụng thực tế nào cho lý thuyết số"*. Chỉ 37 năm sau, RSA ra đời; và đến thế kỷ XXI, chính các đường cong elliptic, bài toán logarit rời rạc và cây băm Merkle đã trở thành **cơ sở niềm tin của toàn bộ Internet, thương mại điện tử và Blockchain**!
 
 <div class="textbook-epigraph" markdown="1">
 

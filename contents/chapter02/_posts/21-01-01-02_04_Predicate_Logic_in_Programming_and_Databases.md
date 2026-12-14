@@ -70,7 +70,7 @@ Diễn giải theo cách nhìn lập trình: *nếu* `processed(t)` đúng thì 
 
 ![Gottlob Frege — nền tảng logic vị từ hiện đại]({{ site.baseurl }}/img/course/gottlob_frege.svg)
 
-<p class="textbook-figure-caption" data-figure="2.16">Gottlob Frege — làm cơ sở cho logic vị từ (first-order logic); ngày nay cùng cấu trúc ∀/∃ xuất hiện trong SQL và mã kiểm tra dữ liệu.</p>
+<p class="textbook-figure-caption" data-figure="2.16">Gottlob Frege — mở đường cho logic vị từ (first-order logic); ngày nay cùng cấu trúc ∀/∃ xuất hiện trong SQL và mã kiểm tra dữ liệu.</p>
 </div>
 
 ### Phủ định lượng từ — lỗi thường gặp nhất

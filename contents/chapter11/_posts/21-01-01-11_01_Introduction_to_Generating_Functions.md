@@ -41,7 +41,7 @@ Bài học này trình bày định nghĩa hàm sinh, ký hiệu trích xuất h
 <p class="textbook-figure-caption" data-figure="11.2">Hàm sinh đóng gói toàn bộ dãy số vào một biểu thức duy nhất để thao tác bằng đại số.</p>
 ![Leonhard Euler]({{ site.baseurl }}/img/course/Leonhard_Euler.jpg)
 
-<p class="textbook-figure-caption" data-figure="11.3">Leonhard Euler (1707–1783), nhà toán học làm cơ sở cho lý thuyết hàm sinh và chuỗi lũy thừa.</p>
+<p class="textbook-figure-caption" data-figure="11.3">Leonhard Euler (1707–1783), nhà toán học mở đường cho lý thuyết hàm sinh và chuỗi lũy thừa.</p>
 ![Dãy số học]({{ site.baseurl }}/img/course/Arithmetic_progression.svg)
 
 <p class="textbook-figure-caption" data-figure="11.4">Cấp số cộng là một ví dụ cơ bản với các hệ số tăng tuyến tính, tương ứng với cấu trúc đếm đơn giản.</p>

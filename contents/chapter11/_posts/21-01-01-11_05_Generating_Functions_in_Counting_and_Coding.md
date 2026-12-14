@@ -26,7 +26,7 @@ Năm 1748, Leonhard Euler nhận được một bức thư hỏi về số cách
 
 ![Euler và hàm sinh]({{ site.baseurl }}/img/course/Leonhard_Euler.jpg)
 
-<p class="textbook-figure-caption" data-figure="11.21">Euler xem các dãy số như đối tượng đại số, làm cơ sở cho phương pháp hàm sinh trong tổ hợp học.</p>
+<p class="textbook-figure-caption" data-figure="11.21">Euler xem các dãy số như đối tượng đại số, mở đường cho phương pháp hàm sinh trong tổ hợp học.</p>
 ![Hàm sinh xác suất (PGF)]({{ site.baseurl }}/img/course/3D_surface_graph_of_generating_function_for_Fibonacci_numbers.png)
 
 <p class="textbook-figure-caption" data-figure="11.22">Hàm sinh xác suất chuyển phân phối rời rạc thành một hàm có thể vi phân, nhân và phân tích bằng đại số.</p>

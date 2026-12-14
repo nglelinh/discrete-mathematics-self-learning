@@ -17,7 +17,7 @@ excerpt: "Định nghĩa văn phạm G=(V,Σ,P,S), quan hệ dẫn xuất, ngôn
 
 </div>
 
-Thay vì xây một chiếc máy để *kiểm tra* một chuỗi có hợp lệ hay không (cách tiếp cận của automata), ta có thể lật ngược cách nhìn: xây một bộ quy tắc thay thế để *sinh ra* toàn bộ các chuỗi hợp lệ. Đó chính là khái niệm **văn phạm hình thức (formal grammar)** do Noam Chomsky xây dựng cơ sở vào năm 1956 — từ loại tổng quát nhất không giới hạn quy tắc (Loại 0) tương đương trọn vẹn với sức mạnh của máy Turing.
+Thay vì xây một chiếc máy để *kiểm tra* một chuỗi có hợp lệ hay không (cách tiếp cận của automata), ta có thể lật ngược cách nhìn: xây một bộ quy tắc thay thế để *sinh ra* toàn bộ các chuỗi hợp lệ. Đó chính là khái niệm **văn phạm hình thức (formal grammar)** do Noam Chomsky đề xuất vào năm 1956 — từ loại tổng quát nhất không giới hạn quy tắc (Loại 0) tương đương trọn vẹn với sức mạnh của máy Turing.
 
 ## Kiến thức cần nhớ: Ba phần chính của Văn phạm Tổng quát
 
