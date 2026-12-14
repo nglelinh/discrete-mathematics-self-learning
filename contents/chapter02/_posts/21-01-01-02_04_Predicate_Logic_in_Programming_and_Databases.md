@@ -12,7 +12,7 @@ excerpt: "Kết nối vị từ và lượng từ với thực hành kỹ thuậ
 
 Nếu bạn từng nghĩ lượng từ $$\forall$$ và $$\exists$$ chỉ sống trên bảng phấn toán học, hãy mở ngay một tệp truy vấn SQL hoặc mã Python/TypeScript của bất kỳ ứng dụng web nào: `EXISTS (SELECT ...)`, `NOT EXISTS`, `all(...)`, `any(...)`, `assert`, và ràng buộc `CHECK` trong cơ sở dữ liệu chính là **Logic Vị từ đang chạy ở tốc độ triệu bản ghi mỗi giây**.
 
-## Kiến thức cần nhớ: Bốn cầu nối trực tiếp từ Logic Vị từ sang Phần mềm & CSDL
+## Kiến thức cần nhớ: Bốn liên kết trực tiếp từ Logic Vị từ sang Phần mềm & CSDL
 
 1. **Phép tính Quan hệ (Relational Calculus) → SQL**:
    SQL được Edgar F. Codd thiết kế trực tiếp từ Logic Vị từ bậc nhất: mỗi bảng là một vị từ (ví dụ `Enrolled(sid, cid)` đúng khi sinh viên `sid` đăng ký môn `cid`), mệnh đề `WHERE` là điều kiện lọc, và `EXISTS` chính là lượng từ $$\exists$$.
@@ -66,11 +66,11 @@ Nếu bạn từng nghĩ lượng từ $$\forall$$ và $$\exists$$ chỉ sống 
 $$\forall t \in Transactions,\ Processed(t) \limpl Verified(t)$$
 <span class="textbook-equation-number" aria-hidden="true"></span>
 </div>
-Diễn giải theo góc nhìn lập trình: *nếu* `processed(t)` đúng thì *bắt buộc* `verified(t)` đã đúng trước đó.
+Diễn giải theo cách nhìn lập trình: *nếu* `processed(t)` đúng thì *bắt buộc* `verified(t)` đã đúng trước đó.
 
 ![Gottlob Frege — nền tảng logic vị từ hiện đại]({{ site.baseurl }}/img/course/gottlob_frege.svg)
 
-<p class="textbook-figure-caption" data-figure="2.16">Gottlob Frege — đặt nền móng cho logic vị từ (first-order logic); ngày nay cùng cấu trúc ∀/∃ xuất hiện trong SQL và mã kiểm tra dữ liệu.</p>
+<p class="textbook-figure-caption" data-figure="2.16">Gottlob Frege — làm cơ sở cho logic vị từ (first-order logic); ngày nay cùng cấu trúc ∀/∃ xuất hiện trong SQL và mã kiểm tra dữ liệu.</p>
 </div>
 
 ### Phủ định lượng từ — lỗi thường gặp nhất

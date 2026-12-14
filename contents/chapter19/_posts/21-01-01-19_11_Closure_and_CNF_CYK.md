@@ -19,7 +19,7 @@ excerpt: "Tính đóng của CFL dưới hợp, nối, sao; tính không đóng 
 
 Cho một văn phạm phi ngữ cảnh $$G$$ và một chuỗi $$w$$ dài $$n$$ ký tự, làm sao máy tính kiểm tra xem $$w \in L(G)$$ hay không mà không rơi vào vòng lặp vô hạn kiểu $$A \Rightarrow B \Rightarrow A$$ hay thử nổ tổ hợp? Câu trả lời là một bộ đôi kinh điển: trước hết chuẩn hóa văn phạm về **Dạng chuẩn Chomsky (CNF)** để mọi cây phân tích đều là cây nhị phân chặt, rồi dùng quy hoạch động **thuật toán CYK** giải quyết bài toán thành viên trong đúng $$O(n^3 \cdot \vert G \vert)$$.
 
-## Kiến thức cần nhớ: Ba trụ cột của Tính đóng, CNF và CYK
+## Kiến thức cần nhớ: Ba phần chính của Tính đóng, CNF và CYK
 
 ![Dạng chuẩn Chomsky (CNF) & Bảng Quy hoạch động CYK]({{ site.baseurl }}/img/course/cnf_cyk_dp_table.svg)
 

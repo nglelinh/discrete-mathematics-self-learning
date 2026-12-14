@@ -30,7 +30,7 @@ Vì UTF-8 đọc từng byte một nên **không có vấn đề endianness**. N
 
 Ở bài Unicode, chúng ta đã tách hai lớp: Unicode cho biết ký tự ứng với mã số nào, còn encoding cho biết ghi mã số đó thành dãy byte ra sao. Câu hỏi tương tự cũng xuất hiện với **số nguyên** như timestamp, cổng mạng hay độ dài gói tin. Khi một số cần nhiều hơn một byte để lưu trữ, máy tính phải quy ước byte nào đứng trước và byte nào đứng sau trong bộ nhớ. Hai cách sắp xếp đó gọi là **big-endian** và **little-endian**, và khái niệm chung gọi là **endianness** (thứ tự byte).
 
-Ý cốt lõi cần giữ xuyên suốt bài này là: **cùng một giá trị số có thể được lưu trong RAM theo hai thứ tự byte khác nhau.** Nếu đọc nhầm quy ước — chẳng hạn dùng `struct.unpack(">I", ...)` cho một tệp ghi theo little-endian — một timestamp hoàn toàn hợp lệ có thể bị hiểu thành năm 2286 dù các byte trong tệp không hề thay đổi. Nắm vững quy ước này giúp tránh những lỗi khó phát hiện khi đọc tệp nhị phân, phân tích tiêu đề gói tin mạng hoặc sao chép chuỗi UTF-16 giữa các hệ thống khác nhau.
+Ý chính cần giữ xuyên suốt bài này là: **cùng một giá trị số có thể được lưu trong RAM theo hai thứ tự byte khác nhau.** Nếu đọc nhầm quy ước — chẳng hạn dùng `struct.unpack(">I", ...)` cho một tệp ghi theo little-endian — một timestamp hoàn toàn hợp lệ có thể bị hiểu thành năm 2286 dù các byte trong tệp không hề thay đổi. Nắm vững quy ước này giúp tránh những lỗi khó phát hiện khi đọc tệp nhị phân, phân tích tiêu đề gói tin mạng hoặc sao chép chuỗi UTF-16 giữa các hệ thống khác nhau.
 
 <figure class="image" style="align: center;">
 <p align="center">

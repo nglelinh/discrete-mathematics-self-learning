@@ -19,7 +19,7 @@ excerpt: "Đồng dư a ≡ b (mod n), phép toán modulo, phương trình đồ
 
 </div>
 
-Ở bài trước, ta đã làm quen với định lý chia, ước chung lớn nhất và thuật toán Euclid. **Số học modulo** tập trung vào phần dư khi chia cho một số nguyên dương cố định gọi là *modulus* $$n$$. Đây là công cụ cốt lõi trong hệ mật RSA, hàm băm, bộ sinh số giả ngẫu nhiên và nhiều thuật toán bảo mật.
+Ở bài trước, ta đã làm quen với định lý chia, ước chung lớn nhất và thuật toán Euclid. **Số học modulo** tập trung vào phần dư khi chia cho một số nguyên dương cố định gọi là *modulus* $$n$$. Đây là công cụ chính trong hệ mật RSA, hàm băm, bộ sinh số giả ngẫu nhiên và nhiều thuật toán bảo mật.
 
 ![Đồng dư modulo]({{ site.baseurl }}/img/course/Number_congruence_clock.svg)
 
@@ -41,7 +41,7 @@ excerpt: "Đồng dư a ≡ b (mod n), phép toán modulo, phương trình đồ
 
 </div>
 
-## Kiến thức cần nhớ: Số học Modulo và ba Định lý Trụ cột
+## Kiến thức cần nhớ: Số học Modulo và ba Định lý Phần chính
 
 ### 1. Vành $$\mathbb{Z}_m$$ & Nghịch đảo Modulo
 - **Bản chất:** $$a \equiv b \pmod m$$ nghĩa là $$m \mid (a - b)$$. Ta cộng, trừ, nhân tự do theo modulo $$m$$, nhưng **phép chia chỉ tồn tại khi $$\gcd(a, m) = 1$$**: khi đó tồn tại duy nhất nghịch đảo $$a^{-1} \bmod m$$ tìm bằng Thuật toán Euclid mở rộng!

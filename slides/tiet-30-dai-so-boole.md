@@ -327,7 +327,7 @@ Chứng minh $$x+yz=(x+y)(x+z)$$
 - 6 tiên đề Huntington; $$1+1=1$$
 - De Morgan, hấp thụ, đối ngẫu
 - Phép dẫn xuất: XOR, NAND, NOR, …
-- Cầu nối logic mệnh đề (ch1)
+- Liên kết logic mệnh đề (ch1)
 
 ---
 

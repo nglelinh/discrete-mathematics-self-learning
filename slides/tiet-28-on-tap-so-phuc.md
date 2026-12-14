@@ -21,7 +21,7 @@ Tiết 28 (45 phút) — Ôn số phức (phục vụ HTTH)
 - Tính **argument** đúng (kể cả góc **không** bội của $$\pi$$)
 - Chuyển **cực / mũ**; **De Moivre**
 - Giải **PT bậc 2** có nghiệm phức
-- **Cầu nối** HTTH: $$r^{n}\to\rho^{n}(A\cos n\theta+B\sin n\theta)$$
+- **Liên kết** HTTH: $$r^{n}\to\rho^{n}(A\cos n\theta+B\sin n\theta)$$
 
 ---
 
@@ -39,7 +39,7 @@ Thường $$\theta=\arctan(\beta/\alpha)$$ **không** rút gọn thành bội đ
 
 ---
 
-## Số phức — công thức cốt lõi
+## Số phức — công thức chính
 
 | Khái niệm | Công thức |
 |:---|:---|
@@ -313,7 +313,7 @@ Giải và viết $$\rho$$, $$\theta$$ (arctan nếu cần):
 
 ---
 
-## Cầu nối HTTH
+## Liên kết HTTH
 
 Cho nghiệm đặc trưng $$r=2+3i$$ (và liên hợp).
 
@@ -323,7 +323,7 @@ Cho nghiệm đặc trưng $$r=2+3i$$ (và liên hợp).
 
 ---
 
-## Đáp án — cầu nối
+## Đáp án — liên kết
 
 1. $$\rho=\sqrt{13}$$, $$\theta=\arctan\frac{3}{2}$$
 2. $$r^{n}=(\sqrt{13})^{n}\bigl(\cos n\theta+i\sin n\theta\bigr)$$

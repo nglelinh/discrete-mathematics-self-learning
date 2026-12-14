@@ -52,7 +52,7 @@ excerpt: "Áp dụng hàm sinh để giải quan hệ truy hồi theo quy trình
 4. Khai triển $$G(x)$$ thành chuỗi lũy thừa để đọc hệ số $$a_n$$.
 
 <div class="textbook-theorem" markdown="1">
-**Mấu chốt**: Phép dịch chỉ số trong hệ thức truy hồi tương ứng với việc nhân thêm $$x$$ hoặc $$x^2$$ vào hàm sinh. Nhờ đó, quan hệ đệ quy được chuyển thành phương trình đại số theo $$G(x)$$.
+**Quan trọng**: Phép dịch chỉ số trong hệ thức truy hồi tương ứng với việc nhân thêm $$x$$ hoặc $$x^2$$ vào hàm sinh. Nhờ đó, quan hệ đệ quy được chuyển thành phương trình đại số theo $$G(x)$$.
 </div>
 
 ## Ví dụ Fibonacci

@@ -100,7 +100,7 @@ Toán rời rạc cung cấp các công cụ toán học để:
 - Thiết kế hệ thống logic
 - Chứng minh tính đúng đắn của chương trình
 
-**Lý do cốt lõi**:
+**Lý do chính**:
 - Máy tính chỉ xử lý **dữ liệu rời rạc** (bit, số nguyên, trạng thái)
 - Mọi thuật toán thực hiện **số bước hữu hạn**
 - Logic là ngôn ngữ của mọi `if`, `while`, truy vấn, và quyết định tự động

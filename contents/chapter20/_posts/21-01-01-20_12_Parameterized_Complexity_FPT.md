@@ -19,9 +19,9 @@ excerpt: "Độ phức tạp tham số hóa (FPT so với XP), chứng minh cây
 
 Độ phức tạp tham số hóa tách phần tăng trưởng hàm mũ khỏi kích thước đầu vào $$n$$: thuật toán có thời gian $$f(k)n^{O(1)}$$ vẫn thực thi nhanh khi tham số cấu trúc $$k$$ nhỏ (như kích thước lời giải hoặc *treewidth*), ngay cả khi $$n$$ rất lớn.
 
-Thuật toán xấp xỉ đánh đổi độ chính xác để lấy tốc độ. Còn một lối thoát tinh tế thứ hai giữ nguyên **nghiệm chính xác 100%** cho bài toán NP-hard: **Độ phức tạp Tham số hóa (Parameterized Complexity)**. Ý tưởng cốt lõi: thay vì đo độ phức tạp chỉ theo một biến kích thước $$n$$, hãy tách riêng một tham số cấu trúc $$k$$ (như kích thước nghiệm cần tìm hoặc độ rộng cây) và **giam toàn bộ sự bùng nổ hàm mũ vào riêng $$k$$**, để phần phụ thuộc $$n$$ vẫn là đa thức nhỏ gọn!
+Thuật toán xấp xỉ đánh đổi độ chính xác để lấy tốc độ. Còn một lối thoát tinh tế thứ hai giữ nguyên **nghiệm chính xác 100%** cho bài toán NP-hard: **Độ phức tạp Tham số hóa (Parameterized Complexity)**. Ý chính: thay vì đo độ phức tạp chỉ theo một biến kích thước $$n$$, hãy tách riêng một tham số cấu trúc $$k$$ (như kích thước nghiệm cần tìm hoặc độ rộng cây) và **giam toàn bộ sự bùng nổ hàm mũ vào riêng $$k$$**, để phần phụ thuộc $$n$$ vẫn là đa thức nhỏ gọn!
 
-## Kiến thức cần nhớ: Ba trụ cột của Độ phức tạp Tham số hóa & FPT
+## Kiến thức cần nhớ: Ba phần chính của Độ phức tạp Tham số hóa & FPT
 
 ![Độ phức tạp Tham số hóa (FPT) và Hạt nhân hóa]({{ site.baseurl }}/img/course/fpt_kernelization.svg)
 

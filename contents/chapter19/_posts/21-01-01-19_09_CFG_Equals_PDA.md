@@ -17,7 +17,7 @@ excerpt: "Phép chuyển đổi hai chiều giữa văn phạm phi ngữ cảnh 
 
 </div>
 
-Hai thế giới tưởng như tách biệt — một bên là **bộ sinh chuỗi** bằng quy tắc thay thế (CFG), một bên là **máy nhận dạng** dùng ngăn xếp (PDA) — hóa ra lại mô tả đúng một tập hợp ngôn ngữ duy nhất: lớp ngôn ngữ phi ngữ cảnh (CFL). Định lý tương đương CFG $$\equiv$$ PDA chính là cầu nối biến đặc tả ngữ pháp trong sách thành mã máy parser chạy thực sự trong trình biên dịch.
+Hai thế giới tưởng như tách biệt — một bên là **bộ sinh chuỗi** bằng quy tắc thay thế (CFG), một bên là **máy nhận dạng** dùng ngăn xếp (PDA) — hóa ra lại mô tả đúng một tập hợp ngôn ngữ duy nhất: lớp ngôn ngữ phi ngữ cảnh (CFL). Định lý tương đương CFG $$\equiv$$ PDA chính là liên kết biến đặc tả ngữ pháp trong sách thành mã máy parser chạy thực sự trong trình biên dịch.
 
 ## Kiến thức cần nhớ: Hai chiều của Định lý CFG $$\equiv$$ PDA
 

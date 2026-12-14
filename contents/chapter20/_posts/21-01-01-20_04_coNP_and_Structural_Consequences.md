@@ -21,13 +21,13 @@ Nếu lớp $$NP$$ đặc trưng cho các bài toán có chứng chỉ ngắn ch
 
 Để chứng minh một công thức logic là *thỏa được* (`SAT`), bạn chỉ cần đưa ra **1 phép gán đúng** duy nhất. Nhưng để chứng minh công thức đó là *hằng đúng* (`TAUTOLOGY` — đúng với mọi phép gán), làm sao thuyết phục người khác chỉ bằng một chứng chỉ ngắn gọn? Câu hỏi về tính bất đối xứng giữa câu trả lời **CÓ** và câu trả lời **KHÔNG** sinh ra lớp $$\mathrm{coNP}$$ — người anh em song sinh phản chiếu của $$NP$$.
 
-## Kiến thức cần nhớ: Ba trụ cột của $$\mathrm{coNP}$$ và Hệ quả Cấu trúc
+## Kiến thức cần nhớ: Ba phần chính của $$\mathrm{coNP}$$ và Hệ quả Cấu trúc
 
 ![Quan hệ giữa P, NP và co-NP]({{ site.baseurl }}/img/course/conp_structural_map.svg)
 
 1. **Định nghĩa $$\mathrm{coNP} = \{L \mid \overline{L} \in NP\}$$**:
    Một bài toán thuộc $$\mathrm{coNP}$$ khi các trường hợp trả lời **KHÔNG (NO-instance)** có chứng chỉ ngắn kiểm tra được trong thời gian đa thức (ví dụ: 1 phép gán làm công thức sai là chứng chỉ ngắn bác bỏ `TAUTOLOGY`).
-2. **Bốn định lý cấu trúc xương sống**:
+2. **Bốn định lý cấu trúc phần chính**:
    - $$P \subseteq NP \cap \mathrm{coNP}$$ (vì $$P$$ đóng dưới phần bù).
    - Nếu $$P = NP$$ thì $$NP = \mathrm{coNP}$$ (nên chứng minh $$NP \neq \mathrm{coNP}$$ sẽ lập tức giải quyết luôn $$P \neq NP$$!).
    - Nếu tồn tại một bài toán NP-complete thuộc $$\mathrm{coNP}$$ thì toàn bộ $$NP = \mathrm{coNP}$$.

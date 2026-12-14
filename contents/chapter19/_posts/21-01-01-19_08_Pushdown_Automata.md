@@ -19,7 +19,7 @@ excerpt: "Định nghĩa hình thức ô-tô-mát đẩy xuống (PDA), mô tả
 
 Nếu bạn trao cho một máy trạng thái hữu hạn (NFA) đúng một công cụ bổ sung duy nhất — một chiếc **ngăn xếp (stack)** chỉ cho phép đẩy vào và lấy ra ở đỉnh — sức mạnh của chiếc máy lập tức nhảy vọt từ ngôn ngữ chính quy lên toàn bộ ngôn ngữ phi ngữ cảnh. Chiếc máy đó chính là **Automat đẩy xuống (Pushdown Automaton — PDA)**, mô hình toán học đứng sau mọi bộ phân tích cú pháp (parser) trong trình biên dịch.
 
-## Kiến thức cần nhớ: Ba trụ cột của Automat Đẩy xuống (PDA)
+## Kiến thức cần nhớ: Ba phần chính của Automat Đẩy xuống (PDA)
 
 ![Mô hình Ôtômat Đẩy xuống (PDA) với Ngăn xếp]({{ site.baseurl }}/img/course/pda_stack_model.svg)
 

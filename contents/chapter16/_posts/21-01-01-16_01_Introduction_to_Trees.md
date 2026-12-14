@@ -70,7 +70,7 @@ Với một đồ thị đơn $$T$$ có $$n$$ đỉnh, bốn phát biểu sau ho
    $$
    Vì cây liên thông ($$n \ge 2$$) nên mọi đỉnh có $$\deg(v) \ge 1$$. Nếu chỉ có tối đa 1 lá (đỉnh bậc 1), thì $$n - 1$$ đỉnh còn lại đều có bậc $$\ge 2$$, dẫn tới tổng bậc $$\ge 1 + 2(n - 1) = 2n - 1 > 2n - 2$$ — **mâu thuẫn**! Vậy mọi cây $$n \ge 2$$ chắc chắn có ít nhất **2 lá**!
 
-### Giải thích: 4 tính chất cốt lõi giúp giải nhanh mọi bài toán về Cây
+### Giải thích: 4 tính chất chính giúp giải nhanh mọi bài toán về Cây
 #### Bước 1: Luôn nhớ đẳng thức vàng $$E = V - 1$$ (và cho rừng $$k$$ cây: $$E = V - k$$)
 Hầu hết bài toán đếm đỉnh/cạnh/lá đều giải gọn trong 2 dòng bằng cách ghép $$E = V - 1$$ với Bổ đề bắt tay $$\sum \deg(v) = 2E$$!
 

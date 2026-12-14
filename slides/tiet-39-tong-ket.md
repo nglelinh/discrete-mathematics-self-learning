@@ -96,7 +96,7 @@ Tiết 39 (45 phút) — Tổng kết + Feedback + Hướng tự học
 
 ---
 
-## Kỹ năng cốt lõi đã đạt
+## Kỹ năng chính đã đạt
 
 - Mô hình hóa bằng **logic** và **hàm Boole**
 - **Chứng minh** ngắn (trực tiếp, phản chứng, quy nạp)
@@ -148,7 +148,7 @@ Khóa học **không** dành tiết riêng “luyện thi”.
 
 ## Lời kết
 
-**Toán rời rạc** là nền móng CS:
+**Toán rời rạc** là cơ sở CS:
 
 - Logic → code đúng
 - Đếm → xác suất, bảo mật

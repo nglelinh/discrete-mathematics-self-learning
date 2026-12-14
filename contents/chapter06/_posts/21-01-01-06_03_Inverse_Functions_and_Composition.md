@@ -17,7 +17,7 @@ Buổi sáng bạn đi tất trước rồi mới xỏ giày; tối về nhà b�
 
 Trong phần mềm, dữ liệu hiếm khi chỉ đi qua một bước duy nhất mà thường được biến đổi theo chuỗi như phân tích (parse) – kiểm tra hợp lệ (validate) – mã hóa (encode). Hàm hợp mô tả việc ghép nhiều ánh xạ nối tiếp thành một chuỗi xử lý; còn hàm nghịch đảo trả lời câu hỏi liệu ta có thể khôi phục chính xác đầu vào ban đầu hay không. Không phải hàm nào cũng có nghịch đảo — điều kiện cần và đủ là hàm phải song ánh.
 
-## Kiến thức cần nhớ: Bốn quy luật cốt lõi của Hàm hợp và Hàm nghịch đảo
+## Kiến thức cần nhớ: Bốn quy luật phần chính của Hàm hợp và Hàm nghịch đảo
 
 1. **Hàm hợp $$(g \circ f)(x) = g(f(x))$$ — Luôn thực thi từ phải sang trái**:
    Đầu vào $$x$$ đi qua $$f$$ trước để ra $$f(x)$$, rồi kết quả đó làm đầu vào cho $$g$$. Để hợp được, miền giá trị của $$f$$ phải nằm gọn trong miền xác định của $$g$$: $$\text{Range}(f) \subseteq \text{Domain}(g)$$.

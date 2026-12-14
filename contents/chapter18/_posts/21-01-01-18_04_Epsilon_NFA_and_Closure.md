@@ -71,7 +71,7 @@ Ngay cả chuỗi rỗng $$\varepsilon$$ cũng được chấp nhận nếu $$\m
 #### Bước 3: Chuyển đổi $$\varepsilon$$-NFA $$\to$$ NFA thường trong 1 công thức
 Thay $$\delta'(q, a) = \mathrm{ECLOSE}(\delta(\mathrm{ECLOSE}(q), a))$$ và đặt $$F' = \{q : \mathrm{ECLOSE}(q) \cap F \neq \emptyset\}$$ — toàn bộ cung $$\varepsilon$$ biến mất sạch!
 
-#### Bước 4: Vai trò cầu nối cho Định lý Kleene
+#### Bước 4: Vai trò liên kết cho Định lý Kleene
 Nhờ cung $$\varepsilon$$, ghép nối hai ô-tô-mát (Hợp, Nối tiếp, Sao Kleene) chỉ tốn 2 trạng thái mới và vài mũi tên $$\varepsilon$$ — tạo ra thuật toán Thompson thanh lịch ở bài 18.08!
 
 $$

@@ -19,7 +19,7 @@ excerpt: "Phát biểu bổ đề bơm cho ngôn ngữ phi ngữ cảnh (CFL), �
 
 Làm thế nào để khẳng định chắc chắn rằng *không một ai trên thế giới* có thể viết ra một văn phạm phi ngữ cảnh cho ngôn ngữ $$L = \{a^n b^n c^n \mid n \ge 0\}$$? Ta không thể thử vô hạn văn phạm. Giống như Bổ đề Bơm cho ngôn ngữ chính quy khai thác chu trình trên đồ thị DFA, **Bổ đề Bơm cho CFL** khai thác nguyên lý Dirichlet trên **chiều cao của cây phân tích**: khi chuỗi đủ dài, một biến $$A$$ bắt buộc phải lặp lại trên cùng một đường đi từ gốc xuống lá, tạo ra hai đoạn bơm đối xứng $$v$$ và $$y$$.
 
-## Kiến thức cần nhớ: Ba trụ cột của Bổ đề Bơm CFL
+## Kiến thức cần nhớ: Ba phần chính của Bổ đề Bơm CFL
 
 ![Bổ đề Bơm cho Ngôn ngữ Phi ngữ cảnh (Lặp biến A)]({{ site.baseurl }}/img/course/pumping_lemma_cfl.svg)
 
@@ -82,7 +82,7 @@ Giả sử phản chứng $$L$$ là CFL với độ dài bơm $$p \ge 1$$. Ta ch
 $$s = a^p b^p c^p \in L \qquad (\vert s \vert = 3p \ge p).$$
 
 Theo Bổ đề Bơm, đối thủ chia $$s = uvxyz$$ với $$\vert vxy \vert \le p$$ và $$\vert vy \vert \ge 1$$.
-- **Nhận xét then chốt từ $$\vert vxy \vert \le p$$:** Vì khối $$b^p$$ ở giữa dài đúng $$p$$, cửa sổ $$vxy$$ dài tối đa $$p$$ **không thể chạm đồng thời vào cả `a` lẫn `c`**! Do đó $$vxy$$ chứa tối đa **2 loại ký tự** (chỉ `a` và `b`, hoặc chỉ `b` và `c`, hoặc chỉ 1 loại).
+- **Nhận xét quan trọng từ $$\vert vxy \vert \le p$$:** Vì khối $$b^p$$ ở giữa dài đúng $$p$$, cửa sổ $$vxy$$ dài tối đa $$p$$ **không thể chạm đồng thời vào cả `a` lẫn `c`**! Do đó $$vxy$$ chứa tối đa **2 loại ký tự** (chỉ `a` và `b`, hoặc chỉ `b` và `c`, hoặc chỉ 1 loại).
 - **Bơm lên với $$i = 2$$** để tạo chuỗi $$s' = u v^2 x y^2 z$$:
   - Vì $$\vert vy \vert \ge 1$$, số lượng của ít nhất 1 loại ký tự tăng thêm chặt ($$> p$$).
   - Vì $$vxy$$ thiếu ít nhất 1 loại ký tự (hoặc `a` hoặc `c`), loại ký tự bị bỏ sót đó vẫn giữ nguyên số lượng là $$p$$.

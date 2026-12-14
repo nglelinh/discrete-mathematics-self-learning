@@ -21,7 +21,7 @@ Tiết 37 (45 phút) — Algebra · K-map · Quine–McCluskey
 - Áp dụng **đại số** (hấp thụ, De Morgan, đồng nhất)
 - Dùng **K-map** cho 2–4 biến
 - Mô tả ý **Quine–McCluskey** (bảng)
-- **Chọn đúng công cụ** theo số biến
+- **Chọn công cụ** theo số biến
 
 ---
 

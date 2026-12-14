@@ -24,7 +24,7 @@ Các bài học bắt buộc xem một chứng minh là chuỗi hữu hạn các
 
 **AlphaProof** tìm kiếm chứng minh trong ngôn ngữ kiểm chứng **Lean**. Ngày 25/07/2024, DeepMind công bố AlphaProof kết hợp AlphaGeometry 2 đạt 28/42 điểm trên đề thi IMO 2024 (tương đương mức huy chương bạc), giải được bốn trên sáu bài sau khi các chuyên gia hình thức hóa đề bài. Bài báo đăng trên *Nature* năm 2025 mô tả tác nhân kiểu AlphaZero được huấn luyện trên hàng triệu bài toán hình thức hóa tự động, trong đó nhân (kernel) của Lean kiểm tra tính hợp lệ của từng bước chứng minh.
 
-Nguyên lý toán rời rạc cốt lõi không thay đổi: một "chứng minh" chưa vượt qua kiểm tra của nhân kiểm chứng vẫn chỉ là phác thảo. Tìm kiếm bằng AI đề xuất các lời giải ứng viên, còn các phương pháp chứng minh của chương này quyết định liệu ứng viên đó có thực sự là một chứng minh hợp lệ hay không.
+Nguyên lý toán rời rạc chính không thay đổi: một "chứng minh" chưa vượt qua kiểm tra của nhân kiểm chứng vẫn chỉ là phác thảo. Tìm kiếm bằng AI đề xuất các lời giải ứng viên, còn các phương pháp chứng minh của chương này quyết định liệu ứng viên đó có thực sự là một chứng minh hợp lệ hay không.
 
 **Câu hỏi.** (1) Chiến thuật (tactic) `by contradiction` trong Lean mã hóa phương pháp chứng minh nào? (2) Vì sao bước hình thức hóa đề thi IMO (do con người hay tự động thực hiện) nằm *ngoài* phạm vi bảo đảm của nhân kiểm chứng?
 

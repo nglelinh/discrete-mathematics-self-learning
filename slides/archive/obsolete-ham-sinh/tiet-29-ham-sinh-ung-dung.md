@@ -32,7 +32,7 @@ Tiết 29 (45 phút) — Ứng dụng hàm sinh
 3. Giải đại số → $$G(x)$$ dạng phân thức
 4. Khai triển / phân tích → công thức $$a_n$$
 
-**Mấu chốt**: Dịch chỉ số ↔ nhân $$x$$, $$x^{2}$$ trên $$G(x)$$.
+**Quan trọng**: Dịch chỉ số ↔ nhân $$x$$, $$x^{2}$$ trên $$G(x)$$.
 
 ---
 

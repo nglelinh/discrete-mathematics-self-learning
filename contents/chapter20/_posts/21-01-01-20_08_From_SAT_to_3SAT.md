@@ -21,7 +21,7 @@ Phần lớn các phép chứng minh NP-complete trên đồ thị đều xuất
 
 Định lý Cook–Levin cho ta `SAT` là NP-complete, nhưng một công thức CNF tổng quát có thể chứa những mệnh đề dài hàng trăm literal, rất khó dùng để thiết kế các "mảnh ghép đồ thị" (gadget). Chỉ cần chuẩn hóa sao cho **mọi mệnh đề đều có đúng 3 literal** (`3SAT`), ta có ngay điểm xuất phát gọn gàng nhất cho hàng trăm phép rút gọn NP-complete trong suốt phần còn lại của lý thuyết độ phức tạp.
 
-## Kiến thức cần nhớ: Ba trụ cột của phép rút gọn $$\mathrm{SAT} \le_p 3\mathrm{SAT}$$
+## Kiến thức cần nhớ: Ba phần chính của phép rút gọn $$\mathrm{SAT} \le_p 3\mathrm{SAT}$$
 
 <div class="reel-video" style="text-align:center;margin:1.5rem 0;">
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/sat3.mp4"></video>

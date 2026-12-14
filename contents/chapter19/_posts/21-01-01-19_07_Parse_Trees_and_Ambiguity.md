@@ -19,7 +19,7 @@ excerpt: "Cây phân tích (parse tree), tương ứng với dẫn xuất trái 
 
 Nếu bạn gõ `2 + 3 * 4` vào máy tính bỏ túi, kết quả phải là `14`, không thể lúc thì `14` lúc lại thành `20`. Nhưng nếu một văn phạm phi ngữ cảnh được viết cẩu thả kiểu $$E \to E + E \mid E * E \mid \text{num}$$, trình biên dịch sẽ rơi vào **sự mơ hồ (ambiguity)**: cùng một chuỗi ký tự lại có tới hai cây phân tích khác nhau mang hai ý nghĩa hoàn toàn trái ngược. Hiểu rõ cây phân tích và kỹ thuật khử mơ hồ là kỹ năng cần có khi thiết kế ngôn ngữ lập trình.
 
-## Kiến thức cần nhớ: Ba trụ cột của Cây phân tích và Tính mơ hồ
+## Kiến thức cần nhớ: Ba phần chính của Cây phân tích và Tính mơ hồ
 
 ![Cây Phân tích Cú pháp và Tính Mơ hồ của Văn phạm]({{ site.baseurl }}/img/course/cfg_parse_tree_ambiguity.svg)
 

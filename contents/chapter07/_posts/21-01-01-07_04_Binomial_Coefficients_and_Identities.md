@@ -7,17 +7,17 @@ date: 2021-01-01
 order: 4
 required: true
 lang: en
-excerpt: "Hệ số nhị thức, định lý nhị thức, tam giác Pascal và các đồng nhất thức tổ hợp quan trọng — cầu nối giữa đại số và phép đếm."
+excerpt: "Hệ số nhị thức, định lý nhị thức, tam giác Pascal và các đồng nhất thức tổ hợp quan trọng — liên kết giữa đại số và phép đếm."
 ---
 
 
-Khai triển đa thức $$(a+b)^5$$ cho dãy hệ số `1, 5, 10, 10, 5, 1`; đếm số tập con theo kích thước của tập 5 phần tử cũng ra đúng `1, 5, 10, 10, 5, 1`; đếm số đường đi ngắn nhất trên lưới ô vuông cũng chạm lại đúng hàng số ấy. **Hệ số nhị thức $$\binom{n}{k}$$** là cầu nối trực tiếp giữa đại số đa thức với tư duy tổ hợp—nơi nhiều đồng nhất thức tưởng như phức tạp bỗng trở nên trong suốt chỉ bằng một câu chuyện đếm hai cách.
+Khai triển đa thức $$(a+b)^5$$ cho dãy hệ số `1, 5, 10, 10, 5, 1`; đếm số tập con theo kích thước của tập 5 phần tử cũng ra đúng `1, 5, 10, 10, 5, 1`; đếm số đường đi ngắn nhất trên lưới ô vuông cũng chạm lại đúng hàng số ấy. **Hệ số nhị thức $$\binom{n}{k}$$** là liên kết trực tiếp giữa đại số đa thức với tư duy tổ hợp—nơi nhiều đồng nhất thức tưởng như phức tạp bỗng trở nên trong suốt chỉ bằng một câu chuyện đếm hai cách.
 
-Ở mục trước, chúng ta đã học nguyên lý bù trừ. Mục này giới thiệu **hệ số nhị thức** và các **đồng nhất thức tổ hợp** — cầu nối trực tiếp giữa đại số và phép đếm.
+Ở mục trước, chúng ta đã học nguyên lý bù trừ. Mục này giới thiệu **hệ số nhị thức** và các **đồng nhất thức tổ hợp** — liên kết trực tiếp giữa đại số và phép đếm.
 
 Biểu thức $$(a+b)^n$$ thoạt nhìn có vẻ thuần đại số, nhưng phía sau nó là một câu chuyện đếm rất rõ ràng: ở mỗi thừa số $$(a+b)$$, ta chọn lấy $$a$$ hoặc lấy $$b$$, rồi đếm xem một hạng tử cụ thể xuất hiện bao nhiêu lần. Khi nắm được ý nghĩa tổ hợp của hệ số nhị thức, nhiều đồng nhất thức sẽ trở nên tự nhiên và dễ nhớ hơn vì ta có thể chứng minh chúng bằng cách đếm cùng một đối tượng theo hai cách khác nhau.
 
-## Kiến thức cần nhớ: Bốn trụ cột của Hệ số Nhị thức và Đồng nhất thức Tổ hợp
+## Kiến thức cần nhớ: Bốn phần chính của Hệ số Nhị thức và Đồng nhất thức Tổ hợp
 
 1. **Định lý Nhị thức $$(a+b)^n = \sum_{k=0}^n \binom{n}{k} a^{n-k}b^k$$**:
    Khi nhân $$n$$ dấu ngoặc $$(a+b)(a+b)\cdots(a+b)$$, mỗi số hạng $$a^{n-k}b^k$$ xuất hiện đúng bằng số cách chọn $$k$$ ngoặc lấy $$b$$ (và $$n-k$$ ngoặc còn lại lấy $$a$$), tức $$\binom{n}{k}$$.
@@ -26,10 +26,10 @@ Biểu thức $$(a+b)^n$$ thoạt nhìn có vẻ thuần đại số, nhưng ph�
    Cố định một phần tử đặc biệt $$x$$: mọi tập con $$k$$ phần tử hoặc *chứa $$x$$* ($$\binom{n-1}{k-1}$$ cách), hoặc *không chứa $$x$$* ($$\binom{n-1}{k}$$ cách). Trong lập trình, công thức này cho phép tính $$\binom{n}{k}$$ bằng quy hoạch động $$O(nk)$$ chỉ dùng phép cộng, tránh tràn số khi tính $$n!$$.
 
 3. **Nghệ thuật "Đếm hai cách" (Double Counting)**:
-   Thay vì khai triển giai thừa dài dòng, ta nghĩ ra một bài toán đếm rồi giải theo hai góc nhìn khác nhau—nhờ đó các đồng nhất thức như **Tổng hàng ($$2^n$$)**, **Tổng xen kẽ ($$0$$)**, **Cây gậy khúc côn cầu** và **Vandermonde** hiện lên đầy trực giác.
+   Thay vì khai triển giai thừa dài dòng, ta nghĩ ra một bài toán đếm rồi giải theo hai cách nhìn khác nhau—nhờ đó các đồng nhất thức như **Tổng hàng ($$2^n$$)**, **Tổng xen kẽ ($$0$$)**, **Cây gậy khúc côn cầu** và **Vandermonde** hiện lên đầy trực giác.
 
-4. **Cầu nối sang Xác suất, Đồ thị và Thuật toán**:
-   Hệ số nhị thức là trái tim của phân phối nhị thức $$B(n, p)$$, đếm số đường đi đơn điệu trên lưới $$(0,0) \to (m,n)$$, và phân tích độ phức tạp thuật toán chia để trị.
+4. **Chuyển sang Xác suất, Đồ thị và Thuật toán**:
+   Hệ số nhị thức là phần chính của phân phối nhị thức $$B(n, p)$$, đếm số đường đi đơn điệu trên lưới $$(0,0) \to (m,n)$$, và phân tích độ phức tạp thuật toán chia để trị.
 
 ## Mục tiêu học tập
 
@@ -210,7 +210,7 @@ $$
 $$
 <span class="textbook-equation-number" aria-hidden="true"></span>
 </div>
-**Chứng minh tổ hợp**: Xét bài toán chọn $$r$$ người từ một lớp gồm $$m$$ nam và $$n$$ nữ. Nếu chọn đúng $$i$$ nam và $$r-i$$ nữ thì có $$\binom{m}{i}\binom{n}{r-i}$$ cách. Cộng theo mọi $$i$$ từ $$0$$ đến $$r$$ cho tổng số cách bằng việc chọn trực tiếp $$r$$ người từ $$m+n$$ người.
+**Chứng minh tổ hợp**: Xét bài toán chọn $$r$$ người từ một lớp gồm $$m$$ nam và $$n$$ nữ. Nếu chọn hợp lý $$i$$ nam và $$r-i$$ nữ thì có $$\binom{m}{i}\binom{n}{r-i}$$ cách. Cộng theo mọi $$i$$ từ $$0$$ đến $$r$$ cho tổng số cách bằng việc chọn trực tiếp $$r$$ người từ $$m+n$$ người.
 
 ### Từ tam giác Pascal ra $$\pi$$
 
@@ -338,7 +338,7 @@ Cả hai cách cùng đếm đúng một tập hợp nên luôn bằng nhau: $$\
 
 ![Blaise Pascal — nhà toán học Pháp]({{ site.baseurl }}/img/course/Blaise_Pascal_Versailles.JPG)
 
-<p class="textbook-figure-caption" data-figure="7.20">Blaise Pascal (1623–1662) — cùng Fermat đặt nền móng cho lý thuyết xác suất và tổ hợp hiện đại.</p>
+<p class="textbook-figure-caption" data-figure="7.20">Blaise Pascal (1623–1662) — cùng Fermat làm cơ sở cho lý thuyết xác suất và tổ hợp hiện đại.</p>
 Hệ số nhị thức xuất hiện trong phân tích thuật toán chia để trị, xác suất Bernoulli, mã sửa lỗi, học máy và bài toán sinh ngẫu nhiên tập con. Trong kiểm thử phần mềm, nếu cần chọn mọi tập con gồm $$k$$ tính năng từ $$n$$ tính năng để kiểm tra tương tác, số nhóm cần xét là $$\binom{n}{k}$$.
 
 ```python

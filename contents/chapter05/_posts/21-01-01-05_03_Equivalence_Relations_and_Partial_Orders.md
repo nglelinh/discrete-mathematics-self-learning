@@ -23,7 +23,7 @@ Một số quan hệ dùng để gom các đối tượng "tương đương nhau
    Mô hình hóa khái niệm *"giống nhau theo một tiêu chí nào đó"* (như cùng số dư khi chia cho $$m$$, cùng thành phần liên thông trong đồ thị, hay cùng mã lỗi HTTP).
 
 2. **Lớp tương đương & Định lý Phân hoạch (Partition)**:
-   Mỗi quan hệ tương đương trên $$A$$ tự động cắt $$A$$ thành các **lớp tương đương** $$[a]_R$$ đôi một rời nhau và hợp lại bằng đúng $$A$$. Ngược lại, mọi phân hoạch của $$A$$ đều sinh ra duy nhất một quan hệ tương đương—một cầu nối song ánh tuyệt đẹp.
+   Mỗi quan hệ tương đương trên $$A$$ tự động cắt $$A$$ thành các **lớp tương đương** $$[a]_R$$ đôi một rời nhau và hợp lại bằng đúng $$A$$. Ngược lại, mọi phân hoạch của $$A$$ đều sinh ra duy nhất một quan hệ tương đương—một liên kết song ánh tuyệt đẹp.
 
 3. **Quan hệ thứ tự bộ phận (Partial Order / Poset) = Phản xạ + Phản đối xứng + Bắc cầu**:
    Mô hình hóa thứ bậc và sự phụ thuộc ($$\le$$, $$\subseteq$$, phép chia hết $$\mid$$). Khác với thứ tự toàn phần, hai phần tử có thể **không so sánh được** với nhau (như $$4$$ và $$6$$ trong quan hệ chia hết).
@@ -292,7 +292,7 @@ Poset này không có phần tử nhỏ nhất và cũng không có phần tử 
 
 ## Dàn (Lattice), Dàn $$2^E$$ và Dàn $$U_n$$
 
-Một tập hợp có thứ tự bộ phận $$(L, \preceq)$$ được gọi là một **Dàn (Lattice)** nếu mọi cặp phần tử $$a, b \in L$$ đều tồn tại **cận trên đúng** (tổng, ký hiệu $$a \vee b = \sup\{a, b\}$$) và **cận dưới đúng** (tích, ký hiệu $$a \wedge b = \inf\{a, b\}$$). Hai mô hình dàn kinh điển trong giáo trình Toán rời rạc là cầu nối trực tiếp sang Đại số Boole ở Chương 13:
+Một tập hợp có thứ tự bộ phận $$(L, \preceq)$$ được gọi là một **Dàn (Lattice)** nếu mọi cặp phần tử $$a, b \in L$$ đều tồn tại **cận trên đúng** (tổng, ký hiệu $$a \vee b = \sup\{a, b\}$$) và **cận dưới đúng** (tích, ký hiệu $$a \wedge b = \inf\{a, b\}$$). Hai mô hình dàn kinh điển trong giáo trình Toán rời rạc là liên kết trực tiếp sang Đại số Boole ở Chương 13:
 
 1. **Dàn tập lũy thừa $$(2^E, \subseteq)$$:** Với mọi tập hữu hạn $$E$$, hai tập con $$A, B \subseteq E$$ có $$A \vee B = A \cup B$$ và $$A \wedge B = A \cap B$$. Phần tử nhỏ nhất là $$\emptyset$$, lớn nhất là $$E$$, và các **nguyên tử** (phần tử ngay trên $$\emptyset$$) chính là các đơn tập $$\{x\}$$.
 2. **Dàn ước số $$(U_n, \mid)$$:** Xét tập $$U_n$$ gồm các ước nguyên dương của $$n$$ với quan hệ chia hết $$a \mid b$$. Khi đó:

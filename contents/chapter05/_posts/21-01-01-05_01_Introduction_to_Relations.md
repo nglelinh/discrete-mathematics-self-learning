@@ -23,9 +23,9 @@ Một danh sách sinh viên và một danh sách môn học đứng tách rời 
 
 Trong chương này, chúng ta nghiên cứu **quan hệ** — cấu trúc toán học mô tả cách các đối tượng liên kết với nhau. Trong cơ sở dữ liệu, đồ thị hay hệ thống phân quyền, điều quan trọng không chỉ là tập hợp có những phần tử nào, mà còn là chúng **liên hệ** với nhau ra sao. Mục 5.1 giới thiệu định nghĩa quan hệ như tập con của tích Descartes, các cách biểu diễn cơ bản và những ứng dụng trực tiếp trong khoa học máy tính.
 
-Dưới góc nhìn toán học, quan hệ hai ngôi là một tập con của tích Descartes $$A \times B$$; dưới góc nhìn khoa học máy tính, đây là nền tảng của mô hình cơ sở dữ liệu quan hệ, ma trận kề, mô hình trạng thái và hệ thống phân quyền. Khi đã biểu diễn bài toán dưới dạng quan hệ, ta có thể phân tích các tính chất như phản xạ, đối xứng, bắc cầu và suy diễn thêm các liên kết mới ở các mục tiếp theo.
+Dưới cách nhìn toán học, quan hệ hai ngôi là một tập con của tích Descartes $$A \times B$$; dưới cách nhìn khoa học máy tính, đây là nền tảng của mô hình cơ sở dữ liệu quan hệ, ma trận kề, mô hình trạng thái và hệ thống phân quyền. Khi đã biểu diễn bài toán dưới dạng quan hệ, ta có thể phân tích các tính chất như phản xạ, đối xứng, bắc cầu và suy diễn thêm các liên kết mới ở các mục tiếp theo.
 
-## Kiến thức cần nhớ: Bốn góc nhìn cốt lõi về Quan hệ Hai ngôi
+## Kiến thức cần nhớ: Bốn cách nhìn chính về Quan hệ Hai ngôi
 
 1. **Tích Descartes $$A \times B$$ — Không gian mọi liên kết có thể xảy ra**:
    Trước khi xét quan hệ, ta tạo tập tất cả các cặp có thứ tự $$(a, b)$$ với $$a \in A, b \in B$$. Khác với tập hợp, thứ tự trong cặp rất quan trọng: $$(a, b) \neq (b, a)$$ khi $$a \neq b$$, và $$\lvert A \times B \rvert = \lvert A \rvert \cdot \lvert B \rvert$$.
@@ -33,7 +33,7 @@ Dưới góc nhìn toán học, quan hệ hai ngôi là một tập con của t�
 2. **Quan hệ $$R \subseteq A \times B$$ — Chọn lọc những liên kết thực sự tồn tại**:
    Một quan hệ hai ngôi từ $$A$$ đến $$B$$ đơn giản là một **tập con** của $$A \times B$$. Ta viết $$aRb$$ (hoặc $$(a, b) \in R$$) để khẳng định $$a$$ có quan hệ $$R$$ với $$b$$. Nếu $$A = B$$, ta gọi là quan hệ **trên tập $$A$$**.
 
-3. **Bốn cách biểu diễn tương đương (chọn đúng công cụ cho đúng bài toán)**:
+3. **Bốn cách biểu diễn tương đương (chọn công cụ cho đúng bài toán)**:
    - *Liệt kê cặp* và *Mô tả tính chất*: gọn gàng cho tư duy toán học và chứng minh.
    - *Ma trận quan hệ $$M_R$$ (0–1)*: tối ưu cho máy tính, phép nhân Boolean và thuật toán đồ thị dày.
    - *Đồ thị có hướng (Digraph)*: trực quan nhất để nhìn đường đi, chu trình và khuyên (self-loop).

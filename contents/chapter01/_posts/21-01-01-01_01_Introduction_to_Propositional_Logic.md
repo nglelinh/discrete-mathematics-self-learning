@@ -11,7 +11,7 @@ excerpt: "Xây dựng nền tảng logic mệnh đề — hệ thống hình th�
 ---
 
 
-Một hợp đồng phần mềm ghi rằng *"Khách hàng VIP hoặc có hóa đơn trên 1 triệu và thanh toán trước hạn sẽ được hoàn tiền"*—chỉ một câu tiếng Việt tưởng chừng bình thường ấy lại có thể bị hai lập trình viên hiểu theo hai cách hoàn toàn khác nhau, dẫn đến thất thoát hàng tỷ đồng khi triển khai. **Logic mệnh đề (Propositional Logic)** ra đời chính để dập tắt sự mơ hồ đó: nó rút gọn mọi phát biểu khẳng định về đúng hai giá trị chân trị rạch ròi **Đúng (`True`)** hoặc **Sai (`False`)**, tạo nên nền móng chung cho toán học chặt chẽ, mạch điện tử silicon và mọi câu lệnh điều kiện trong lập trình.
+Một hợp đồng phần mềm ghi rằng *"Khách hàng VIP hoặc có hóa đơn trên 1 triệu và thanh toán trước hạn sẽ được hoàn tiền"*—chỉ một câu tiếng Việt tưởng chừng bình thường ấy lại có thể bị hai lập trình viên hiểu theo hai cách hoàn toàn khác nhau, dẫn đến thất thoát hàng tỷ đồng khi triển khai. **Logic mệnh đề (Propositional Logic)** ra đời chính để dập tắt sự mơ hồ đó: nó rút gọn mọi phát biểu khẳng định về đúng hai giá trị chân trị rạch ròi **Đúng (`True`)** hoặc **Sai (`False`)**, tạo nên cơ sở chung cho toán học chặt chẽ, mạch điện tử silicon và mọi câu lệnh điều kiện trong lập trình.
 
 <div class="textbook-epigraph" markdown="1">
 
@@ -21,7 +21,7 @@ Một hợp đồng phần mềm ghi rằng *"Khách hàng VIP hoặc có hóa �
 
 </div>
 
-Trong chương này, chúng ta xây dựng nền tảng **logic mệnh đề** — hệ thống hình thức cho phép biểu diễn, phân tích và suy luận về các phát biểu có giá trị đúng hoặc sai. Trong thực tế lập trình, mọi điều kiện `if` hay mệnh đề `WHERE` trong truy vấn SQL đều chỉ trả về đúng hoặc sai, và logic mệnh đề nghiên cứu chính loại phát biểu đó. Mục 1.1 bắt đầu từ khái niệm cốt lõi nhất: **mệnh đề** (proposition).
+Trong chương này, chúng ta xây dựng nền tảng **logic mệnh đề** — hệ thống hình thức cho phép biểu diễn, phân tích và suy luận về các phát biểu có giá trị đúng hoặc sai. Trong thực tế lập trình, mọi điều kiện `if` hay mệnh đề `WHERE` trong truy vấn SQL đều chỉ trả về đúng hoặc sai, và logic mệnh đề nghiên cứu chính loại phát biểu đó. Mục 1.1 bắt đầu từ khái niệm chính nhất: **mệnh đề** (proposition).
 
 Mỗi lần lập trình viên viết `if (score >= 5)` hay thêm điều kiện `WHERE status = "active"`, máy tính buộc phải trả lời một câu hỏi cơ bản: phát biểu này đúng hay sai? Kiểu quyết định nhị phân — đúng hoặc sai, `1` hoặc `0`, `true` hoặc `false` — là nền tảng của toàn bộ quá trình tính toán.
 
@@ -31,7 +31,7 @@ Mục này tập trung trả lời hai câu hỏi căn bản: **mệnh đề là
 
 Mọi dòng lệnh `if (x > 0 && !is_locked)` trong chương trình, mọi cổng logic bằng silicon bên trong CPU, và mọi câu truy vấn `WHERE` trong cơ sở dữ liệu đều bắt nguồn từ một ngôn ngữ tối giản nhưng cực kỳ sắc bén: **Logic Mệnh đề (Propositional Logic)**. Thay vì để ngôn ngữ tự nhiên gây mơ hồ ("sinh viên giỏi Toán hoặc Tin học"), logic mệnh đề chắt lọc mọi phát biểu thành đúng hai giá trị chân trị rạch ròi: **Đúng (`True` / `1`)** hoặc **Sai (`False` / `0`)**.
 
-## Kiến thức cần nhớ: Logic Mệnh đề đứng trên những trụ cột nào?
+## Kiến thức cần nhớ: Logic Mệnh đề đứng trên những phần chính nào?
 
 1. **Nguyên lý nhị trị (Law of Excluded Middle & Non-Contradiction)**:
    Một mệnh đề hợp lệ phải có giá trị chân trị xác định duy nhất—hoặc Đúng, hoặc Sai, không bao giờ vừa Đúng vừa Sai. Các câu hỏi, câu cảm thán, mệnh lệnh hay câu chứa biến tự do chưa gắn giá trị (như "$$x + 2 = 5$$") đều **không phải** mệnh đề.
@@ -39,7 +39,7 @@ Mọi dòng lệnh `if (x > 0 && !is_locked)` trong chương trình, mọi cổn
 2. **Cú pháp (Syntax) vs. Ngữ nghĩa (Semantics)**:
    **Cú pháp** quy định cách ghép biến mệnh đề ($$p, q, r$$) với các phép toán logic thành công thức hợp lệ (*well-formed formula*). **Ngữ nghĩa** gán giá trị chân trị `T`/`F` cho từng biến để định giá toàn bộ công thức.
 
-3. **Cầu nối từ Logic đến Khoa học Máy tính**:
+3. **Chuyển từ Logic đến Khoa học Máy tính**:
    Mỗi biến mệnh đề tương ứng với 1 bit (`0`/`1`), mỗi công thức tương ứng với một mạch tổ hợp (combinational circuit) hoặc biểu thức điều kiện Boolean—nền tảng trực tiếp cho thiết kế vi mạch, kiểm chứng phần mềm và truy vấn cơ sở dữ liệu.
 
 ## Mục tiêu học tập
@@ -72,7 +72,7 @@ Mọi dòng lệnh `if (x > 0 && !is_locked)` trong chương trình, mọi cổn
 <p class="textbook-figure-caption" data-figure="1.1">Tượng bán thân Aristotle tại Palazzo Altemps, Roma — người đầu tiên hệ thống hóa các quy luật suy luận.</p>
 ![George Boole — cha đẻ logic Boolean]({{ site.baseurl }}/img/course/George_Boole.jpg)
 
-<p class="textbook-figure-caption" data-figure="1.2">George Boole (1815–1864), nhà toán học người Anh, người đặt nền móng cho logic Boolean dùng trong máy tính hiện đại.</p>
+<p class="textbook-figure-caption" data-figure="1.2">George Boole (1815–1864), nhà toán học người Anh, người làm cơ sở cho logic Boolean dùng trong máy tính hiện đại.</p>
 ![Bảng tứ đối — nền tảng suy luận cổ điển]({{ site.baseurl }}/img/course/Square_of_opposition__set_diagrams.svg)
 
 <p class="textbook-figure-caption" data-figure="1.3">Bảng tứ đối (square of opposition) — mô hình quan hệ giữa các mệnh đề trong logic cổ điển, tiền thân của logic hình thức.</p>

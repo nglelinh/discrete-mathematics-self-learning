@@ -17,11 +17,11 @@ excerpt: "Giới thiệu cặp có thứ tự, tích Descartes A × B, các tín
 
 </div>
 
-Ở các mục trước, chúng ta làm việc với **tập hợp** — nơi thứ tự các phần tử không quan trọng. Tuy nhiên, trong khoa học máy tính, thứ tự thường mang ý nghĩa quyết định: tọa độ $$(x, y)$$ trên màn hình, cặp `(user_id, role)` trong bảng phân quyền, hay bộ `(sinh_viên, môn_học, điểm)` trong cơ sở dữ liệu. Để kết hợp các phần tử từ nhiều tập hợp theo **cặp có thứ tự**, ta sử dụng **tích Descartes** (Cartesian product). Đây là cầu nối trực tiếp sang **quan hệ** ở Chương 5, vì mỗi quan hệ hai ngôi là một tập con của tích Descartes.
+Ở các mục trước, chúng ta làm việc với **tập hợp** — nơi thứ tự các phần tử không quan trọng. Tuy nhiên, trong khoa học máy tính, thứ tự thường mang ý nghĩa quyết định: tọa độ $$(x, y)$$ trên màn hình, cặp `(user_id, role)` trong bảng phân quyền, hay bộ `(sinh_viên, môn_học, điểm)` trong cơ sở dữ liệu. Để kết hợp các phần tử từ nhiều tập hợp theo **cặp có thứ tự**, ta sử dụng **tích Descartes** (Cartesian product). Đây là liên kết trực tiếp sang **quan hệ** ở Chương 5, vì mỗi quan hệ hai ngôi là một tập con của tích Descartes.
 
 Tập hợp vốn không quan tâm đến thứ tự ($$\{1, 2\} = \{2, 1\}$$), nhưng thế giới thực lại sống dựa vào thứ tự: tọa độ `(x, y)` khác `(y, x)`, cạnh có hướng `(An → Bình)` khác `(Bình → An)`, và một dòng trong bảng cơ sở dữ liệu `(mssv, ho_ten, diem)` phải giữ đúng vị trí từng cột. **Cặp có thứ tự (Ordered Pair)** và **Tích Descartes (Cartesian Product $$A \times B$$)** chính là cây cầu đưa cấu trúc thứ tự vào lý thuyết tập hợp.
 
-## Kiến thức cần nhớ: Bốn ý niệm cốt lõi của Tích Descartes
+## Kiến thức cần nhớ: Bốn ý niệm phần chính của Tích Descartes
 
 1. **Cặp có thứ tự $$(a, b)$$ & Bộ $$n$$-thành phần ($$n$$-tuple)**:
    $$(a, b) = (c, d) \iff (a = c) \land (b = d)$$. Mở rộng ra $$n$$ chiều, ta có bộ $$(a_1, a_2, \dots, a_n)$$—chính là một `tuple`/`struct` trong lập trình hay một bản ghi (*row*) trong bảng SQL.

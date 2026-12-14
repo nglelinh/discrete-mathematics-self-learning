@@ -9,7 +9,7 @@ lang: en
 excerpt: "Bộ năm định nghĩa DFA, hàm chuyển mở rộng δ̂, ngôn ngữ chấp nhận L(M), biểu diễn bằng sơ đồ/bảng và tính duy nhất của đường chạy."
 ---
 
-> **Câu chuyện mở đầu:** Trước khi có trình biên dịch, công cụ tìm kiếm Regex hay giao thức mạng TCP, các nhà toán học cần một mô hình máy tính tối giản nhất có thể: **bộ nhớ chỉ chứa đúng hữu hạn trạng thái**, đọc từng ký tự từ trái sang phải, không được quay lại và không có RAM mở rộng! Đó chính là **Ô-tô-mát hữu hạn tất định (DFA)** — viên gạch đầu tiên của Lý thuyết Tính toán và Ngôn ngữ Hình thức!
+> **Câu chuyện mở đầu:** Trước khi có trình biên dịch, công cụ tìm kiếm Regex hay giao thức mạng TCP, các nhà toán học cần một mô hình máy tính tối giản nhất có thể: **bộ nhớ chỉ chứa đúng hữu hạn trạng thái**, đọc từng ký tự từ trái sang phải, không được quay lại và không có RAM mở rộng! Đó chính là **Ô-tô-mát hữu hạn tất định (DFA)** — thành phần cơ bản của Lý thuyết Tính toán và Ngôn ngữ Hình thức!
 
 <div class="textbook-epigraph" markdown="1">
 
@@ -43,7 +43,7 @@ Máy hữu hạn trạng thái là một mô hình tính toán sử dụng **b�
 ### 2. Hàm chuyển mở rộng $$\hat{\delta}(q, w)$$ & Ngôn ngữ Chấp nhận $$L(M)$$
 - **Bản chất:** Đọc hết chuỗi $$w = a_1 a_2 \dots a_n$$ bằng quy nạp $$\hat{\delta}(q, wa) = \delta(\hat{\delta}(q, w), a)$$. Chuỗi $$w$$ được chấp nhận khi và chỉ khi trạng thái dừng cuối cùng nằm trong $$F$$!
 
-### 3. Nền móng của Trình biên dịch (Lexical Analyzer) & Giao thức
+### 3. Cơ sở của Trình biên dịch (Lexical Analyzer) & Giao thức
 - **Ứng dụng:** Bộ tách từ khóa/biến/số trong trình biên dịch (Lexer) và máy trạng thái giao thức mạng (TCP state machine) đều chạy trực tiếp trên DFA với tốc độ siêu nhanh **$$O(\lvert w\rvert)$$** và bộ nhớ **$$O(1)$$**!
 
 ## Ví dụ tính tay làm từng bước: Chạy DFA kiểm tra "Số lượng bit `1` là CHẴN"

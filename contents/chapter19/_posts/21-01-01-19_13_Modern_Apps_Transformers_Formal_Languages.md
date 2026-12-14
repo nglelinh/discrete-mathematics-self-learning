@@ -20,7 +20,7 @@ excerpt: "Bài ghi chú ứng dụng hiện đại (tiếng Việt) kết nối 
 
 Nếu đưa các ngôn ngữ hình thức từ phân cấp Chomsky (chính quy, phi ngữ cảnh như dấu ngoặc Dyck, cảm ngữ cảnh như $$a^n b^n c^n$$) làm "bài kiểm tra chuẩn" cho mạng Transformer và các mô hình chuỗi hiện đại (RNN, Mamba/SSM), ta sẽ khám phá ra điều gì? Các bài báo nổi bật năm 2024 đã biến phân cấp Chomsky thành thước đo khoa học để hiểu kiến trúc mạng nơ-ron nào phù hợp với loại cấu trúc ngôn ngữ nào.
 
-### Kiến thức cần nhớ: Ba trụ cột kết nối Phân cấp Chomsky và Mô hình Chuỗi 2024
+### Kiến thức cần nhớ: Ba phần chính kết nối Phân cấp Chomsky và Mô hình Chuỗi 2024
 
 1. **Thí nghiệm Phân cấp Chomsky trên Mạng Nơ-ron (Delétang et al.)**:
    Huấn luyện mạng trên chuỗi ngắn rồi kiểm tra khái quát hóa trên chuỗi dài hơn nhiều lần (length generalization): mạng có bộ nhớ trạng thái cố định (SSM/RNN tuyến tính) giỏi tác vụ Chính quy, trong khi kiến trúc có ngăn xếp ngoài hoặc bộ nhớ động mạnh hơn ở tác vụ Phi ngữ cảnh.

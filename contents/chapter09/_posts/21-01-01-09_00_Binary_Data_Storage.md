@@ -33,7 +33,7 @@ Mỗi bit $$b_i \in \{0, 1\}$$ đóng góp giá trị $$b_i \cdot 2^i$$. Vì $$1
 Bộ nhớ máy tính không định địa chỉ từng bit lẻ mà định địa chỉ từng **byte** (8 bit, chứa $$2^8 = 256$$ trạng thái từ $$0$$ đến $$255$$). Một kiểu dữ liệu lớn hơn (như `int32` = 4 byte, `double` = 8 byte) đơn giản là 4 hoặc 8 ô byte liên tiếp nhau trong RAM.
 
 ### 3. Dữ liệu thô + Kiểu dữ liệu (Type) = Ý nghĩa
-Cùng một chuỗi 4 byte trong RAM có thể là một số nguyên 32-bit, một số thực dấu phẩy động IEEE 754, 4 ký tự ASCII, hay 1 pixel màu RGBA! Hiểu nguyên lý này là chìa khóa cho mọi bài học tiếp theo trong Chương 9 (Unicode, Endianness, Two's complement).
+Cùng một chuỗi 4 byte trong RAM có thể là một số nguyên 32-bit, một số thực dấu phẩy động IEEE 754, 4 ký tự ASCII, hay 1 pixel màu RGBA! Hiểu nguyên lý này là điều quan trọng cho mọi bài học tiếp theo trong Chương 9 (Unicode, Endianness, Two's complement).
 
 Trong chương này, chúng ta khảo sát cách máy tính **lưu trữ và diễn giải** dữ liệu ở mức nhị phân — nền tảng cho mọi lớp phần mềm phía trên. Ở Chương 1, logic mệnh đề đã giới thiệu biến Boole với hai giá trị $$0$$ và $$1$$; mục này trả lời câu hỏi kế tiếp: **bit đó nằm ở đâu, được gom thành khối như thế nào, và vì sao cùng một byte có thể vừa là chữ `A` vừa là số 65?** Câu trả lời bắt đầu từ đơn vị nhỏ nhất là **bit**, rồi mở rộng sang byte, hệ nhị phân, hệ thập lục phân (hexadecimal) và cách chương trình gán ý nghĩa cho dãy byte thô trong RAM.
 
@@ -239,7 +239,7 @@ print(int.from_bytes(raw, "little"))  # diễn giải: uint32 little-endian → 
 Chỉ đến dòng cuối cùng, chương trình mới **gán ý nghĩa** cho dữ liệu: với cùng dãy `2a000000`, nếu đổi sang `"big"` hoặc giải mã theo UTF-8, kết quả sẽ hoàn toàn khác.
 
 
-## Ví dụ tính tay làm từng bước: Chuyển đổi `0xCA` và giải mã 1 byte theo 3 góc nhìn
+## Ví dụ tính tay làm từng bước: Chuyển đổi `0xCA` và giải mã 1 byte theo 3 cách nhìn
 
 1. **Chuyển đổi nhanh `0xCA` (hex) $$\leftrightarrow$$ nhị phân $$\leftrightarrow$$ thập phân:**
    - Tách từng chữ số hex thành đúng 4 bit: `C` = $$12 = 8 + 4 = \texttt{1100}_2$$; `A` = $$10 = 8 + 2 = \texttt{1010}_2$$.

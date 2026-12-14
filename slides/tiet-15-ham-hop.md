@@ -193,7 +193,7 @@ Mô tả pipeline xử lý ảnh:
 
 ## Liên hệ
 
-**Điểm then chốt**: $$f \circ g \neq g \circ f$$ — đổi thứ tự = đổi kết quả.
+**Điểm chính**: $$f \circ g \neq g \circ f$$ — đổi thứ tự = đổi kết quả.
 
 **Liên hệ**:
 - Tiết 13: $$S \circ R$$ trên quan hệ

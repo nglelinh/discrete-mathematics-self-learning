@@ -21,7 +21,7 @@ Bài học này giới thiệu ba hướng tiếp cận **tinh tế hơn** lý t
 
 Giả thuyết $$P \neq NP$$ chỉ nói rằng `3SAT` không giải được trong thời gian đa thức, nhưng nó không cho biết liệu `3SAT` có giải được trong $$2^{\sqrt{n}}$$ hay không, cũng như không phân biệt được giữa thuật toán $$O(n^2)$$ và $$O(n^{1.5})$$ ngay bên trong lớp $$P$$. Bài học này mở cánh cửa vào biên giới nghiên cứu hiện đại của độ phức tạp: **ETH/SETH**, **Độ phức tạp mịn (Fine-Grained Complexity)** và **Độ khó trung bình (Average-Case Complexity)**.
 
-## Kiến thức cần nhớ: Ba trụ cột của Độ phức tạp Hiện đại
+## Kiến thức cần nhớ: Ba phần chính của Độ phức tạp Hiện đại
 
 ![Giả thuyết Thời gian Mũ (ETH) & Độ phức tạp Tinh chỉnh]({{ site.baseurl }}/img/course/eth_fine_grained.svg)
 
@@ -85,7 +85,7 @@ Bên cạnh đó còn các nhánh lớn như lớp ngẫu nhiên **BPP** cùng k
 
 ### Giải thích: Phân biệt nhanh 3 bậc giả thuyết độ phức tạp trên cùng một trục
 
-| Giả thuyết | Khẳng định cốt lõi | Hệ quả tiêu biểu |
+| Giả thuyết | Khẳng định chính | Hệ quả tiêu biểu |
 | :--- | :--- | :--- |
 | **1. $$P \neq NP$$** | `3SAT` $$\notin O(n^c)$$ với mọi hằng $$c$$ | Tách bài toán đa thức khỏi NP-complete, nhưng không cấm thuật toán $$2^{\sqrt{n}}$$ |
 | **2. ETH** | `3SAT` $$\notin 2^{o(n)}$$ | `Vertex Cover` không giải được trong $$2^{o(k)} n^{O(1)}$$; `k-CLIQUE` không giải được trong $$n^{o(k)}$$ |

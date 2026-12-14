@@ -201,7 +201,7 @@ Giải thích ngắn:
 
 ## Liên hệ
 
-**Điểm then chốt**: Kiểm tra đơn ánh bằng $$f(x_1)=f(x_2) \Rightarrow x_1=x_2$$.
+**Điểm chính**: Kiểm tra đơn ánh bằng $$f(x_1)=f(x_2) \Rightarrow x_1=x_2$$.
 
 **Liên hệ**:
 - Tiết 13: hàm là quan hệ đặc biệt

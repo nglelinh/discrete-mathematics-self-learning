@@ -7,12 +7,12 @@ date: 2021-01-01
 order: 4
 required: false
 lang: en
-excerpt: "Mở rộng góc nhìn về các phương pháp chứng minh trong toán học và kỹ thuật phần mềm: từ Euclid, bất biến vòng lặp, Hoare logic đến chứng minh mật mã, đếm hai cách và chứng minh bằng thuật toán."
+excerpt: "Mở rộng cách nhìn về các phương pháp chứng minh trong toán học và kỹ thuật phần mềm: từ Euclid, bất biến vòng lặp, Hoare logic đến chứng minh mật mã, đếm hai cách và chứng minh bằng thuật toán."
 ---
 
 Từ bộ *Cơ sở (Elements)* của Euclid hơn 2.300 năm trước đến bộ kiểm chứng phần mềm hàng không và giao thức TLS bảo vệ tài khoản ngân hàng của bạn hôm nay, nghệ thuật chứng minh toán học chưa bao giờ đứng yên trong tháp ngà. Trong kỹ nghệ phần mềm hiện đại, Edsger Dijkstra từng nói câu bất hủ: *"Kiểm thử chỉ có thể cho thấy sự hiện diện của lỗi, không bao giờ chứng minh được sự vắng mặt của lỗi."*
 
-## Kiến thức cần nhớ: Bốn cầu nối từ Chứng minh Toán học sang Kỹ nghệ Phần mềm & Mật mã
+## Kiến thức cần nhớ: Bốn chuyển từ Chứng minh Toán học sang Kỹ nghệ Phần mềm & Mật mã
 
 1. **Hệ tiên đề Euclid → Đặc tả hình thức (Formal Specification)**:
    Mọi chứng minh đều bắt đầu từ các tiên đề không cần chứng minh và xây chồng định lý lên nhau—giống hệt cách đặc tả giao thức mạng hay bộ tập lệnh CPU định nghĩa tập bất biến nền tảng.
@@ -180,7 +180,7 @@ Chứng minh hình thức cung cấp bảo đảm tổng quát hơn vì không p
 ![Tam giác mâu thuẫn]({{ site.baseurl }}/img/course/Absurd_triangle.svg)
 
 <p class="textbook-figure-caption" data-figure="3.19">Reductio ad absurdum — phản chứng là công cụ chứng minh tính bất khả thi trong cả toán học lẫn kiểm chứng phần mềm.</p>
-### Góc nhìn thực tế cho sinh viên
+### Cách nhìn thực tế cho sinh viên
 
 Không phải dự án nào cũng cần sử dụng các công cụ như Coq hay Isabelle, nhưng hầu hết dự án đều cần tư duy chứng minh ở một mức độ nhất định. Khi giải thích vì sao thuật toán hoạt động đúng, vì sao vòng lặp bảo toàn bất biến, vì sao API không tạo ra trạng thái mâu thuẫn hay vì sao một bước tối ưu không làm thay đổi kết quả, ta đều đang vận dụng tinh thần của chứng minh.
 
@@ -197,7 +197,7 @@ Khi phần mềm ngày càng đóng vai trò thiết yếu trong nhiều lĩnh v
 
 ## Kết luận
 
-Từ *Elements* đến Hoare logic, từ phản chứng đến quy giảm mật mã, các phương pháp chứng minh đã mở rộng sang nhiều lĩnh vực mới nhưng vẫn giữ nguyên nguyên tắc cốt lõi: không chấp nhận sự mơ hồ, không đồng nhất trực giác với chân lý và luôn yêu cầu mỗi bước suy luận phải có căn cứ. Trong toán học, đó là chuẩn mực của tri thức; trong khoa học máy tính, đó là cơ sở của tính đúng đắn và an toàn phần mềm.
+Từ *Elements* đến Hoare logic, từ phản chứng đến quy giảm mật mã, các phương pháp chứng minh đã mở rộng sang nhiều lĩnh vực mới nhưng vẫn giữ nguyên nguyên tắc chính: không chấp nhận sự mơ hồ, không đồng nhất trực giác với chân lý và luôn yêu cầu mỗi bước suy luận phải có căn cứ. Trong toán học, đó là chuẩn mực của tri thức; trong khoa học máy tính, đó là cơ sở của tính đúng đắn và an toàn phần mềm.
 
 ---
 
@@ -303,7 +303,7 @@ kết thúc: G còn đúng 1 đỉnh (1 lá, 0 đỉnh trong)
 
 Bất biến của vòng lặp là **"số lá − số đỉnh trong = 1"**. Khi vòng lặp kết thúc, cây chỉ còn đúng 1 đỉnh (1 lá và 0 đỉnh trong), thỏa mãn bất biến. Vì mỗi bước thu gọn đều giữ nguyên hiệu số này, cây ban đầu cũng có số lá bằng số đỉnh trong cộng 1. ∎
 
-> **Nhận xét:** Chứng minh bằng thuật toán rất gần với thực hành lập trình, trong đó bất biến vòng lặp đóng vai trò cầu nối giữa chứng minh toán học và kiểm chứng phần mềm.
+> **Nhận xét:** Chứng minh bằng thuật toán rất gần với thực hành lập trình, trong đó bất biến vòng lặp nối giữa chứng minh toán học và kiểm chứng phần mềm.
 
 ## Bài tập thực hành
 

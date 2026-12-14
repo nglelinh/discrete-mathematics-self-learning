@@ -7,7 +7,7 @@ date: 2021-01-01
 order: 3
 required: true
 lang: en
-excerpt: "Trình bày bốn quy tắc suy luận cốt lõi với lượng từ trong logic vị từ (UI, UG, EI, EG), cách kết hợp với suy luận mệnh đề và các lỗi thường gặp."
+excerpt: "Trình bày bốn quy tắc suy luận chính với lượng từ trong logic vị từ (UI, UG, EI, EG), cách kết hợp với suy luận mệnh đề và các lỗi thường gặp."
 ---
 
 Ở Chương 1, ta đã dùng Modus Ponens để suy diễn giữa các mệnh đề. Nhưng khi bước sang Logic Vị từ, các tiền đề đều bị "bọc" bên trong lớp vỏ lượng từ $$\forall x$$ và $$\exists x$$. Làm sao tháo bỏ lớp vỏ lượng từ để áp dụng suy diễn mệnh đề, rồi đóng gói lại kết luận mà **không vô tình chứng minh những điều sai sự thật**?

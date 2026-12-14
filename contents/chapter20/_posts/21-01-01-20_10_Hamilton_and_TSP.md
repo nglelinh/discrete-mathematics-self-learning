@@ -21,7 +21,7 @@ excerpt: "Chứng minh HC và TSP-DEC thuộc NP, chứng minh đầy đủ HC�
 
 Một người giao hàng cần đi qua tất cả $$n$$ thành phố, mỗi thành phố đúng một lần rồi quay về điểm xuất phát với tổng quãng đường ngắn nhất — đó là **Bài toán Người bán hàng (TSP)**, có lẽ là bài toán NP-complete nổi tiếng nhất ngoài phòng thí nghiệm toán học. Điều thú vị là nếu chỉ cần *kiểm tra* có tồn tại chu trình đi qua mọi đỉnh đúng một lần hay không (**Hamilton Cycle**), độ khó đã đạt trần NP-complete; và chỉ cần gán trọng số `1` cho cạnh thật, `2` cho cạnh giả là ta kéo ngay độ khó đó sang TSP!
 
-## Kiến thức cần nhớ: Ba trụ cột của Hamilton Cycle và TSP
+## Kiến thức cần nhớ: Ba phần chính của Hamilton Cycle và TSP
 
 ![Quy giản Chu trình Hamilton sang Bài toán Người du lịch (TSP)]({{ site.baseurl }}/img/course/hamilton_to_tsp.svg)
 

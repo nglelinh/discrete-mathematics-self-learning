@@ -23,7 +23,7 @@ excerpt: "Định nghĩa NP-hard và NP-complete, chứng minh hệ quả nếu 
 
 Trong hàng nghìn bài toán hóc búa từ lập lịch chuyến bay, gấp nếp protein đến tối ưu hóa vi mạch, điều gì khiến chúng gắn kết với nhau như một khối domino khổng lồ? Đó là khái niệm **NP-complete** — những bài toán "khó nhất" trong lớp $$NP$$. Chỉ cần tìm ra một thuật toán thời gian đa thức cho *đúng một* bài toán NP-complete duy nhất, toàn bộ hàng nghìn bài toán NP-complete khác lập tức sụp đổ về lớp $$P$$ cùng lúc!
 
-## Kiến thức cần nhớ: Bốn trụ cột của NP-hard và NP-complete
+## Kiến thức cần nhớ: Bốn phần chính của NP-hard và NP-complete
 
 1. **Phân biệt rạch ròi NP-hard và NP-complete**:
    - **NP-hard:** Khó ít nhất bằng mọi bài toán trong $$NP$$ ($$\forall A \in NP, A \le_p B$$). Lưu ý: một bài toán NP-hard **không nhất thiết thuộc $$NP$$** — thậm chí Bài toán Dừng bất khả quyết định cũng là NP-hard!
@@ -53,7 +53,7 @@ Trong hàng nghìn bài toán hóc búa từ lập lịch chuyến bay, gấp n�
 
 </div>
 
-## Định lý then chốt
+## Định lý quan trọng
 
 <div class="textbook-theorem" markdown="1">
 
@@ -114,7 +114,7 @@ Bảng phân loại 5 dòng này xóa sạch hiểu lầm phổ biến nhất c�
 
 ## Bài tập
 
-1. Trình bày lại đầy đủ chứng minh hai ý (1) và (3) của định lý then chốt.
+1. Trình bày lại đầy đủ chứng minh hai ý (1) và (3) của định lý quan trọng.
 2. Giả sử đã biết Independent Set (IS) là NP-complete và có rút gọn $$\mathrm{IS}\le_p\mathrm{VC}$$ (xem Bài 20.9), hãy suy ra Vertex Cover (VC) là NP-complete.
 3. Đọc phần phác thảo chứng minh định lý Ladner trong Arora–Barak.
 

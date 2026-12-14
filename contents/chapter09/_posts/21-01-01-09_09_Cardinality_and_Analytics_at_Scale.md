@@ -21,7 +21,7 @@ Một bảng tổng hợp (rollup) trong hệ thống phân tích dữ liệu ng
 
 Ở bài trước, chúng ta đã phân biệt xác suất va chạm $$P(\text{collision})$$ và kỳ vọng số lần trùng $$E[\text{matches}]$$. Mục này xét một đại lượng đếm khác trong hạ tầng dữ liệu: **lực lượng (cardinality)** — $$\vert V_C\vert $$, số giá trị **phân biệt** trên một cột — yếu tố quyết định việc tổng hợp (aggregate) nhật ký có **nén** được dữ liệu hay không. Bài viết trên [Cloudflare Blog](https://blog.cloudflare.com/how-cloudflare-analyzes-1m-dns-queries-per-second/) (Vavruša, 2017) mô tả hệ thống xử lý **hơn 1 triệu truy vấn DNS mỗi giây**: tổng hợp theo `response_code` (khoảng 12 giá trị) giảm mạnh số dòng lưu trữ, còn tổng hợp theo `query_name` (có thể lên tới hàng triệu tên miền khác nhau) có mức nén rất thấp và không ổn định (0–60×, trường hợp xấu nhất là 1×). Một sự cố thực tế hay gặp là bảng điều khiển ở mức zone hiển thị hoàn toàn bình thường trong khi một tập con `qname` cụ thể lại có độ trễ rất cao — tín hiệu ở chiều cardinality cao bị làm loãng khi tổng hợp sai chiều.
 
-Bài toán toán rời rạc cốt lõi ở đây có thể tóm gọn như sau:
+Bài toán toán rời rạc chính ở đây có thể tóm gọn như sau:
 
 > Tổng hợp dữ liệu theo một cột có **cardinality cao** (nhiều giá trị phân biệt) có thể **không giảm** số dòng lưu trữ, thậm chí làm tăng chi phí xử lý so với dữ liệu gốc.
 

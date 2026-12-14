@@ -159,7 +159,7 @@ Ví dụ cấu trúc sâu hơn cho một khái niệm:
    - Slide 4: Luật / Định lý liên quan
 
 ### Nguyên tắc khi tóm tắt từ nội dung
-- Không bỏ bớt định nghĩa cốt lõi chỉ để "ngắn gọn".
+- Không bỏ bớt định nghĩa chính chỉ để "ngắn gọn".
 - Giữ đầy đủ các luật quan trọng (kể cả nếu chỉ liệt kê bảng).
 - Có thể rút gọn ví dụ, nhưng **không rút gọn định nghĩa hoặc định lý**.
 - Ưu tiên độ chính xác và đầy đủ hơn là số lượng slide ít.

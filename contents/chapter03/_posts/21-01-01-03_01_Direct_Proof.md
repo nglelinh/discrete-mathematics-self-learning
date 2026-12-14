@@ -67,7 +67,7 @@ Chạy thử một hàm với 1.000 số chẵn thấy bình phương của chú
 
 ![Chân dung Euclid]({{ site.baseurl }}/img/course/Euclid.jpg)
 
-<p class="textbook-figure-caption" data-figure="3.1">Euclid — tác giả *Elements*, người đặt nền móng cho mô hình chứng minh trực tiếp từ giả thiết đến kết luận qua các bước suy luận hợp lệ.</p>
+<p class="textbook-figure-caption" data-figure="3.1">Euclid — tác giả *Elements*, người làm cơ sở cho mô hình chứng minh trực tiếp từ giả thiết đến kết luận qua các bước suy luận hợp lệ.</p>
 #### Minh họa trực quan: Cấu trúc chứng minh như một "đường hầm"
 
 ```
@@ -106,7 +106,7 @@ Trong chứng minh trực tiếp, ta không được giả sử kết luận $$Q
 </div>
 
 <div class="content-box insight-box textbook-block" markdown="1">
-Bước then chốt là bước 2 — triển khai định nghĩa "số chẵn" thành dạng $$n = 2k$$. Nếu không mở định nghĩa, ta không có biểu thức cụ thể để biến đổi; đây là kỹ năng cốt lõi của mọi phép chứng minh.
+Bước Điểm chính là bước 2 — triển khai định nghĩa "số chẵn" thành dạng $$n = 2k$$. Nếu không mở định nghĩa, ta không có biểu thức cụ thể để biến đổi; đây là kỹ năng phần chính của mọi phép chứng minh.
 </div>
 
 <div class="reel-video" style="text-align:center;margin:1.5rem 0;">

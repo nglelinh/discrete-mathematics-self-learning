@@ -6,7 +6,7 @@ date: 2021-01-01
 order: 3
 required: true
 lang: en
-excerpt: "Định nghĩa văn phạm G=(V,Σ,P,S), quan hệ dẫn xuất, ngôn ngữ sinh ra L(G) và góc nhìn đối ngẫu giữa sinh chuỗi và nhận dạng."
+excerpt: "Định nghĩa văn phạm G=(V,Σ,P,S), quan hệ dẫn xuất, ngôn ngữ sinh ra L(G) và cách nhìn đối ngẫu giữa sinh chuỗi và nhận dạng."
 ---
 
 <div class="textbook-epigraph" markdown="1">
@@ -17,9 +17,9 @@ excerpt: "Định nghĩa văn phạm G=(V,Σ,P,S), quan hệ dẫn xuất, ngôn
 
 </div>
 
-Thay vì xây một chiếc máy để *kiểm tra* một chuỗi có hợp lệ hay không (cách tiếp cận của automata), ta có thể lật ngược góc nhìn: xây một bộ quy tắc thay thế để *sinh ra* toàn bộ các chuỗi hợp lệ. Đó chính là khái niệm **văn phạm hình thức (formal grammar)** do Noam Chomsky đặt nền móng vào năm 1956 — từ loại tổng quát nhất không giới hạn quy tắc (Loại 0) tương đương trọn vẹn với sức mạnh của máy Turing.
+Thay vì xây một chiếc máy để *kiểm tra* một chuỗi có hợp lệ hay không (cách tiếp cận của automata), ta có thể lật ngược cách nhìn: xây một bộ quy tắc thay thế để *sinh ra* toàn bộ các chuỗi hợp lệ. Đó chính là khái niệm **văn phạm hình thức (formal grammar)** do Noam Chomsky xây dựng cơ sở vào năm 1956 — từ loại tổng quát nhất không giới hạn quy tắc (Loại 0) tương đương trọn vẹn với sức mạnh của máy Turing.
 
-## Kiến thức cần nhớ: Ba trụ cột của Văn phạm Tổng quát
+## Kiến thức cần nhớ: Ba phần chính của Văn phạm Tổng quát
 
 1. **Bộ bốn thành phần $$G = (V, T, P, S)$$**:
    Phân biệt rạch ròi ký hiệu không kết thúc (biến $$V$$, đại diện cho cấu trúc ngữ pháp chưa hoàn chỉnh) và ký hiệu kết thúc ($$T$$, các ký tự xuất hiện trong chuỗi đầu ra cuối cùng), bắt đầu từ ký hiệu gốc $$S$$.
@@ -73,7 +73,7 @@ Chính khả năng đổi chỗ $$CB \to BC$$ nhờ vế trái có 2 ký hiệu 
 
 1. Viết đầy đủ các bước dẫn xuất chuỗi $$aaabbb$$ từ văn phạm ví dụ trên.
 2. Phác thảo một văn phạm (loại 1 hoặc loại 0) sinh ra ngôn ngữ $$\{a^nb^n c^n : n \ge 1\}$$.
-3. So sánh góc nhìn “sinh chuỗi” của văn phạm với góc nhìn “nhận dạng chuỗi” của ô-tô-mát.
+3. So sánh cách nhìn “sinh chuỗi” của văn phạm với cách nhìn “nhận dạng chuỗi” của ô-tô-mát.
 
 ## Tài liệu đọc thêm
 

@@ -28,7 +28,7 @@ Khi Noam Chomsky phân loại các văn phạm hình thức thành bốn tầng 
 1. **Loại 3 — Ngôn ngữ Chính quy (Regular) $$\leftrightarrow$$ DFA / NFA**:
    Quy tắc tuyến tính một phía ($$A \to aB \mid a$$). Đủ cho phân tích từ vựng (lexer) và biểu thức chính quy, nhưng không đếm được cặp ngoặc lồng nhau sâu tùy ý.
 2. **Loại 2 — Ngôn ngữ Phi ngữ cảnh (CFG) $$\leftrightarrow$$ PDA**:
-   Vế trái đúng 1 biến ($$A \to \alpha$$). Xương sống của cú pháp ngôn ngữ lập trình (HTML, JSON, C, Python) nhờ ngăn xếp xử lý được cấu trúc lồng nhau.
+   Vế trái đúng 1 biến ($$A \to \alpha$$). Phần chính của cú pháp ngôn ngữ lập trình (HTML, JSON, C, Python) nhờ ngăn xếp xử lý được cấu trúc lồng nhau.
 3. **Loại 1 — Ngôn ngữ Cảm ngữ cảnh (CSG) $$\leftrightarrow$$ LBA (Linear Bounded Automaton)**:
    Quy tắc không thu hẹp độ dài ($$\vert \alpha \vert \le \vert \beta \vert$$). Đủ mạnh để nhận $$a^n b^n c^n$$ và luôn **quyết định được**, nhưng bài toán thành viên đã là PSPACE-complete.
 4. **Loại 0 — Văn phạm Tổng quát $$\leftrightarrow$$ Máy Turing (RE)**:
@@ -97,5 +97,5 @@ Phân cấp Chomsky chia văn phạm thành bốn loại lồng nhau, mỗi lo�
 ## Video tham khảo
 
 - **Nên xem trước:** <a href="https://www.youtube.com/watch?v=224plb3bCog">Chomsky Hierarchy - Computerphile</a> — Computerphile, tiếng Anh. Giới thiệu bốn bậc phân cấp Chomsky và mô hình bộ nhớ tương ứng.
-- <a href="https://www.youtube.com/watch?v=VygeACNATI4">The Chomsky Hierarchy: Every Grammar Buys a Different Memory</a> — DataMListic, tiếng Anh. Giải thích trực quan mối liên hệ giữa từng lớp văn phạm và loại bộ nhớ máy.
+- <a href="https://www.youtube.com/watch?v=VygeACNATI4">The Chomsky Hierarchy: Every Grammar Buys a Different Memory</a> — DataMListic, tiếng Anh. Giải thích trực quan bước chuyển từng lớp văn phạm và loại bộ nhớ máy.
 - <a href="https://www.youtube.com/watch?v=9idnQ2C6HfA">Chomsky Hierarchy - Explained in Detail with examples</a> — Advanced CS IT for GATE, tiếng Anh. Bảng phân cấp chi tiết kèm các ví dụ ngôn ngữ cụ thể.

@@ -21,7 +21,7 @@ Sau các bài 20.1–20.13, bạn đã có **ngôn ngữ chuẩn** để đọc 
 
 Đọc xong định lý Cook–Levin và các phép rút gọn đồ thị là một chuyện, nhưng làm sao biến kiến thức Chương 20 thành năng lực **tự nghiên cứu, chạy thực nghiệm với SAT/ILP solver và viết một bài báo khoa học đạt chuẩn**? Bài tổng kết này đóng vai trò "sổ tay thực chiến" giúp sinh viên năm cuối và học viên cao học nối liền lý thuyết độ phức tạp với thực hành nghiên cứu hiện đại.
 
-## Kiến thức cần nhớ: Ba trụ cột Thực hành Nghiên cứu Độ phức tạp
+## Kiến thức cần nhớ: Ba phần chính Thực hành Nghiên cứu Độ phức tạp
 
 ![Lộ trình Nghiên cứu Độ phức tạp Tính toán]({{ site.baseurl }}/img/course/complexity_research_roadmap.svg)
 

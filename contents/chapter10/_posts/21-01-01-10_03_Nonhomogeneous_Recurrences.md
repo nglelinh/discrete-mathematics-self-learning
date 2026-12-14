@@ -432,7 +432,7 @@ Giải $$a_n = 2a_{n-1} + a_{n-2} + n^2$$ với $$a_0 = 0$$, $$a_1 = 1$$ (sử d
 - **Nguyên lý chồng chất**: Mọi nghiệm tổng quát đều viết được dưới dạng $$a_n = a_n^{(h)} + a_n^{(p)}$$ (tổng của nghiệm thuần nhất tổng quát và một nghiệm riêng).
 - **Phương pháp hệ số bất định**: Dự đoán $$a_n^{(p)}$$ cùng họ hàm với $$f(n)$$ (hằng số, đa thức, $$b^n$$, $$n^m b^n$$).
 - **Cộng hưởng**: Khi dạng thử trùng với nghiệm thuần nhất, cần nhân thêm $$n$$ (hoặc $$n^s$$ ứng với bội của nghiệm đặc trưng).
-- **Ứng dụng**: Là công cụ cốt lõi để phân tích các thuật toán chia để trị như $$T(n) = 2T(n/2) + n$$ và các vòng lặp tích lũy.
+- **Ứng dụng**: Là công cụ chính để phân tích các thuật toán chia để trị như $$T(n) = 2T(n/2) + n$$ và các vòng lặp tích lũy.
 
 Trong bài tiếp theo, chúng ta sẽ tổng hợp các ứng dụng tiêu biểu của hệ thức truy hồi trong thuật toán và hệ thống phần mềm thực tế.
 

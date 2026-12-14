@@ -22,10 +22,10 @@ Năm 1736, cư dân thành phố Königsberg đố nhau xem có thể đi dạo 
 
 **Mạch bài học:** Định nghĩa hình thức $$G = (V, E)$$ $$\longrightarrow$$ phân loại đồ thị (đơn, đa đồ thị, có hướng, có trọng số) $$\longrightarrow$$ **bậc đỉnh** (degree, in-degree, out-degree) $$\longrightarrow$$ **Định lý Bắt tay (Handshaking Lemma)** và ứng dụng trong tin học.
 
-## Kiến thức cần nhớ: Lý thuyết đồ thị mở đầu bằng những khái niệm trụ cột nào?
+## Kiến thức cần nhớ: Lý thuyết đồ thị mở đầu bằng những khái niệm phần chính nào?
 
 - **Trừu tượng hóa quan hệ nhị phân (Graph Abstraction $$G=(V,E)$$):** Mọi hệ thống gồm các thực thể và kết nối giữa chúng — từ mạng xã hội, định tuyến Internet, phụ thuộc gói phần mềm (`npm`/`pip`) đến bản đồ đường đi — đều thu gọn về tập đỉnh $$V$$ và tập cạnh $$E$$.
-- **Phân loại cấu trúc cạnh (Graph Taxonomy):** Phân biệt đồ thị vô hướng vs. có hướng (digraph), đồ thị đơn (không khuyên, không cạnh song song) vs. đa đồ thị (multigraph), và đồ thị có trọng số (weighted graph) để chọn đúng thuật toán tương ứng.
+- **Phân loại cấu trúc cạnh (Graph Taxonomy):** Phân biệt đồ thị vô hướng vs. có hướng (digraph), đồ thị đơn (không khuyên, không cạnh song song) vs. đa đồ thị (multigraph), và đồ thị có trọng số (weighted graph) để chọn thuật toán tương ứng.
 - **Định lý Bắt tay & Tính chẵn lẻ (Handshaking Lemma):** Vì mỗi cạnh nối đúng 2 đầu mút, tổng bậc mọi đỉnh luôn bằng **đúng hai lần số cạnh**: $$\sum_{v \in V} \deg(v) = 2\vert E \vert$$ — kéo theo hệ quả bất biến cực mạnh: **số đỉnh bậc lẻ luôn luôn là một số chẵn**!
 
 Ở Chương 5, quan hệ được mô tả như một tập hợp các cặp phần tử. **Đồ thị** (graph) hình thức hóa cùng ý tưởng đó dưới dạng cấu trúc $$G = (V, E)$$, trong đó đỉnh biểu diễn đối tượng và cạnh biểu diễn mối liên kết giữa chúng. Nhiều hệ thống trong khoa học máy tính có cấu trúc đồ thị tự nhiên — như mạng xã hội, đồ thị phụ thuộc mô-đun, đồ thị gọi hàm (call graph), đồ thị luồng điều khiển (control-flow graph) và tôpô định tuyến mạng — nên các khái niệm trong chương này là nền tảng cho thuật toán và phân tích mạng ở các mục tiếp theo.

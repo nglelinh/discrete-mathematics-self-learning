@@ -10,7 +10,7 @@ lang: en
 excerpt: "Mở rộng phép đếm sang tổ hợp có lặp (stars and bars), phương trình nghiệm nguyên có ràng buộc, hoán vị đa tập và hệ số đa thức."
 ---
 
-Hãy thử bước vào một tiệm trà sữa có 4 loại topping khác nhau và bạn được chọn đúng 6 phần topping (có thể chọn trùng loại) — có bao nhiêu cách phối hợp? Hay một bài toán kinh điển của kỹ sư hệ thống: có 10 tác vụ giống hệt nhau cần chia vào 4 máy chủ sao cho mỗi máy nhận ít nhất 1 tác vụ. Những bài toán đời thực ấy vượt ra ngoài công thức $$P(n,r)$$ hay $$C(n,r)$$ cơ bản vì chúng có **lặp lại**, **phần tử đồng nhất**, hoặc **ràng buộc cận dưới–cận trên**.
+Hãy thử bước vào một tiệm trà sữa có 4 loại topping khác nhau và bạn được chọn 6 phần topping (có thể chọn trùng loại) — có bao nhiêu cách phối hợp? Hay một bài toán kinh điển của kỹ sư hệ thống: có 10 tác vụ giống hệt nhau cần chia vào 4 máy chủ sao cho mỗi máy nhận ít nhất 1 tác vụ. Những bài toán đời thực ấy vượt ra ngoài công thức $$P(n,r)$$ hay $$C(n,r)$$ cơ bản vì chúng có **lặp lại**, **phần tử đồng nhất**, hoặc **ràng buộc cận dưới–cận trên**.
 
 **Mạch bài học:** Kiến thức cần nhớ (tổ hợp có lặp, hoán vị đa tập, hệ số đa thức) → Phương pháp Sao và Vạch (Stars and Bars) & phương trình nghiệm nguyên → Ví dụ tính tay làm từng bước (chia 10 tác vụ có cận dưới & cận trên) → Giải thích: 3 bước biến mọi bài toán phân phối thành tổ hợp chuẩn → Minh họa tương tác & Bài tập.
 
@@ -27,7 +27,7 @@ Ràng buộc **cận dưới** ($$x_i \ge c_i$$) giải quyết tức thì bằn
 
 Ở mục trước, chúng ta đã học hệ số nhị thức và các đồng nhất thức tổ hợp. Mục này mở rộng sang **hoán vị và tổ hợp tổng quát** để xử lý những bài toán có yếu tố lặp, có các phần tử giống nhau hoặc đi kèm ràng buộc bổ sung.
 
-Trong thực tế, các đối tượng không phải lúc nào cũng hoàn toàn phân biệt: có khi một loại phần tử được chọn nhiều lần, có khi nhiều phần tử trong tập hợp giống hệt nhau, hoặc số lượng phân phối phải thỏa mãn cận dưới và cận trên. Điểm mấu chốt không nằm ở việc ghi nhớ công thức dài, mà ở chỗ nhận diện chính xác mô hình bài toán.
+Trong thực tế, các đối tượng không phải lúc nào cũng hoàn toàn phân biệt: có khi một loại phần tử được chọn nhiều lần, có khi nhiều phần tử trong tập hợp giống hệt nhau, hoặc số lượng phân phối phải thỏa mãn cận dưới và cận trên. Điểm chính không nằm ở việc ghi nhớ công thức dài, mà ở chỗ nhận diện chính xác mô hình bài toán.
 
 ## Tổ hợp có lặp
 
@@ -236,7 +236,7 @@ $$
 $$
 <span class="textbook-equation-number" aria-hidden="true"></span>
 </div>
-Mỗi hạng tử thu được bằng cách chọn một biến từ mỗi ngoặc rồi nhân lại. Để nhận hạng tử $$x_1^{k_1}x_2^{k_2}\cdots x_m^{k_m}$$ với $$k_1+\cdots+k_m=n$$, ta phải chọn đúng $$k_1$$ ngoặc lấy $$x_1$$, $$k_2$$ ngoặc lấy $$x_2$$, …, và $$k_m$$ ngoặc lấy $$x_m$$. Số cách chọn chính là số hoán vị của đa tập gồm $$n$$ bước chọn, trong đó có $$k_i$$ bước cùng lấy $$x_i$$:
+Mỗi hạng tử thu được bằng cách chọn một biến từ mỗi ngoặc rồi nhân lại. Để nhận hạng tử $$x_1^{k_1}x_2^{k_2}\cdots x_m^{k_m}$$ với $$k_1+\cdots+k_m=n$$, ta phải chọn hợp lý $$k_1$$ ngoặc lấy $$x_1$$, $$k_2$$ ngoặc lấy $$x_2$$, …, và $$k_m$$ ngoặc lấy $$x_m$$. Số cách chọn chính là số hoán vị của đa tập gồm $$n$$ bước chọn, trong đó có $$k_i$$ bước cùng lấy $$x_i$$:
 
 <div class="textbook-equation" markdown="1">
 $$

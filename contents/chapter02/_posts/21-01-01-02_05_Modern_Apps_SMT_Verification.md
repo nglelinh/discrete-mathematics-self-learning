@@ -28,7 +28,7 @@ Một truy vấn kiểm chứng điển hình vẫn là một công thức logic
 
 ### Kiến thức cần nhớ: SMT Solver biến Logic Vị từ thành vũ khí kiểm chứng phần mềm như thế nào?
 
-Kiểm thử thông thường chỉ thử được vài chục đầu vào cụ thể và cầu mong không có lỗi ẩn ở biên. **SMT (Satisfiability Modulo Theories)**—với các bộ giải như Z3 và cvc5—kết hợp Logic Vị từ Chương 2 với các lý thuyết toán học chuyên biệt trên ba trụ cột:
+Kiểm thử thông thường chỉ thử được vài chục đầu vào cụ thể và cầu mong không có lỗi ẩn ở biên. **SMT (Satisfiability Modulo Theories)**—với các bộ giải như Z3 và cvc5—kết hợp Logic Vị từ Chương 2 với các lý thuyết toán học chuyên biệt trên ba phần chính:
 
 1. **Lõi SAT + Các bộ giải lý thuyết (Kiến trúc DPLL(T))**:
    SAT xử lý cấu trúc logic ($$\land, \lor, \neg$$), còn các bộ giải lý thuyết xử lý số học nguyên/thực, **vector bit (bitvectors)** mô phỏng chính xác tràn số 32/64-bit, mảng và chuỗi ký tự.

@@ -7,11 +7,11 @@ date: 2021-01-01
 order: 2
 required: true
 lang: en
-excerpt: "Sau khi tìm hiểu định nghĩa và cách biểu diễn hàm số ở mục trước, bài học này giới thiệu ba tính chất cốt lõi: đơn ánh, toàn ánh và song ánh."
+excerpt: "Sau khi tìm hiểu định nghĩa và cách biểu diễn hàm số ở mục trước, bài học này giới thiệu ba tính chất chính: đơn ánh, toàn ánh và song ánh."
 ---
 
 
-Nếu một thuật toán nén dữ liệu không mất mát (lossless) nén hai tệp tin khác nhau thành cùng một chuỗi bit, bạn sẽ vĩnh viễn không thể giải nén về đúng bản gốc; còn nếu một hệ thống cấp mã sinh viên bỏ trống một nửa dải giá trị hoặc không phủ hết các lớp mục tiêu, ánh xạ sẽ mất cân đối. Ba tính chất **đơn ánh (injective), toàn ánh (surjective) và song ánh (bijective)** chính là ba thước đo cốt lõi cho biết một hàm có làm mất thông tin hay không, có phủ kín miền đích hay không, và liệu có thể đảo ngược hoàn hảo hay không.
+Nếu một thuật toán nén dữ liệu không mất mát (lossless) nén hai tệp tin khác nhau thành cùng một chuỗi bit, bạn sẽ vĩnh viễn không thể giải nén về đúng bản gốc; còn nếu một hệ thống cấp mã sinh viên bỏ trống một nửa dải giá trị hoặc không phủ hết các lớp mục tiêu, ánh xạ sẽ mất cân đối. Ba tính chất **đơn ánh (injective), toàn ánh (surjective) và song ánh (bijective)** chính là ba thước đo chính cho biết một hàm có làm mất thông tin hay không, có phủ kín miền đích hay không, và liệu có thể đảo ngược hoàn hảo hay không.
 
 Ở mục trước, chúng ta đã định nghĩa hàm số, phân biệt miền xác định với miền đích và xem các cách biểu diễn hàm. Mục này giới thiệu ba tính chất quan trọng của ánh xạ: **đơn ánh**, **toàn ánh** và **song ánh**.
 
@@ -50,7 +50,7 @@ Chỉ biết một ánh xạ là hàm vẫn chưa đủ để đánh giá các �
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/functions-bijection.mp4"></video>
 </div>
 
-Video dài khoảng 28 giây (có thuyết minh tiếng Việt): ba tính chất cốt lõi của ánh xạ và ví dụ $$f(x)=x^2$$ khi thay đổi miền xác định/giá trị.
+Video dài khoảng 28 giây (có thuyết minh tiếng Việt): ba tính chất phần chính của ánh xạ và ví dụ $$f(x)=x^2$$ khi thay đổi miền xác định/giá trị.
 
 ## Đơn ánh
 

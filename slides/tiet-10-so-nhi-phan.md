@@ -535,7 +535,7 @@ Dòng cuối mới **gán ý nghĩa** `uint32` little-endian.
 
 ---
 
-## Code C — góc nhìn debugger
+## Code C — cách nhìn debugger
 
 ```c
 int age = 42;

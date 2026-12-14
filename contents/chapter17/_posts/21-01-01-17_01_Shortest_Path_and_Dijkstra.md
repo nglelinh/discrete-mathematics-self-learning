@@ -222,7 +222,7 @@ Không đảm bảo đúng vì có cạnh trọng số âm. Trong trường hợ
 
 ### Bài tập 4
 
-Nêu một điểm khác biệt cốt lõi giữa thuật toán Dijkstra và thuật toán Kruskal.
+Nêu một điểm khác biệt chính giữa thuật toán Dijkstra và thuật toán Kruskal.
 
 <details>
 <summary>Đáp án</summary>

@@ -12,7 +12,7 @@ excerpt: "Giới thiệu các quy tắc suy diễn cơ bản trong logic mệnh 
 
 Biết viết công thức logic mới chỉ là có "từ vựng"; biết nối các tiền đề thành một chuỗi lập luận không thể bác bỏ mới là biết "suy nghĩ toán học". Từ bộ kiểm tra kiểu (type checker) của trình biên dịch, hệ chuyên gia suy luận luật, cho đến các bộ chứng minh định lý tự động, mọi cỗ máy suy diễn đều vận hành dựa trên một tập nhỏ các **Quy tắc Suy diễn (Rules of Inference)** chuẩn xác.
 
-## Kiến thức cần nhớ: Bốn trụ cột của Lý thuyết Suy diễn
+## Kiến thức cần nhớ: Bốn phần chính của Lý thuyết Suy diễn
 
 1. **Lập luận hợp lệ (Valid Argument) vs. Tiền đề đúng (Soundness)**:
    Một lập luận $$(P_1 \land P_2 \land \dots \land P_k) \to Q$$ là **hợp lệ (valid)** nếu nó là hằng đúng—nghĩa là *không thể nào* mọi tiền đề đều Đúng mà kết luận lại Sai. Nếu mọi tiền đề còn đúng trong thực tế nữa, lập luận được gọi là **vững chắc (sound)**.

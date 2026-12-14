@@ -222,7 +222,7 @@ Giúp cải thiện khóa học lần sau:
 
 ## Lời kết
 
-**Toán rời rạc** không phải toán "xa lập trình" — nó là **nền móng**:
+**Toán rời rạc** không phải toán "xa lập trình" — nó là **cơ sở**:
 
 - Logic → code đúng
 - Đếm → bảo mật, xác suất

@@ -18,7 +18,7 @@ excerpt: "Giới thiệu nguyên lý quy nạp toán học, quy trình hai bư�
 
 Làm sao một lập trình viên chứng minh một hàm đệ quy như `merge_sort(arr)` hoạt động đúng với **mọi** kích thước mảng $$n = 1, 2, 3, \dots, 10^9$$ mà không thể chạy thử vô hạn lần? Câu trả lời chính là **Quy nạp Toán học (Mathematical Induction)**—hình ảnh kinh điển của hàng quân domino vô hạn: chỉ cần xô đổ quân đầu tiên và đảm bảo hễ quân thứ $$k$$ đổ thì quân thứ $$k+1$$ chắc chắn đổ theo, toàn bộ hàng vô hạn sẽ đổ rạp!
 
-## Kiến thức cần nhớ: Bốn trụ cột của Quy nạp Toán học & Đệ quy
+## Kiến thức cần nhớ: Bốn phần chính của Quy nạp Toán học & Đệ quy
 
 1. **Quy nạp yếu (Weak Induction)**:
    Để chứng minh $$\forall n \ge n_0,\; P(n)$$: chứng minh **Bước cơ sở** $$P(n_0)$$, sau đó chứng minh **Bước quy nạp** $$P(k) \to P(k+1)$$ với mọi $$k \ge n_0$$.
@@ -167,7 +167,7 @@ Chú ý điểm khởi đầu không phải lúc nào cũng là $$n = 1$$! Với
 3. **Không nêu rõ mục tiêu**: Biến đổi dài dòng nhưng không ghi rõ biểu thức cần chứng minh cho $$P(k+1)$$.
 4. **Thay chứng minh bằng ví dụ**: Kiểm tra một số giá trị đầu không thể thay thế chứng minh quy nạp.
 5. **Nhầm chiều suy luận**: Phải đi từ giả thiết $$P(k)$$ để suy ra $$P(k+1)$$, không được giả sử cả hai cùng đúng.
-6. **Bỏ qua điều kiện miền giá trị**: Có những mệnh đề chỉ đúng từ một ngưỡng nhất định (ví dụ $$n \ge 4$$ hoặc $$n \ge 5$$), nên phải chọn đúng $$n_0$$ ở bước cơ sở.
+6. **Bỏ qua điều kiện miền giá trị**: Có những mệnh đề chỉ đúng từ một ngưỡng nhất định (ví dụ $$n \ge 4$$ hoặc $$n \ge 5$$), nên phải chọn hợp lý $$n_0$$ ở bước cơ sở.
 
 ## Ví dụ 1: Tổng của $$n$$ số tự nhiên đầu tiên
 
@@ -639,7 +639,7 @@ Gọi $$F_n$$ là số đôi thỏ vào **cuối tháng** $$n$$.
 | 4 | 3 | Giữ 2 đôi cũ, thêm 1 đôi con từ đôi trưởng thành |
 | 5 | 5 | Giữ 3 đôi cũ, thêm 2 đôi con |
 
-**Ý tưởng cốt lõi:** Vào cuối tháng $$n$$, ta vẫn có toàn bộ $$F_{n-1}$$ đôi từ tháng trước. Số đôi con mới sinh trong tháng $$n$$ đúng bằng số đôi **đã trưởng thành** — tức các đôi đã tồn tại từ cuối tháng $$n-2$$, bằng $$F_{n-2}$$.
+**Ý chính:** Vào cuối tháng $$n$$, ta vẫn có toàn bộ $$F_{n-1}$$ đôi từ tháng trước. Số đôi con mới sinh trong tháng $$n$$ đúng bằng số đôi **đã trưởng thành** — tức các đôi đã tồn tại từ cuối tháng $$n-2$$, bằng $$F_{n-2}$$.
 
 Do đó:
 
@@ -753,7 +753,7 @@ Khi trình bày một chứng minh quy nạp, có thể kiểm tra theo các bư
 
 1. Xác định rõ mệnh đề $$P(n)$$.
 2. Nêu rõ miền giá trị của $$n$$.
-3. Chọn đúng điểm bắt đầu $$n_0$$.
+3. Chọn điểm bắt đầu $$n_0$$.
 4. Kiểm chứng bước cơ sở $$P(n_0)$$ bằng tính toán trực tiếp.
 5. Ở bước quy nạp, phát biểu rõ: "Giả sử $$P(k)$$ đúng với một $$k \ge n_0$$ bất kỳ".
 6. Viết rõ mục tiêu: "Cần chứng minh $$P(k+1)$$ đúng".
@@ -792,7 +792,7 @@ Chứng minh rằng với mọi $$n \ge 5$$,
 $$2^n > n^2$$
 <span class="textbook-equation-number" aria-hidden="true"></span>
 </div>
-*Gợi ý:* Chọn đúng bước cơ sở là điểm quan trọng của bài này.
+*Gợi ý:* Chọn bước cơ sở là điểm quan trọng của bài này.
 
 ### Bài 5
 

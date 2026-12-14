@@ -164,7 +164,7 @@ Không gian này lớn hơn PIN 6 số khoảng $$36^6 / 10^6 \approx 2{,}177$$ 
 | UUID v4 (122 bit ngẫu nhiên) | $$\approx 2^{122}$$ | Phổ biến |
 | 32-bit `rand()` / dấu thời gian | $$2^{32}$$ | **Không dùng** cho phiên đăng nhập |
 
-**Hai góc nhìn đếm** (xem thêm bài `08_01`, `08_03`):
+**Hai cách nhìn đếm** (xem thêm bài `08_01`, `08_03`):
 
 - **Nguyên lý chuồng bồ câu**: khi có hơn $$N$$ phiên hoạt động đồng thời, **chắc chắn** có ít nhất hai phiên trùng ID.
 - **Nghịch lý sinh nhật (Birthday paradox)**: chỉ cần khoảng $$\sqrt{N}$$ phiên đồng thời là xác suất xuất hiện một **cặp** trùng nhau đã tiến gần 50%.

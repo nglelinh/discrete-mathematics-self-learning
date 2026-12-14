@@ -11,7 +11,7 @@ excerpt: "Bài đọc mở rộng nối nền tảng lý thuyết hàm số vớ
 ---
 
 
-Thập niên 1930 chứng kiến một sự gặp gỡ quan trọng trong lịch sử khoa học máy tính: Alonzo Church định nghĩa tính toán bằng phép gọi hàm thuần túy (*Lambda Calculus*), còn Alan Turing mô hình hóa nó bằng một cỗ máy băng giấy cơ học—và cả hai thế giới tưởng chừng đối lập ấy hóa ra lại tương đương nhau tuyệt đối. Từ nền móng đó, khái niệm **hàm số** đã tiến hóa xuyên suốt gần một thế kỷ để trở thành xương sống của lập trình hàm (`map`/`filter`/`reduce`), hàm băm mật mã SHA-256, thiết kế API và các mạng nơ-ron học sâu ngày nay.
+Thập niên 1930 chứng kiến một sự gặp gỡ quan trọng trong lịch sử khoa học máy tính: Alonzo Church định nghĩa tính toán bằng phép gọi hàm thuần túy (*Lambda Calculus*), còn Alan Turing mô hình hóa nó bằng một cỗ máy băng giấy cơ học—và cả hai thế giới tưởng chừng đối lập ấy hóa ra lại tương đương nhau tuyệt đối. Từ cơ sở đó, khái niệm **hàm số** đã tiến hóa xuyên suốt gần một thế kỷ để trở thành phần chính của lập trình hàm (`map`/`filter`/`reduce`), hàm băm mật mã SHA-256, thiết kế API và các mạng nơ-ron học sâu ngày nay.
 
 Ở các mục trước, chúng ta đã xây dựng nền tảng lý thuyết về hàm số. Mục bổ sung này kết nối khái niệm hàm toán học với hàm tính toán được, lập trình hàm, hàm băm mật mã, thiết kế API và mô hình học máy.
 
@@ -56,7 +56,7 @@ Trong toán học cổ điển, hàm số dùng để mô tả mối quan hệ p
 
 ### Church, lambda calculus và khái niệm tính toán
 
-Khi khoa học máy tính chưa hình thành như một ngành độc lập, Alonzo Church đã sử dụng phép tính lambda (lambda calculus) để nghiên cứu quá trình tính toán bằng ngôn ngữ của hàm số. Ý tưởng cốt lõi là biểu diễn mọi phép tính thông qua việc áp dụng hàm lên đối số, rồi rút gọn biểu thức theo các quy tắc hình thức chính xác.
+Khi khoa học máy tính chưa hình thành như một ngành độc lập, Alonzo Church đã sử dụng phép tính lambda (lambda calculus) để nghiên cứu quá trình tính toán bằng ngôn ngữ của hàm số. Ý chính là biểu diễn mọi phép tính thông qua việc áp dụng hàm lên đối số, rồi rút gọn biểu thức theo các quy tắc hình thức chính xác.
 
 Dù không phải là ngôn ngữ lập trình thực dụng đầu tiên, lambda calculus đã ảnh hưởng sâu sắc đến Haskell, ML, Scala, F# và nhiều ngôn ngữ hiện đại khác.
 
@@ -256,7 +256,7 @@ def track_visit(user_id: str) -> str:
 ```
 
 <div class="content-box warning-box textbook-block" markdown="1">
-**Thực hành tốt**: Hãy giữ **logic cốt lõi** dưới dạng hàm thuần và đẩy các thao tác I/O (cơ sở dữ liệu, HTTP, hệ thống tệp) ra lớp ngoài. Ví dụ: tách `calculate_tax(amount, rules)` (thuần) khỏi `save_invoice(invoice)` (impure) giúp kiểm thử phần tính thuế mà không cần kết nối cơ sở dữ liệu thật.
+**Thực hành tốt**: Hãy giữ **logic chính** dưới dạng hàm thuần và đẩy các thao tác I/O (cơ sở dữ liệu, HTTP, hệ thống tệp) ra lớp ngoài. Ví dụ: tách `calculate_tax(amount, rules)` (thuần) khỏi `save_invoice(invoice)` (impure) giúp kiểm thử phần tính thuế mà không cần kết nối cơ sở dữ liệu thật.
 </div>
 
 ### Type hints và hợp đồng hàm
@@ -627,7 +627,7 @@ Giả sử ta có một điểm dữ liệu $$(x = 2,\; y = 10)$$ (hàm đúng l
 
 ## Kết luận
 
-Hàm số không chỉ giới hạn trong đại số phổ thông mà hiện diện ở hầu hết mọi tầng của phần mềm: từ từng hàm trong mã nguồn, giao diện API cho đến các mô hình học máy. Từ nền tảng lý thuyết của Church và Turing đến Haskell, SHA-256 và các dịch vụ dự đoán hiện đại, khái niệm hàm luôn giữ vai trò cốt lõi trong khoa học máy tính.
+Hàm số không chỉ giới hạn trong đại số phổ thông mà hiện diện ở hầu hết mọi tầng của phần mềm: từ từng hàm trong mã nguồn, giao diện API cho đến các mô hình học máy. Từ nền tảng lý thuyết của Church và Turing đến Haskell, SHA-256 và các dịch vụ dự đoán hiện đại, khái niệm hàm luôn giữ vai trò chính trong khoa học máy tính.
 
 ---
 
@@ -838,7 +838,7 @@ highest = reduce(lambda a, b: a if a >= b else b, scores)
 
 - **Hàm trong lập trình**: mỗi hàm là một hợp đồng từ domain sang codomain; cùng một đầu vào cho cùng một đầu ra (trừ hàm impure phụ thuộc trạng thái ngoài).
 - **Lập trình hàm**: `map`, `filter`, `reduce`, composition, closure và decorator giúp ghép các hàm nhỏ thành pipeline dễ kiểm thử.
-- **Pure và impure**: giữ logic tính toán cốt lõi dưới dạng hàm thuần và tách các thao tác I/O ra lớp ngoài.
+- **Pure và impure**: giữ logic tính toán chính dưới dạng hàm thuần và tách các thao tác I/O ra lớp ngoài.
 - **Học máy**: `model.predict` là hàm $$f_\theta$$; quá trình huấn luyện tìm bộ tham số $$\theta$$ thông qua hàm mất mát và bộ tối ưu hóa.
 - **Hàm băm và API**: SHA-256 hay REST endpoint đều đòi hỏi đặc tả tính chất hàm (tính xác định, tiền điều kiện, đầu vào/đầu ra) rõ ràng.
 - **Tính chất toán học**: đơn ánh, toàn ánh, song ánh và hàm nghịch đảo (xem bài 06_02, 06_03) hỗ trợ thiết kế khóa, cơ chế hoàn tác và giải mã chính xác.

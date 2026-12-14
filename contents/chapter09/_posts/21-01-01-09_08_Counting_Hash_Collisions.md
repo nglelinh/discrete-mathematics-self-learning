@@ -392,11 +392,11 @@ Khi hệ số tải $$\alpha$$ tăng từ ~0,1 lên ~0,49, số lần chèn ch�
 
 ## Tóm tắt
 
-Công thức của Matt Might bổ sung góc nhìn **đếm kỳ vọng** bên cạnh câu hỏi **xác suất** của nghịch lý sinh nhật. Nếu bài `09_07` hỏi *có ít nhất một va chạm không?* ($$P(\text{collision})$$), thì bài này trả lời *trung bình có bao nhiêu lần phần tử mới trùng với phần tử đã có?* bằng công thức $$E[\text{matches}] = n - D + D\left(\frac{D-1}{D}\right)^n$$, suy ra từ xác suất từng bước và tổng cấp số nhân.
+Công thức của Matt Might bổ sung cách nhìn **đếm kỳ vọng** bên cạnh câu hỏi **xác suất** của nghịch lý sinh nhật. Nếu bài `09_07` hỏi *có ít nhất một va chạm không?* ($$P(\text{collision})$$), thì bài này trả lời *trung bình có bao nhiêu lần phần tử mới trùng với phần tử đã có?* bằng công thức $$E[\text{matches}] = n - D + D\left(\frac{D-1}{D}\right)^n$$, suy ra từ xác suất từng bước và tổng cấp số nhân.
 
 Hai đại lượng này phục vụ các mục đích khác nhau: trong phòng 23 người, xác suất có ít nhất một cặp trùng là ~50,7% nhưng kỳ vọng số lần người mới trùng chỉ là ~0,68. Bác sĩ Phương dùng $$E$$ để tính nhân sự cho mạng đối chiếu bệnh nhân (với $$D = 500, n = 1000$$ cho ~568 lần trùng), còn kỹ sư hệ thống dùng cùng công thức để ước lượng số lần chèn khóa chạm bucket đã có phần tử trong bảng băm.
 
-Phân biệt rõ **$$P(\text{at least one})$$** và **$$E[\text{matches}]$$** giúp chọn đúng chỉ số cho từng quyết định kỹ thuật (thiết kế UUID, hoạch định nhân sự hay tinh chỉnh bảng băm).
+Phân biệt rõ **$$P(\text{at least one})$$** và **$$E[\text{matches}]$$** giúp chọn chỉ số cho từng quyết định kỹ thuật (thiết kế UUID, hoạch định nhân sự hay tinh chỉnh bảng băm).
 
 Trong bài tiếp theo, chúng ta sẽ khảo sát bài toán ở quy mô mạng biên: cách [Cloudflare](https://blog.cloudflare.com/how-cloudflare-analyzes-1m-dns-queries-per-second/) xử lý **hơn 1 triệu truy vấn DNS mỗi giây** và vì sao tổng hợp theo `query_name` (cardinality cao) không thể nén hiệu quả như tổng hợp theo `response_code`.
 

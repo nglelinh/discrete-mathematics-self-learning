@@ -21,11 +21,11 @@ Sau khi định nghĩa lớp $$P$$, bài học này làm rõ ba điểm: những
 
 Lớp $$P$$ là ngôi nhà của những thuật toán hiệu quả nhất mà khoa học máy tính từng khám phá — từ đường đi ngắn nhất Dijkstra, luồng cực đại, quy hoạch tuyến tính đến kiểm tra số nguyên tố AKS. Nhưng liệu *cho thêm thời gian* có thực sự giúp máy tính giải được những bài toán khó hơn hẳn không? **Định lý Phân cấp Thời gian (Time Hierarchy Theorem)** trả lời dứt khoát là CÓ — bằng đúng kỹ thuật chéo hóa mà ta đã dùng ở Bài toán Dừng, nhưng lần này có gắn thêm "đồng hồ đếm giờ".
 
-## Kiến thức cần nhớ: Ba trụ cột của Lớp $$P$$ và Phân cấp Thời gian
+## Kiến thức cần nhớ: Ba phần chính của Lớp $$P$$ và Phân cấp Thời gian
 
 ![Lớp P và Định lý Phân cấp Thời gian]({{ site.baseurl }}/img/course/class_p_time_hierarchy.svg)
 
-1. **Những bài toán trụ cột trong $$P$$**:
+1. **Những bài toán phần chính trong $$P$$**:
    `PATH` (BFS/DFS $$O(V+E)$$), `2SAT` (đồ thị kéo theo $$O(n+m)$$), `PRIMES` (thuật toán AKS 2002), `LP` (phương pháp Ellipsoid/điểm trong), `RELPRIME` (Euclid $$O(\log^2 N)$$).
 2. **Tính đóng đại số của $$P$$**:
    $$P$$ đóng dưới hợp, giao, phần bù, nối và phép hợp thành đa thức — nghĩa là ghép hai thuật toán chạy nhanh nối tiếp nhau vẫn cho một thuật toán chạy nhanh.

@@ -21,7 +21,7 @@ Tính NP-complete loại trừ khả năng giải chính xác trong thời gian 
 
 Khi biết bài toán của công ty là NP-hard, kỹ sư không thể quay lại nói với sếp *"Bài này NP-complete nên tôi không làm nữa!"*. Một trong những lối thoát thực tiễn và toán học nhất là **Thuật toán Xấp xỉ (Approximation Algorithms)**: chấp nhận từ bỏ nghiệm tối ưu tuyệt đối 100%, đổi lại thuật toán chạy **thời gian đa thức** nhưng đi kèm **chứng minh toán học bảo đảm** nghiệm tìm được không bao giờ tệ hơn $$\rho$$ lần nghiệm tối ưu $$\mathrm{OPT}$$!
 
-## Kiến thức cần nhớ: Ba trụ cột của Thuật toán Xấp xỉ
+## Kiến thức cần nhớ: Ba phần chính của Thuật toán Xấp xỉ
 
 1. **Tỷ lệ xấp xỉ $$\rho$$ & So sánh với Nghiệm tối ưu ẩn $$\mathrm{OPT}$$**:
    Với bài toán cực tiểu hóa, ta cần $$\mathrm{ALG}(I) \le \rho \cdot \mathrm{OPT}(I)$$ cho *mọi* đầu vào $$I$$. Bí quyết chứng minh là tìm một **chặn dưới** dễ tính (như kích thước cặp ghép cực đại hay nghiệm nới lỏng LP) nằm dưới $$\mathrm{OPT}$$.
@@ -43,7 +43,7 @@ Khi biết bài toán của công ty là NP-hard, kỹ sư không thể quay l�
 
 ## Định nghĩa
 
-![Bức tranh toàn cảnh các lớp độ phức tạp]({{ site.baseurl }}/img/course/Complexity_landscape.svg)
+![Tổng quan các lớp độ phức tạp]({{ site.baseurl }}/img/course/Complexity_landscape.svg)
 
 <div class="textbook-definition" markdown="1">
 

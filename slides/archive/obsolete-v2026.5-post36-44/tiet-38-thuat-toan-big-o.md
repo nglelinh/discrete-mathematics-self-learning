@@ -34,7 +34,7 @@ Tiết 38 (45 phút) — Giới thiệu thuật toán & tăng trưởng hàm
 
 **Nguồn gốc**: Từ tên nhà toán học Al-Khwarizmi (thế kỷ IX).
 
-**Câu hỏi cốt lõi**: Không chỉ "chạy được" mà còn "chạy được khi $$n$$ lớn"?
+**Câu hỏi chính**: Không chỉ "chạy được" mà còn "chạy được khi $$n$$ lớn"?
 
 ---
 

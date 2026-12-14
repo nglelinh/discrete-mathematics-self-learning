@@ -16,7 +16,7 @@ Một công thức tưởng chỉ dùng để giải đố biểu đồ Venn l�
 
 ## Kiến thức cần nhớ: Bốn bài toán kinh điển dưới cùng một lăng kính Bao hàm – Loại trừ
 
-- **Lý thuyết số & Mật mã (Legendre Sieve & Euler's Totient $$\varphi(n)$$):** Đếm các số nguyên tố cùng nhau với $$n = p_1^{e_1}\cdots p_r^{e_r}$$ chính là loại bỏ bội của từng ước nguyên tố $$p_i$$, dẫn ngay đến tích gọn $$\varphi(n) = n \prod_{i=1}^r \left(1 - \frac{1}{p_i}\right)$$ — trái tim của hệ mật RSA.
+- **Lý thuyết số & Mật mã (Legendre Sieve & Euler's Totient $$\varphi(n)$$):** Đếm các số nguyên tố cùng nhau với $$n = p_1^{e_1}\cdots p_r^{e_r}$$ chính là loại bỏ bội của từng ước nguyên tố $$p_i$$, dẫn ngay đến tích gọn $$\varphi(n) = n \prod_{i=1}^r \left(1 - \frac{1}{p_i}\right)$$ — phần chính của hệ mật RSA.
 - **Ánh xạ & Số Stirling loại hai (Surjections):** Đếm số toàn ánh từ tập $$m$$ phần tử vào tập $$n$$ phần tử tương ứng bài toán phân bổ $$m$$ tác vụ phân biệt vào $$n$$ máy chủ sao cho **không máy chủ nào rảnh rỗi** (vi phạm $$A_i$$: máy chủ $$i$$ không nhận tác vụ nào).
 - **Hoán vị không điểm cố định (Derangements $$D_n$$):** Đếm số hoán vị $$\pi$$ sao cho $$\pi(i) \ne i$$ với mọi $$i$$ (vi phạm $$A_i$$: phần tử $$i$$ đứng yên đúng vị trí $$i$$). Đáng kinh ngạc là xác suất một hoán vị ngẫu nhiên là derangement hội tụ cực nhanh về $$1/e \approx 36{,}79\%$$ bất kể $$n$$ lớn đến đâu!
 

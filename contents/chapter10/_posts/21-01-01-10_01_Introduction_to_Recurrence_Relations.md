@@ -169,7 +169,7 @@ Một quan hệ truy hồi được gọi là **tuyến tính** nếu vế phả
 
 ![Dãy truy hồi tuyến tính hệ số hằng]({{ site.baseurl }}/img/course/Constant-recursive-sequences.svg)
 
-<p class="textbook-figure-caption" data-figure="10.3">Phân loại quan hệ truy hồi theo tính tuyến tính và tính thuần nhất giúp lựa chọn đúng phương pháp tìm nghiệm.</p>
+<p class="textbook-figure-caption" data-figure="10.3">Phân loại quan hệ truy hồi theo tính tuyến tính và tính thuần nhất giúp chọn phương pháp tìm nghiệm.</p>
 </div>
 
 <div class="content-box warning-box textbook-block" markdown="1">
@@ -535,7 +535,7 @@ Công thức đóng là $$u_n = 1000 \cdot 2^{n-1}$$.
 - **Quy trình mô hình hóa** gồm 3 bước: đặt dãy số, thiết lập quan hệ truy hồi và xác định điều kiện đầu.
 - **Truy hồi bậc nhất thuần nhất** $$a_n = c \cdot a_{n-1}$$ có nghiệm dạng $$a_n = A \cdot c^n$$; với **truy hồi không thuần nhất**, nghiệm tổng quát bằng tổng của nghiệm thuần nhất và một nghiệm riêng.
 
-Trong bài tiếp theo, chúng ta sẽ học cách giải quan hệ truy hồi tuyến tính thuần nhất bậc cao bằng **phương trình đặc trưng** — công cụ mạnh mẽ giúp tìm công thức tường minh cho dãy Fibonacci và nhiều lớp dãy số quan trọng khác.
+Trong bài tiếp theo, chúng ta sẽ học cách giải quan hệ truy hồi tuyến tính thuần nhất bậc cao bằng **phương trình đặc trưng** — công cụ hữu ích giúp tìm công thức tường minh cho dãy Fibonacci và nhiều lớp dãy số quan trọng khác.
 
 ## Video tham khảo
 

@@ -51,9 +51,9 @@ Cần ghi nhớ ba lớp xử lý: **bộ ký tự** (character repertoire) gán
 
 ## Joel Spolsky và nhận định về “văn bản thuần”
 
-Năm 2003, Joel Spolsky xử lý một lỗi hiển thị email tiếng Nhật trong **FogBUGZ**. Thư viện phân tích email khi đó bỏ qua tiêu đề `charset`, chuyển thẳng từ dãy byte sang ký tự hiển thị mà không chọn đúng bảng mã, khiến toàn bộ chữ Kanji biến thành `????`. Nhà cung cấp thư viện không sửa lỗi này. Từ sự cố đó, Joel viết [bài blog kinh điển](https://www.joelonsoftware.com/2003/10/08/the-absolute-minimum-every-software-developer-absolutely-positively-must-know-about-unicode-and-character-sets-no-excuses/) mà các lập trình viên vẫn thường dẫn lại mỗi khi gặp lỗi hiển thị chữ.
+Năm 2003, Joel Spolsky xử lý một lỗi hiển thị email tiếng Nhật trong **FogBUGZ**. Thư viện phân tích email khi đó bỏ qua tiêu đề `charset`, chuyển thẳng từ dãy byte sang ký tự hiển thị mà không chọn bảng mã, khiến toàn bộ chữ Kanji biến thành `????`. Nhà cung cấp thư viện không sửa lỗi này. Từ sự cố đó, Joel viết [bài blog kinh điển](https://www.joelonsoftware.com/2003/10/08/the-absolute-minimum-every-software-developer-absolutely-positively-must-know-about-unicode-and-character-sets-no-excuses/) mà các lập trình viên vẫn thường dẫn lại mỗi khi gặp lỗi hiển thị chữ.
 
-Thông điệp cốt lõi của bài viết là: **There Ain't No Such Thing As Plain Text** — trên máy tính không tồn tại “văn bản thuần”. Dù mở tệp `.txt`, gõ vào ô trò chuyện hay nhận JSON từ API, lớp bên dưới vẫn chỉ là **dãy byte**. Một tệp “văn bản” thực chất chỉ là thỏa thuận ngầm giữa bên ghi và bên đọc rằng “đây là UTF-8” hoặc “đây là Windows-1252”. Nếu thỏa thuận này không được khai báo rõ, máy tính buộc phải đoán; khi đoán sai, kết quả sẽ là mojibake (`Nguyá»…n`), ký tự thay thế `U+FFFD`, hoặc dấu `?` khi phông chữ hay bộ mã hóa không biểu diễn được ký tự.
+Thông điệp phần chính của bài viết là: **There Ain't No Such Thing As Plain Text** — trên máy tính không tồn tại “văn bản thuần”. Dù mở tệp `.txt`, gõ vào ô trò chuyện hay nhận JSON từ API, lớp bên dưới vẫn chỉ là **dãy byte**. Một tệp “văn bản” thực chất chỉ là thỏa thuận ngầm giữa bên ghi và bên đọc rằng “đây là UTF-8” hoặc “đây là Windows-1252”. Nếu thỏa thuận này không được khai báo rõ, máy tính buộc phải đoán; khi đoán sai, kết quả sẽ là mojibake (`Nguyá»…n`), ký tự thay thế `U+FFFD`, hoặc dấu `?` khi phông chữ hay bộ mã hóa không biểu diễn được ký tự.
 
 Đọc bài viết của Joel vào nửa đêm, Minh hiểu ngay nguyên nhân: `SELECT` trong `psql` vẫn hiển thị đúng nhưng JSON trên trình duyệt lại lỗi vì hai đầu đường ống đang áp dụng **hai quy ước giải mã khác nhau** cho cùng một dãy byte.
 
@@ -76,7 +76,7 @@ Với tên `Nguyễn`, Minh tách ra từng code point như sau:
 Unicode cũng chia không gian code point thành các **mặt phẳng** (plane): Plane 0 (BMP, từ `U+0000` đến `U+FFFF`) chứa hầu hết ký tự thông dụng hằng ngày, còn các mặt phẳng bổ sung chứa emoji và chữ viết cổ. Các code point vượt quá `U+FFFF` (như `U+1F389`) không thể biểu diễn gọn trong một đơn vị 16-bit, điều này tác động trực tiếp đến **UTF-16** (sẽ bàn kỹ hơn về cặp thay thế surrogate pair và endianness ở bài sau).
 
 <div class="content-box insight-box textbook-block" markdown="1">
-Theo góc nhìn toán rời rạc, tập hợp các code point Unicode là miền xác định (domain), còn **encoding** là hàm $$f$$ ánh xạ một chuỗi code point sang dãy byte. Hiển thị đúng văn bản đồng nghĩa với việc cả hai đầu hệ thống đều dùng cùng một hàm $$f$$ và hàm ngược $$f^{-1}$$, chứ không phải “đọc chữ có sẵn trong byte”.
+Theo cách nhìn toán rời rạc, tập hợp các code point Unicode là miền xác định (domain), còn **encoding** là hàm $$f$$ ánh xạ một chuỗi code point sang dãy byte. Hiển thị đúng văn bản đồng nghĩa với việc cả hai đầu hệ thống đều dùng cùng một hàm $$f$$ và hàm ngược $$f^{-1}$$, chứ không phải “đọc chữ có sẵn trong byte”.
 </div>
 
 ---
@@ -105,7 +105,7 @@ Unicode ra đời nhằm tạo ra **một** danh bạ thống nhất cho mọi n
 
 **UTF-8** là bảng mã **độ dài biến đổi**, sử dụng từ 1 đến 4 byte cho mỗi code point.
 
-Quy tắc cốt lõi đủ để đọc hex dump và gỡ lỗi:
+Quy tắc chính đủ để đọc hex dump và gỡ lỗi:
 
 - `U+0000`–`U+007F` (trùng hoàn toàn với ASCII): **1 byte**, bit cao nhất là `0` (ví dụ `A` vẫn là `41`).
 - `U+0080`–`U+07FF`: **2 byte**, mẫu bit `110xxxxx 10xxxxxx`.

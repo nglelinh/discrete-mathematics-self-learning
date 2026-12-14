@@ -18,7 +18,7 @@ excerpt: "Bài ghi chú ứng dụng hiện đại (tiếng Việt) kết nối 
 
 ![Thuật toán Tăng cường Học máy (Algorithms with Predictions)]({{ site.baseurl }}/img/course/learned_algorithms_aug.svg)
 
-Chương 14 đặt ra hai câu hỏi cốt lõi: thuật toán có đúng đắn không và thời gian chạy $$T(n)$$ tăng trưởng như thế nào? Hệ thống AlphaDev (*Nature*, 07/06/2023) giữ nguyên yêu cầu về tính đúng đắn và tối ưu hóa **độ trễ ở mức hệ số hằng** ngay tại tầng hợp ngữ (assembly).
+Chương 14 đặt ra hai câu hỏi chính: thuật toán có đúng đắn không và thời gian chạy $$T(n)$$ tăng trưởng như thế nào? Hệ thống AlphaDev (*Nature*, 07/06/2023) giữ nguyên yêu cầu về tính đúng đắn và tối ưu hóa **độ trễ ở mức hệ số hằng** ngay tại tầng hợp ngữ (assembly).
 
 Nhóm nghiên cứu mô hình hóa bài toán “tạo một đoạn mã sắp xếp đúng” thành trò chơi một người chơi, huấn luyện tác nhân học tăng cường (RL) và tìm ra các đoạn mã sắp xếp mới cho dãy cố định 3, 4 và 5 phần tử (cùng các biến thể độ dài thay đổi). Theo báo cáo của DeepMind, các đoạn mã này giúp hàm sắp xếp trong thư viện LLVM libc++ nhanh hơn tới khoảng **70%** đối với dãy ngắn và khoảng **1,7%** đối với dãy dài trên 250.000 phần tử; các đoạn mã `sort3`/`sort4`/`sort5` này đã được tích hợp vào LLVM libc++.
 

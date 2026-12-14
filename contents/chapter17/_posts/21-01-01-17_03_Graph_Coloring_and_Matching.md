@@ -9,7 +9,7 @@ lang: en
 excerpt: "Tô màu đỉnh, sắc số χ(G) và tô màu tham lam; ghép cặp trên đồ thị hai phía (bipartite matching); liên hệ với xếp lịch, phân bổ thanh ghi và các bài toán NP-hard."
 ---
 
-> **Câu chuyện mở đầu:** Phòng đào tạo cần xếp lịch thi cuối kỳ sao cho không sinh viên nào bị trùng hai môn thi cùng một ca; trình biên dịch C++ cần phân bổ hàng trăm biến vào chỉ 16 thanh ghi CPU; còn nền tảng gọi xe cần ghép tài xế với hành khách sao cho phục vụ được nhiều chuyến nhất. Ba bài toán tưởng như chẳng liên quan gì nhau ấy thực chất đều là hai bài toán trụ cột của Lý thuyết Đồ thị: **Tô màu Đồ thị (Graph Coloring)** và **Ghép cặp (Matching)**!
+> **Câu chuyện mở đầu:** Phòng đào tạo cần xếp lịch thi cuối kỳ sao cho không sinh viên nào bị trùng hai môn thi cùng một ca; trình biên dịch C++ cần phân bổ hàng trăm biến vào chỉ 16 thanh ghi CPU; còn nền tảng gọi xe cần ghép tài xế với hành khách sao cho phục vụ được nhiều chuyến nhất. Ba bài toán tưởng như chẳng liên quan gì nhau ấy thực chất đều là hai bài toán phần chính của Lý thuyết Đồ thị: **Tô màu Đồ thị (Graph Coloring)** và **Ghép cặp (Matching)**!
 
 <div class="textbook-epigraph" markdown="1">
 
@@ -178,7 +178,7 @@ Theo dõi thuật toán Kuhn tìm ghép cặp cực đại từng bước và xe
 | Tô màu tối ưu $$\chi(G)$$ | Đồ thị vô hướng tổng quát | **NP-hard** |
 | Chu trình Hamilton / TSP | Đồ thị vô hướng / tối ưu | **NP-hard** (Ch.12, Ch.20) |
 
-Chương 17 vừa bổ sung các thuật toán **đa thức** cốt lõi (đường đi ngắn nhất, sắp xếp topo), vừa mở ra góc nhìn sớm về lớp bài toán **NP-hard** thông qua tô màu đồ thị và bài toán Hamilton.
+Chương 17 vừa bổ sung các thuật toán **đa thức** Ý chính (đường đi ngắn nhất, sắp xếp topo), vừa mở ra cách nhìn sớm về lớp bài toán **NP-hard** thông qua tô màu đồ thị và bài toán Hamilton.
 
 ## Tổng quan Chương 17
 

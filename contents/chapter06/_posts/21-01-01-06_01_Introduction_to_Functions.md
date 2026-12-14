@@ -11,7 +11,7 @@ excerpt: "Trong chương này, chúng ta tìm hiểu hàm số — ánh xạ gá
 ---
 
 
-Hãy tưởng tượng một máy bán nước tự động: nếu bạn bấm nút `B3`, lúc thì máy nhả chai nước suối, lúc lại nhả lon cà phê, hoặc tệ hơn là im bặt không trả ra gì cả—chiếc máy đó bị lỗi nghiêm trọng. Lời cam kết khắt khe rằng **mỗi đầu vào hợp lệ phải tương ứng với đúng một đầu ra xác định** chính là linh hồn của **Hàm số (Function)**—viên gạch nền chung cho cả toán học hiện đại, hàm lập trình, cơ sở dữ liệu và mạng nơ-ron AI.
+Hãy tưởng tượng một máy bán nước tự động: nếu bạn bấm nút `B3`, lúc thì máy nhả chai nước suối, lúc lại nhả lon cà phê, hoặc tệ hơn là im bặt không trả ra gì cả—chiếc máy đó bị lỗi nghiêm trọng. Lời cam kết khắt khe rằng **mỗi đầu vào hợp lệ phải tương ứng với đúng một đầu ra xác định** chính là phần chính của **Hàm số (Function)**—thành phần cơ bản chung cho cả toán học hiện đại, hàm lập trình, cơ sở dữ liệu và mạng nơ-ron AI.
 
 <div class="textbook-epigraph" markdown="1">
 
@@ -23,9 +23,9 @@ Hãy tưởng tượng một máy bán nước tự động: nếu bạn bấm n
 
 Trong chương này, chúng ta nghiên cứu **hàm số** — ánh xạ gán cho mỗi phần tử thuộc miền xác định đúng một phần tử thuộc miền đích. Từ một mã định danh người dùng (user ID) trả về hồ sơ tương ứng, từ một chuỗi đầu vào tính ra giá trị băm, đến việc dùng chỉ số mảng để truy xuất đúng một phần tử, tất cả đều dựa trên cùng một ý tưởng toán học. Mục 6.1 bắt đầu từ định nghĩa hàm số, miền xác định, miền đích và các cách biểu diễn cơ bản.
 
-Trong toán rời rạc, hàm là một quan hệ đặc biệt thỏa mãn tính tồn tại và tính duy nhất; còn trong khoa học máy tính, hàm là mô hình đứng sau lời gọi hàm, ánh xạ khóa–giá trị, biến đổi dữ liệu và mã hóa. Điểm cốt lõi của hàm số là tính xác định: cùng một đầu vào phải luôn cho ra đúng một đầu ra.
+Trong toán rời rạc, hàm là một quan hệ đặc biệt thỏa mãn tính tồn tại và tính duy nhất; còn trong khoa học máy tính, hàm là mô hình đứng sau lời gọi hàm, ánh xạ khóa–giá trị, biến đổi dữ liệu và mã hóa. Điểm phần chính của hàm số là tính xác định: cùng một đầu vào phải luôn cho ra đúng một đầu ra.
 
-## Kiến thức cần nhớ: Bốn trụ cột định nghĩa nên khái niệm Hàm số
+## Kiến thức cần nhớ: Bốn phần chính định nghĩa nên khái niệm Hàm số
 
 1. **Hàm số là một Quan hệ đặc biệt (Tính duy nhất & Tính toàn phần)**:
    Một hàm $$f: A \to B$$ là một tập con của $$A \times B$$ thỏa mãn hai ràng buộc chặt: mỗi $$a \in A$$ phải có ảnh (*không bỏ sót đầu vào*) và ảnh đó phải là **duy nhất** (*một đầu vào không thể phân nhánh ra hai đầu ra*).
@@ -187,7 +187,7 @@ Mỗi hàm $$f: A \to B$$ được xác định hoàn toàn bởi giá trị $$f
 
 ## Hàm số trong AI và Machine Learning
 
-Trong trí tuệ nhân tạo, một mô hình thường được xem như một hàm ánh xạ đầu vào sang đầu ra: ảnh $$\to$$ nhãn lớp, văn bản $$\to$$ cảm xúc, hoặc dữ liệu lịch sử $$\to$$ giá trị dự đoán. Nhờ góc nhìn này, cả bài toán phân loại (classification) lẫn hồi quy (regression) đều có thể hiểu là bài toán tìm một hàm xấp xỉ từ dữ liệu.
+Trong trí tuệ nhân tạo, một mô hình thường được xem như một hàm ánh xạ đầu vào sang đầu ra: ảnh $$\to$$ nhãn lớp, văn bản $$\to$$ cảm xúc, hoặc dữ liệu lịch sử $$\to$$ giá trị dự đoán. Nhờ cách nhìn này, cả bài toán phân loại (classification) lẫn hồi quy (regression) đều có thể hiểu là bài toán tìm một hàm xấp xỉ từ dữ liệu.
 
 Mạng nơ-ron (neural network) là hợp của nhiều hàm đơn giản: phép nhân ma trận, cộng bias và áp dụng hàm kích hoạt (activation function) như ReLU hay sigmoid. Vì đầu ra của tầng trước là đầu vào của tầng sau, toàn bộ mạng chính là một hàm hợp (composition of functions).
 

@@ -25,7 +25,7 @@ Tiết 41 (45 phút) — Symmetric vs Asymmetric Cryptography
 
 ---
 
-## Mật mã học — Câu hỏi cốt lõi
+## Mật mã học — Câu hỏi chính
 
 1. Làm sao **chỉ người nhận** đọc được tin nhắn?
 2. Làm sao **xác minh** tin nhắn không bị sửa?
@@ -230,7 +230,7 @@ Phân tích kịch bản:
 
 ## Liên hệ
 
-**Cốt lõi**: Asymmetry — dễ một chiều, khó chiều ngược.
+**Ý chính**: Asymmetry — dễ một chiều, khó chiều ngược.
 
 **Edge case**: $$p = q$$ → $$\phi(n)$$ tính sai, RSA không an toàn; $$m \geq n$$ cần chia block.
 

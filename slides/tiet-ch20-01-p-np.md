@@ -98,7 +98,7 @@ Factoring **chưa** biết NPC
 
 ---
 
-## Đọc cốt lõi
+## Đọc chính
 
 Sipser · Arora–Barak  
 Garey–Johnson  

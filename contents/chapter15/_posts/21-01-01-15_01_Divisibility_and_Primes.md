@@ -259,7 +259,7 @@ $$
 
 </div>
 
-Thuật toán **Euclid mở rộng** tính đồng thời cả $$s,t$$ và $$\gcd(a,b)$$. Đây là công cụ then chốt để tìm **nghịch đảo modulo** khi $$\gcd(a,n)=1$$ (Mục 15.2) cũng như tạo khóa trong hệ mật RSA (Mục 15.3).
+Thuật toán **Euclid mở rộng** tính đồng thời cả $$s,t$$ và $$\gcd(a,b)$$. Đây là công cụ quan trọng để tìm **nghịch đảo modulo** khi $$\gcd(a,n)=1$$ (Mục 15.2) cũng như tạo khóa trong hệ mật RSA (Mục 15.3).
 
 ## Thử nghiệm tương tác
 

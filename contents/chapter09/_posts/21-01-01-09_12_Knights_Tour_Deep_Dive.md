@@ -6,10 +6,10 @@ date: 2021-01-01
 order: 12
 required: false
 lang: en
-excerpt: "Phân tích bài toán mã đi tuần (Knight's Tour) dưới góc nhìn đồ thị Hamilton, hiện tượng bùng nổ tổ hợp trong quay lui (backtracking) và quy tắc heuristic Warnsdorf."
+excerpt: "Phân tích bài toán mã đi tuần (Knight's Tour) dưới cách nhìn đồ thị Hamilton, hiện tượng bùng nổ tổ hợp trong quay lui (backtracking) và quy tắc heuristic Warnsdorf."
 ---
 
-Một quân mã nhỏ bé nhảy theo hình chữ L trên bàn cờ vua 64 ô có thể đi qua **đúng mọi ô mỗi ô một lần** hay không? Câu đố giải trí từ thế kỷ thứ 9 này thực ra là bài toán kinh điển mở cửa vào hai trụ cột lớn của khoa học máy tính: **tìm kiếm quay lui (backtracking)** và **độ phức tạp NP-hard của đường đi Hamilton**.
+Một quân mã nhỏ bé nhảy theo hình chữ L trên bàn cờ vua 64 ô có thể đi qua **đúng mọi ô mỗi ô một lần** hay không? Câu đố giải trí từ thế kỷ thứ 9 này thực ra là bài toán kinh điển mở cửa vào hai phần chính lớn của khoa học máy tính: **tìm kiếm quay lui (backtracking)** và **độ phức tạp NP-hard của đường đi Hamilton**.
 
 **Mạch bài học:** Biểu diễn bàn cờ thành **đồ thị nước mã** $$\longrightarrow$$ định nghĩa **đường đi / chu trình Hamilton** $$\longrightarrow$$ lý do vét cạn bùng nổ theo cấp số mũ $$\longrightarrow$$ **quy tắc heuristic Warnsdorf (1823)** đưa thời gian tìm nghiệm trên bàn $$8\times 8$$ từ hàng thế kỷ xuống vài mili-giây.
 
@@ -259,7 +259,7 @@ Giả sử quân mã xuất phát tại góc $$(0, 0)$$.
 1. **Bước 1 — Ngõ cụt thường sinh ra ở biên và góc:** Các ô ở góc bàn cờ chỉ có bậc 2 (1 lối vào, 1 lối ra). Nếu các ô trung tâm bị thăm hết trước, các ô góc sẽ bị cô lập và làm sập toàn bộ nhánh tìm kiếm ở độ sâu 50–60.
 2. **Bước 2 — Warnsdorf giải quyết nút thắt cổ chai ngay lập tức:** Luôn đi vào ô có số lối thoát nhỏ nhất buộc quân mã quét sát mép ngoài theo hình xoắn ốc vào trong, giữ lại vùng trung tâm giàu kết nối (bậc 6–8) làm "vùng đệm linh hoạt" cho những nước đi cuối cùng.
 3. **Bước 3 — Chi phí tính heuristic siêu rẻ so với lợi ích:** Tại mỗi bước chỉ cần kiểm tra tối đa $$8 \times 8 = 64$$ phép tính lân cận — thời gian $$O(1)$$ — nhưng đổi lại cắt gần như 100% số lần quay lui trên bàn $$8\times 8$$.
-4. **Bước 4 — Bài học tổng quát trong AI & SAT/CSP:** Cùng một nguyên lý *Fail-First / MRV* (chọn biến ít lựa chọn nhất trước) chính là chìa khóa tăng tốc cho bộ giải Sudoku, lập lịch và bài toán thỏa mãn ràng buộc.
+4. **Bước 4 — Bài học tổng quát trong AI & SAT/CSP:** Cùng một nguyên lý *Fail-First / MRV* (chọn biến ít lựa chọn nhất trước) chính là điều quan trọng tăng tốc cho bộ giải Sudoku, lập lịch và bài toán thỏa mãn ràng buộc.
 
 $$\text{Backtracking thuần: } O(8^{64}) \;\xrightarrow{\text{Warnsdorf (chọn } \min \deg_{\text{rem}} \text{)}}\; \text{Tìm tour } 8\times 8 \text{ gần như tuyến tính } O(n^2).$$
 

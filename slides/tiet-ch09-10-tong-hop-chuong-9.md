@@ -58,7 +58,7 @@ Bit (0/1) → Byte (8 bit) → Word (16/32/64 bit)
     → Transistor → NAND → ALU → CPU
 ```
 
-**Ý then chốt:** Máy không lưu “chữ” hay “ngày giờ” — chỉ lưu **mẫu bit** + quy ước đọc.
+**Ý Điểm chính:** Máy không lưu “chữ” hay “ngày giờ” — chỉ lưu **mẫu bit** + quy ước đọc.
 
 ![Bit và byte](https://commons.wikimedia.org/wiki/Special:FilePath/Bits_and_Bytes.svg?width=520)
 

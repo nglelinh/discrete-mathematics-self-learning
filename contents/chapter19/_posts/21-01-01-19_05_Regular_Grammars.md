@@ -17,9 +17,9 @@ excerpt: "Văn phạm tuyến tính phải (right-linear grammar), chứng minh 
 
 </div>
 
-Một trong những vẻ đẹp đối xứng đầu tiên của lý thuyết ngôn ngữ hình thức là: cùng một lớp ngôn ngữ chính quy có thể được mô tả bằng ba góc nhìn hoàn toàn khác nhau — biểu thức chính quy (đại số), máy trạng thái hữu hạn DFA/NFA (máy nhận dạng), và văn phạm chính quy (bộ sinh chuỗi). Bài học này nối chặt mắt xích thứ ba: cách chuyển đổi qua lại trực tiếp giữa văn phạm tuyến tính phải và NFA.
+Một trong những vẻ đẹp đối xứng đầu tiên của lý thuyết ngôn ngữ hình thức là: cùng một lớp ngôn ngữ chính quy có thể được mô tả bằng ba cách nhìn hoàn toàn khác nhau — biểu thức chính quy (đại số), máy trạng thái hữu hạn DFA/NFA (máy nhận dạng), và văn phạm chính quy (bộ sinh chuỗi). Bài học này nối chặt mắt xích thứ ba: cách chuyển đổi qua lại trực tiếp giữa văn phạm tuyến tính phải và NFA.
 
-## Kiến thức cần nhớ: Ba trụ cột của Văn phạm Chính quy
+## Kiến thức cần nhớ: Ba phần chính của Văn phạm Chính quy
 
 ![Tương đương Văn phạm Chính quy và Ôtômat Hữu hạn]({{ site.baseurl }}/img/course/regular_grammar_equiv.svg)
 

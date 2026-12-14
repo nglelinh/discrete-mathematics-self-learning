@@ -23,7 +23,7 @@ excerpt: "Phân tách tầng từ vựng (lexer) và phân tích cú pháp (pars
 
 Mỗi khi bạn bấm "Run" trên một đoạn mã Python, Rust hay TypeScript, toàn bộ lý thuyết Chương 19 lập tức hoạt động chỉ trong vài mili-giây: bộ phân tích từ vựng (Lexer) dùng DFA cắt văn bản thành chuỗi token, rồi bộ phân tích cú pháp (Parser) dùng CFG/DPDA dựng cây cú pháp trừu tượng (AST) để kiểm tra lỗi cú pháp trước khi sinh mã máy. Bài tổng kết này nối liền lý thuyết ngôn ngữ hình thức với kiến trúc trình biên dịch thực tế và các hướng nghiên cứu hiện đại.
 
-## Kiến thức cần nhớ: Ba cầu nối từ Chương 19 sang Trình biên dịch & Nghiên cứu
+## Kiến thức cần nhớ: Ba chuyển từ Chương 19 sang Trình biên dịch & Nghiên cứu
 
 1. **Đường ống Frontend của Trình biên dịch (Lexer → Parser → Semantic Check)**:
    Tách biệt rạch ròi tầng Chính quy (DFA cho từ khóa, định danh, số) khỏi tầng Phi ngữ cảnh (LL/LR parser cho biểu thức, vòng lặp, hàm), rồi giao các ràng buộc cảm ngữ cảnh (kiểm tra khai báo biến, kiểu dữ liệu) cho tầng ngữ nghĩa.
@@ -76,7 +76,7 @@ Trong thực hành phân tích cú pháp, lớp ngôn ngữ phi ngữ cảnh đ�
 
 Nhờ bảng 3 tầng này, bạn thấy rõ lý do trình biên dịch không nhồi nhét kiểm tra kiểu dữ liệu vào CFG: mỗi tầng chỉ giải đúng bài toán nằm trong sức mạnh tối ưu của mô hình toán học tương ứng!
 
-## Danh mục bài tập cốt lõi
+## Danh mục bài tập chính
 
 1. Chứng minh $$\{a^nb^n\}$$ là CFL nhưng không phải ngôn ngữ chính quy.
 2. Chứng minh $$\{a^nb^nc^n\}$$ không phải là CFL.

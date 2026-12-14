@@ -17,11 +17,11 @@ excerpt: "Phân biệt ngôn ngữ quyết định được (decidable) và đ�
 
 </div>
 
-Bài học này đóng vai trò cầu nối giữa Chương 18 và Chương 20: ngoài những bài toán khó giải trong thời gian đa thức, tồn tại những bài toán hoàn toàn **không thể quyết định được** bằng bất kỳ thuật toán nào.
+Bài học này nối giữa Chương 18 và Chương 20: ngoài những bài toán khó giải trong thời gian đa thức, tồn tại những bài toán hoàn toàn **không thể quyết định được** bằng bất kỳ thuật toán nào.
 
 Mọi lập trình viên đều từng mơ về một công cụ kiểm tra mã nguồn hoàn hảo: nạp vào bất kỳ chương trình `P` và đầu vào `w` nào, công cụ lập tức báo chính xác `P(w)` có bị treo vòng lặp vô hạn hay không. Năm 1936, Alan Turing chứng minh giấc mơ đó là **bất khả thi về mặt toán học** — không phải vì máy tính còn chậm hay ta chưa đủ thông minh, mà vì chính logic tự quy chiếu đã dựng nên một bức tường không thể vượt qua.
 
-## Kiến thức cần nhớ: Ba trụ cột của Tính quyết định được và Bài toán Dừng
+## Kiến thức cần nhớ: Ba phần chính của Tính quyết định được và Bài toán Dừng
 
 1. **Ngôn ngữ Quyết định được (Decidable / Recursive) vs. Nhận dạng được (RE)**:
    Một ngôn ngữ là *decidable* nếu có máy Turing luôn dừng và trả lời Đúng/Sai cho mọi đầu vào. Ngược lại, ngôn ngữ *RE* chỉ cần dừng và chấp nhận khi $$w \in L$$, nhưng có thể chạy mãi không dừng khi $$w \notin L$$.

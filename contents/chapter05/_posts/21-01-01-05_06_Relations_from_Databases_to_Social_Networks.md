@@ -26,7 +26,7 @@ Trong toán học rời rạc, quan hệ là một tập con của tích Descart
    Khóa ngoại thiết lập một quan hệ có kiểm soát giữa hai bảng ($$T_{\text{con}} \to T_{\text{cha}}$$), ngăn hệ thống sinh ra dữ liệu "mồ côi" (ví dụ hóa đơn trỏ tới một mã khách hàng không tồn tại).
 
 3. **Đồ thị Mạng xã hội & Tính chất Quan hệ**:
-   Kết bạn trên Facebook là quan hệ *đối xứng*; theo dõi trên X/Instagram là quan hệ *không đối xứng*; còn phép nhân ma trận quan hệ $$M_R^2$$ đếm chính xác số lượng **bạn chung** giữa hai người chưa quen nhau—trái tim của tính năng *"Người bạn có thể biết"*.
+   Kết bạn trên Facebook là quan hệ *đối xứng*; theo dõi trên X/Instagram là quan hệ *không đối xứng*; còn phép nhân ma trận quan hệ $$M_R^2$$ đếm chính xác số lượng **bạn chung** giữa hai người chưa quen nhau—phần chính của tính năng *"Người bạn có thể biết"*.
 
 4. **Phân vùng Tương đương (Equivalence Partitioning) & Ma trận User–Item**:
    Kỹ sư QA dùng quan hệ tương đương để chia không gian đầu vào vô hạn thành vài lớp kiểm thử đại diện, trong khi các nền tảng như Netflix/Spotify biểu diễn sở thích người dùng dưới dạng ma trận quan hệ hai phía (bipartite) để chạy lọc cộng tác.
@@ -43,7 +43,7 @@ Năm 1970, Edgar F. Codd công bố bài báo về mô hình quan hệ cho các 
 
 ![Mô hình quan hệ của E. F. Codd]({{ site.baseurl }}/img/course/Database.svg)
 
-<p class="textbook-figure-caption" data-figure="5.31">E. F. Codd (1970) đặt nền móng cho mô hình quan hệ — dữ liệu được tổ chức thành các bảng và thao tác bằng đại số quan hệ.</p>
+<p class="textbook-figure-caption" data-figure="5.31">E. F. Codd (1970) làm cơ sở cho mô hình quan hệ — dữ liệu được tổ chức thành các bảng và thao tác bằng đại số quan hệ.</p>
 ---
 
 ## Phần 2: Thiết kế cơ sở dữ liệu — Khi quan hệ trở thành hạ tầng
@@ -79,7 +79,7 @@ Các phép toán như chọn (selection), chiếu (projection), kết nối (joi
 
 ## Phần 3: Quan hệ trong mạng xã hội và đồ thị
 
-### Mạng xã hội dưới góc nhìn quan hệ
+### Mạng xã hội dưới cách nhìn quan hệ
 
 Trên các nền tảng như Facebook, LinkedIn hay X, mỗi người dùng là một đỉnh và mỗi tương tác giữa họ là một cặp thuộc một quan hệ, chẳng hạn `follows(A, B)`, `friends(A, B)`, `works_with(A, B)` hoặc `likes(A, Post42)`. Khi số lượng bản ghi tăng lên hàng tỷ, các quan hệ này trở thành đối tượng của phân tích đồ thị ở quy mô công nghiệp.
 
@@ -170,7 +170,7 @@ Giả sử một mạng xã hội nhỏ có 4 người dùng `1: An`, `2: Bình`
 
 ## Kết luận
 
-Từ mô hình quan hệ của Codd đến đồ thị mạng xã hội, phân vùng tương đương trong kiểm thử, bảng băm và hệ thống gợi ý, khái niệm quan hệ là cầu nối từ định nghĩa toán học cơ bản đến hạ tầng của nhiều hệ thống phần mềm hiện đại.
+Từ mô hình quan hệ của Codd đến đồ thị mạng xã hội, phân vùng tương đương trong kiểm thử, bảng băm và hệ thống gợi ý, khái niệm quan hệ nối giữa định nghĩa toán học cơ bản đến hạ tầng của nhiều hệ thống phần mềm hiện đại.
 
 ---
 

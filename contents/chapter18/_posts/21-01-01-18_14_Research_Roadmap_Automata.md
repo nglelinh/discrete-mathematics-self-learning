@@ -17,7 +17,7 @@ excerpt: "Tổng hợp mạch kiến thức 18.1–18.13, các nhánh nghiên c�
 
 </div>
 
-Sau 13 bài học từ DFA nhỏ bé đến bài toán dừng bất khả quyết định của Turing, bạn đã đi qua gần một thế kỷ nền móng của Khoa học Máy tính lý thuyết. Nhưng lý thuyết automata không hề nằm yên trong sách giáo khoa cổ điển: nó đang sống động trong các công cụ kiểm chứng phần cứng chip bán dẫn, bộ biên dịch hiện đại, xác minh giao thức mạng và cả việc phân tích giới hạn của mạng nơ-ron.
+Sau 13 bài học từ DFA nhỏ bé đến bài toán dừng bất khả quyết định của Turing, bạn đã đi qua gần một thế kỷ cơ sở của Khoa học Máy tính lý thuyết. Nhưng lý thuyết automata không hề nằm yên trong sách giáo khoa cổ điển: nó đang sống động trong các công cụ kiểm chứng phần cứng chip bán dẫn, bộ biên dịch hiện đại, xác minh giao thức mạng và cả việc phân tích giới hạn của mạng nơ-ron.
 
 ## Kiến thức cần nhớ: Bốn nhánh nghiên cứu mở rộng từ Chương 18
 
@@ -26,7 +26,7 @@ Sau 13 bài học từ DFA nhỏ bé đến bài toán dừng bất khả quyế
 1. **Kiểm chứng mô hình (Model Checking) & Automata trên từ vô hạn ($$\omega$$-automata)**:
    Hệ điều hành và giao thức mạng không dừng sau vài bước mà chạy liên tục vô hạn. Büchi automata và logic thời gian tuyến tính (LTL) kiểm tra tự động các thuộc tính như *"mọi yêu cầu gửi đi cuối cùng đều được phản hồi"*.
 2. **Automata định lượng & Xác suất (Weighted / Probabilistic Automata)**:
-   Thay vì chỉ trả lời Đúng/Sai, mỗi cạnh chuyển trạng thái mang một trọng số hoặc xác suất — tạo thành cầu nối trực tiếp sang Chuỗi Markov, Mô hình Markov Ẩn (HMM) và xử lý ngôn ngữ tự nhiên.
+   Thay vì chỉ trả lời Đúng/Sai, mỗi cạnh chuyển trạng thái mang một trọng số hoặc xác suất — tạo thành liên kết trực tiếp sang Chuỗi Markov, Mô hình Markov Ẩn (HMM) và xử lý ngôn ngữ tự nhiên.
 3. **Tối thiểu hóa & Học Automata chủ động (Angluin's $$L^*$$)**:
    Biến định lý Myhill–Nerode thành thuật toán tự động suy ra mô hình DFA của một "hộp đen" (như triển khai TLS hay giao thức ngân hàng) chỉ qua các truy vấn thành viên và tương đương.
 4. **Lý thuyết tính toán được & Độ phức tạp (Computability → Complexity)**:
@@ -69,14 +69,14 @@ Mạch lý thuyết của chương đi theo trình tự: DFA → sự tương đ
 
 Bảng ánh xạ này giúp bạn định vị ngay đề tài nghiên cứu hoặc đồ án tốt nghiệp của mình đang đứng ở bậc thang nào trên bản đồ Automata & Computability.
 
-## Danh mục bài tập cốt lõi
+## Danh mục bài tập chính
 
 1. Thực hiện phép xây dựng tập con hoàn toàn bằng tay.
 2. Chứng minh $$0^n1^n$$ không chính quy bằng bổ đề bơm.
 3. Chứng minh một ngôn ngữ có vô hạn lớp tương đương theo Myhill–Nerode.
 4. Đối chiếu khái niệm bảng cấu hình (*tableau*) của máy Turing với định lý Cook–Levin ở Chương 20.
 
-## Tài liệu đọc cốt lõi
+## Tài liệu đọc chính
 
 Sipser; Hopcroft–Ullman; Kozen; Sakarovitch, *Elements of Automata Theory* (mức nâng cao).
 

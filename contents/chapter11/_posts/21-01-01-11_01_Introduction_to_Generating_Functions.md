@@ -12,7 +12,7 @@ excerpt: "Giới thiệu hàm sinh (generating function) — công cụ đóng g
 
 <div class="textbook-epigraph" markdown="1">
 
-"Generating functions are a bridge between discrete structures and continuous analysis."
+"Generating functions are a link between discrete structures and continuous analysis."
 
 <span class="epigraph-attribution">— Herbert Wilf (paraphrased)</span>
 
@@ -29,7 +29,7 @@ Hãy hình dung bạn có cả một dãy số vô hạn $$a_0, a_1, a_2, \dots$
 - **Tích chập Cauchy & Bài toán đếm phân hoạch (Convolution & Counting):** Khi nhân hai hàm sinh $$A(x)B(x)$$, hệ số của $$x^n$$ tự động là tổng tích chập $$\sum_{k=0}^n a_k b_{n-k}$$ — đúng bằng quy tắc cộng–nhân khi chọn hai thành phần độc lập có tổng kích thước bằng $$n$$!
 - **Định lý Nhị thức mở rộng (Extended Binomial Theorem):** Khai triển $$(1-x)^{-k} = \sum_{n=0}^{\infty} \binom{n+k-1}{k-1} x^n$$ kết nối trực tiếp đại số hàm hữu tỷ với bài toán tổ hợp lặp (stars and bars) đã học ở Chương 7.
 
-Trong chương này, chúng ta tìm hiểu về **hàm sinh** (generating function) — công cụ đóng gói một dãy vô hạn $$a_0, a_1, a_2, \ldots$$ vào một biểu thức duy nhất $$G(x) = \sum_{n\ge 0} a_n x^n$$ để có thể thao tác bằng các phép biến đổi đại số. Thay vì liệt kê từng số hạng rời rạc, ta làm việc trên chuỗi lũy thừa hình thức; các phép cộng, nhân, dịch chỉ số và đạo hàm trên $$G(x)$$ phản ánh trực tiếp cấu trúc của bài toán đếm hoặc hệ thức truy hồi phía sau. Dưới góc nhìn khoa học máy tính, đây là một cách **chuyển đổi biểu diễn** — tương tự việc chọn cấu trúc dữ liệu phù hợp trước khi xử lý — giúp lời giải ngắn gọn và có hệ thống hơn.
+Trong chương này, chúng ta tìm hiểu về **hàm sinh** (generating function) — công cụ đóng gói một dãy vô hạn $$a_0, a_1, a_2, \ldots$$ vào một biểu thức duy nhất $$G(x) = \sum_{n\ge 0} a_n x^n$$ để có thể thao tác bằng các phép biến đổi đại số. Thay vì liệt kê từng số hạng rời rạc, ta làm việc trên chuỗi lũy thừa hình thức; các phép cộng, nhân, dịch chỉ số và đạo hàm trên $$G(x)$$ phản ánh trực tiếp cấu trúc của bài toán đếm hoặc hệ thức truy hồi phía sau. Dưới cách nhìn khoa học máy tính, đây là một cách **chuyển đổi biểu diễn** — tương tự việc chọn cấu trúc dữ liệu phù hợp trước khi xử lý — giúp lời giải ngắn gọn và có hệ thống hơn.
 
 Bài học này trình bày định nghĩa hàm sinh, ký hiệu trích xuất hệ số $$[x^n]G(x)$$ và các phép toán cơ bản trên hàm sinh.
 
@@ -41,7 +41,7 @@ Bài học này trình bày định nghĩa hàm sinh, ký hiệu trích xuất h
 <p class="textbook-figure-caption" data-figure="11.2">Hàm sinh đóng gói toàn bộ dãy số vào một biểu thức duy nhất để thao tác bằng đại số.</p>
 ![Leonhard Euler]({{ site.baseurl }}/img/course/Leonhard_Euler.jpg)
 
-<p class="textbook-figure-caption" data-figure="11.3">Leonhard Euler (1707–1783), nhà toán học đặt nền móng cho lý thuyết hàm sinh và chuỗi lũy thừa.</p>
+<p class="textbook-figure-caption" data-figure="11.3">Leonhard Euler (1707–1783), nhà toán học làm cơ sở cho lý thuyết hàm sinh và chuỗi lũy thừa.</p>
 ![Dãy số học]({{ site.baseurl }}/img/course/Arithmetic_progression.svg)
 
 <p class="textbook-figure-caption" data-figure="11.4">Cấp số cộng là một ví dụ cơ bản với các hệ số tăng tuyến tính, tương ứng với cấu trúc đếm đơn giản.</p>

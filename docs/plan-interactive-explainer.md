@@ -283,7 +283,7 @@ Khi sao chép ý tưởng hoặc đoạn mã, ghi nguồn và tuân giấy phép
 2. Có bước tới/lui hoặc tương tác tham số, không chỉ “nhấn = ra kết quả”.
 3. Có chú thích / công thức / bất biến cạnh hình.
 4. Có bài tập hướng dẫn và liên kết ngược tới bài lý thuyết.
-5. Có ít nhất một bộ test cho phần tính toán cốt lõi.
+5. Có ít nhất một bộ test cho phần tính toán chính.
 6. Ghi nguồn nếu dùng lại mã hoặc hình ngoài.
 
 **Việc không làm trong kế hoạch này:** viết lại toàn bộ giáo trình, xây LMS, chấm thi tự động toàn phần, hay port toàn bộ VisuAlgo.

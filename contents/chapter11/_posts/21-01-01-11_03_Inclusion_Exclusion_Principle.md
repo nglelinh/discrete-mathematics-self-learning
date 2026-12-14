@@ -50,7 +50,7 @@ Giả sử lớp có 30 sinh viên học Python và 25 sinh viên học SQL — 
 
 **Từ khóa**: bao hàm–loại trừ (inclusion–exclusion), dạng bù, giao tập, đếm có ràng buộc, derangement (xem 11.4).
 
-**Khác với Chương 7**: Mục 7.3 giới thiệu bao hàm–loại trừ cơ bản trong phép đếm; mục này (Chương 11) tập trung vào **chứng minh tổng quát**, **dạng bù** và **cầu nối sang hàm sinh** cho các bài toán nâng cao.
+**Khác với Chương 7**: Mục 7.3 giới thiệu bao hàm–loại trừ cơ bản trong phép đếm; mục này (Chương 11) tập trung vào **chứng minh tổng quát**, **dạng bù** và **chuyển sang hàm sinh** cho các bài toán nâng cao.
 </div>
 
 ### Video ngắn: Nguyên lý bù trừ

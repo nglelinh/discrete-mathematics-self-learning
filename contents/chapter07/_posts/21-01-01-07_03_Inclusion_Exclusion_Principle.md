@@ -16,7 +16,7 @@ Khảo sát một lớp 35 sinh viên cho thấy 25 bạn biết Python và 20 b
 
 Khi một bài toán có nhiều điều kiện giao nhau, việc đếm theo trực giác rất dễ sai: nếu chỉ cộng số phần tử của từng nhóm riêng lẻ, các phần tử thuộc nhiều nhóm cùng lúc sẽ bị đếm lặp. Nguyên lý bù trừ giải quyết vấn đề này bằng cách cộng các tập đơn, trừ phần giao đôi, rồi tiếp tục cộng trừ đan dấu một cách có hệ thống cho đến khi mỗi phần tử được đếm đúng một lần.
 
-## Kiến thức cần nhớ: Bốn trụ cột làm chủ Nguyên lý Bù trừ
+## Kiến thức cần nhớ: Bốn phần chính làm chủ Nguyên lý Bù trừ
 
 1. **Cơ chế khử đếm trùng bằng dấu đan xen**:
    Muốn tính lực lượng hợp $$\lvert A_1 \cup \dots \cup A_n \rvert$$: **cộng** tổng kích thước các tập đơn, **trừ** tổng các giao đôi, **cộng lại** tổng các giao ba, cứ thế đan xen dấu $$(-1)^{k-1}$$ cho đến giao của cả $$n$$ tập.

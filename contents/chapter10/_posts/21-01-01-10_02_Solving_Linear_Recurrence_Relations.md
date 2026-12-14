@@ -13,7 +13,7 @@ Tính số Fibonacci thứ 1.000 bằng cách cộng dồn từng bước là ch
 
 **Mạch bài học:** Phép thử $$a_n = r^n$$ và **phương trình đặc trưng** $$\longrightarrow$$ xử lý **3 dạng nghiệm** (thực phân biệt, nghiệm bội, nghiệm phức liên hợp) $$\longrightarrow$$ chuyển nghiệm phức về dạng thực $$\rho^n(A\cos n\theta + B\sin n\theta)$$ nhờ định lý De Moivre $$\longrightarrow$$ mở rộng lên bậc $$k$$ bất kỳ.
 
-## Kiến thức cần nhớ: Giải truy hồi tuyến tính thuần nhất dựa trên những trụ cột nào?
+## Kiến thức cần nhớ: Giải truy hồi tuyến tính thuần nhất dựa trên những phần chính nào?
 
 - **Không gian nghiệm tuyến tính (Linear Solution Space):** Mọi nghiệm của quan hệ truy hồi tuyến tính thuần nhất bậc $$k$$ tạo thành một **không gian vector $$k$$ chiều**; do đó chỉ cần tìm đúng $$k$$ nghiệm cơ sở độc lập tuyến tính rồi tổ hợp chúng lại để khớp với $$k$$ điều kiện đầu.
 - **Đa thức đặc trưng & Đại số đa thức (Characteristic Polynomial):** Thay $$a_n = r^n$$ biến toán tử dịch chuyển bậc $$k$$ thành đa thức bậc $$k$$. Nghiệm đơn $$r_i$$ sinh ra $$r_i^n$$, còn nghiệm bội $$m$$ đòi hỏi nhân thêm các bậc $$n, n^2, \dots, n^{m-1}$$ để đảm bảo đủ $$m$$ nghiệm độc lập.
@@ -486,7 +486,7 @@ $$
 
 ### Từ nghiệm phức đến dạng thực sin–cos
 
-Phần này giải đáp trọn vẹn hai câu hỏi mấu chốt khi gặp nghiệm phức:
+Phần này giải đáp trọn vẹn hai câu hỏi quan trọng khi gặp nghiệm phức:
 
 1. Xuất phát từ công thức tổng quát $$a_n = C r^n + D\,\overline{r}^{n}$$ (với $$C, D \in \mathbb{C}$$), vì sao điều kiện dãy $$a_n$$ nhận giá trị thực lại **bắt buộc** $$D = \overline{C}$$?
 2. Từ hệ thức $$D = \overline{C}$$, làm thế nào ta rút gọn được thành $$a_n = \rho^n(A\cos n\theta + B\sin n\theta)$$ mà hoàn toàn không còn đơn vị ảo $$i$$?

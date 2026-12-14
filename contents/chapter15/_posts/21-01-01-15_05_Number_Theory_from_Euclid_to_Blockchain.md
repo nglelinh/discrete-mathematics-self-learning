@@ -9,7 +9,7 @@ lang: en
 excerpt: "Bài khảo sát tổng hợp Chương 15: từ Euclid và Gauss đến RSA, HTTPS, hàm băm, mã Reed–Solomon, chứng minh không tiết lộ thông tin (zero-knowledge), blockchain và hậu lượng tử."
 ---
 
-> **Câu chuyện mở đầu:** Ít có câu chuyện nào trong lịch sử khoa học kịch tính như cú lật kèo của Lý thuyết Số: năm 1940, nhà toán học lừng danh G. H. Hardy từng viết đầy tự hào rằng *"chưa ai từng tìm ra ứng dụng thực tế nào cho lý thuyết số"*. Chỉ 37 năm sau, RSA ra đời; và đến thế kỷ XXI, chính các đường cong elliptic, bài toán logarit rời rạc và cây băm Merkle đã trở thành **xương sống niềm tin của toàn bộ Internet, thương mại điện tử và Blockchain**!
+> **Câu chuyện mở đầu:** Ít có câu chuyện nào trong lịch sử khoa học kịch tính như cú lật kèo của Lý thuyết Số: năm 1940, nhà toán học lừng danh G. H. Hardy từng viết đầy tự hào rằng *"chưa ai từng tìm ra ứng dụng thực tế nào cho lý thuyết số"*. Chỉ 37 năm sau, RSA ra đời; và đến thế kỷ XXI, chính các đường cong elliptic, bài toán logarit rời rạc và cây băm Merkle đã trở thành **phần chính niềm tin của toàn bộ Internet, thương mại điện tử và Blockchain**!
 
 <div class="textbook-epigraph" markdown="1">
 
@@ -98,7 +98,7 @@ $$
 
 ## Từ Euclid đến Gauss
 
-Euclid (~300 TCN) để lại thuật toán tìm ước chung lớn nhất và chứng minh có vô hạn số nguyên tố — hai kết quả cốt lõi ở Mục 15.1. Ý nghĩa sâu xa không chỉ nằm ở việc có vô hạn số nguyên tố, mà ở chỗ xác lập số nguyên tố là **đơn vị cấu tạo cơ bản** của số học.
+Euclid (~300 TCN) để lại thuật toán tìm ước chung lớn nhất và chứng minh có vô hạn số nguyên tố — hai kết quả chính ở Mục 15.1. Ý nghĩa sâu xa không chỉ nằm ở việc có vô hạn số nguyên tố, mà ở chỗ xác lập số nguyên tố là **đơn vị cấu tạo cơ bản** của số học.
 
 Gauss (1777–1855), thông qua tác phẩm *Disquisitiones Arithmeticae* (1801), đã đưa **quan hệ đồng dư** trở thành ngôn ngữ chuẩn mực của lý thuyết số. Hầu hết các giao thức ở Mục 15.2–15.3 đều được diễn đạt bằng chính ngôn ngữ này: $$a\equiv b\pmod n$$, các lớp thặng dư và hàm phi Euler $$\varphi$$.
 

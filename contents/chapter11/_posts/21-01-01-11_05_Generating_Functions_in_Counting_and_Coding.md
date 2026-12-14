@@ -26,7 +26,7 @@ Năm 1748, Leonhard Euler nhận được một bức thư hỏi về số cách
 
 ![Euler và hàm sinh]({{ site.baseurl }}/img/course/Leonhard_Euler.jpg)
 
-<p class="textbook-figure-caption" data-figure="11.21">Euler xem các dãy số như đối tượng đại số, đặt nền móng cho phương pháp hàm sinh trong tổ hợp học.</p>
+<p class="textbook-figure-caption" data-figure="11.21">Euler xem các dãy số như đối tượng đại số, làm cơ sở cho phương pháp hàm sinh trong tổ hợp học.</p>
 ![Hàm sinh xác suất (PGF)]({{ site.baseurl }}/img/course/3D_surface_graph_of_generating_function_for_Fibonacci_numbers.png)
 
 <p class="textbook-figure-caption" data-figure="11.22">Hàm sinh xác suất chuyển phân phối rời rạc thành một hàm có thể vi phân, nhân và phân tích bằng đại số.</p>
@@ -111,7 +111,7 @@ Hàm sinh xác suất hỗ trợ các tác vụ sau:
 
 Một lần nữa, ta gặp lại cùng một nguyên lý: chuyển một cấu trúc phức tạp thành hàm số để thao tác dễ dàng hơn.
 
-### Cầu nối sang lý thuyết hàng đợi và hệ thống ngẫu nhiên
+### Chuyển sang lý thuyết hàng đợi và hệ thống ngẫu nhiên
 
 Trong các mô hình hàng đợi (queueing), lưu lượng mạng (traffic processes) và hệ thống ngẫu nhiên theo thời gian, hàm sinh là công cụ tiêu chuẩn để phân tích phân phối trạng thái của hệ thống.
 
@@ -172,7 +172,7 @@ Dù các công cụ tính toán số hiện đại rất phát triển, các ph�
 - nghiên cứu cấu trúc mã hóa (code structure studies),
 - bài toán đếm thuật toán (algorithmic counting).
 
-Các phương pháp này cho thấy việc chọn đúng cách biểu diễn bài toán thường mang lại hiệu quả căn bản, bên cạnh việc tăng năng lực phần cứng tính toán.
+Các phương pháp này cho thấy việc chọn cách biểu diễn bài toán thường mang lại hiệu quả căn bản, bên cạnh việc tăng năng lực phần cứng tính toán.
 
 ---
 

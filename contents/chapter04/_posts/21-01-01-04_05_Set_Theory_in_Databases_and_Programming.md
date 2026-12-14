@@ -20,7 +20,7 @@ Nửa đêm ngày sale lớn, hệ thống thương mại điện tử bất ng�
 
 </div>
 
-Sau bốn mục lý thuyết về định nghĩa tập hợp, phép toán, lực lượng và tích Descartes, mục này đặt các khái niệm đó vào những công cụ quen thuộc trong thực hành như **PostgreSQL**, **Python**, **Redis** và **TypeScript**. Xuyên suốt các lớp hệ thống này đều là cùng những câu hỏi cốt lõi: một phần tử có thuộc tập hợp hay không, và các phép hợp, giao, hiệu vận hành ra sao trên dữ liệu thực tế?
+Sau bốn mục lý thuyết về định nghĩa tập hợp, phép toán, lực lượng và tích Descartes, mục này đặt các khái niệm đó vào những công cụ quen thuộc trong thực hành như **PostgreSQL**, **Python**, **Redis** và **TypeScript**. Xuyên suốt các lớp hệ thống này đều là cùng những câu hỏi chính: một phần tử có thuộc tập hợp hay không, và các phép hợp, giao, hiệu vận hành ra sao trên dữ liệu thực tế?
 
 Một lỗi thường gặp trong thực tế là chiến dịch email gửi hai lần cho cùng một địa chỉ chỉ vì truy vấn dùng `UNION ALL` thay cho `UNION`. Đây không phải lỗi của hệ thống gửi thư, mà là sự nhầm lẫn giữa **phép hợp tập hợp** (loại bỏ bản sao) với **phép nối đa tập** (giữ nguyên mọi bản sao). Bài học này khép lại Chương 4 bằng cách nối lý thuyết tập hợp với các công cụ kỹ thuật hằng ngày.
 
@@ -30,7 +30,7 @@ Một lỗi thường gặp trong thực tế là chiến dịch email gửi hai
    Các phép toán `UNION` (hợp khử trùng), `UNION ALL` (hợp đa tập giữ trùng), `INTERSECT` (giao), `EXCEPT` (hiệu) và `JOIN` (tích Descartes kèm điều kiện lọc) ánh xạ 1–1 với các phép toán tập hợp cơ bản.
 
 2. **Kiểu `set` & Bảng băm (Hash Table) — Kiểm tra thuộc tập trong $$O(1)$$**:
-   Thay vì duyệt tuyến tính $$O(n)$$ trên danh sách, bảng băm ánh xạ phần tử sang vị trí ô nhớ để trả lời câu hỏi $$x \in S$$ trong thời gian trung bình $$O(1)$$—chìa khóa để loại bỏ trùng lặp và giao/hiệu dữ liệu lớn.
+   Thay vì duyệt tuyến tính $$O(n)$$ trên danh sách, bảng băm ánh xạ phần tử sang vị trí ô nhớ để trả lời câu hỏi $$x \in S$$ trong thời gian trung bình $$O(1)$$—cách để loại bỏ trùng lặp và giao/hiệu dữ liệu lớn.
 
 3. **Bloom Filter — Đánh đổi RAM lấy tập xấp xỉ sai số một phía**:
    Khi tập hợp có hàng trăm triệu phần tử không thể nạp hết vào RAM, Bloom filter dùng mảng bit kết hợp nhiều hàm băm để nén tập hợp cực gọn: đảm bảo **không bao giờ âm tính giả** (báo `False` thì chắc chắn $$x \notin S$$), chỉ chấp nhận tỷ lệ nhỏ dương tính giả.
@@ -55,11 +55,11 @@ Một lỗi thường gặp trong thực tế là chiến dịch email gửi hai
 
 ## Cantor, Russell và bài học về định nghĩa tập hợp
 
-Georg Cantor đặt nền móng cho lý thuyết tập hợp hiện đại, và câu hỏi "phần tử có thuộc tập hay không" xuất hiện khắp nơi trong lập trình. Khi viết `SELECT DISTINCT`, hệ quản trị cơ sở dữ liệu loại bỏ các bản ghi trùng lặp trong một tập bộ; khi khai báo `type ID = string | number`, ta mô tả **hợp** của hai tập giá trị hợp lệ.
+Georg Cantor làm cơ sở cho lý thuyết tập hợp hiện đại, và câu hỏi "phần tử có thuộc tập hay không" xuất hiện khắp nơi trong lập trình. Khi viết `SELECT DISTINCT`, hệ quản trị cơ sở dữ liệu loại bỏ các bản ghi trùng lặp trong một tập bộ; khi khai báo `type ID = string | number`, ta mô tả **hợp** của hai tập giá trị hợp lệ.
 
 ![Georg Cantor]({{ site.baseurl }}/img/course/Georg_Cantor_1894.jpg)
 
-<p class="textbook-figure-caption" data-figure="4.21">Georg Cantor (1845–1918) — người đặt nền móng cho lý thuyết tập hợp.</p>
+<p class="textbook-figure-caption" data-figure="4.21">Georg Cantor (1845–1918) — người làm cơ sở cho lý thuyết tập hợp.</p>
 
 Tuy nhiên, Bertrand Russell đã chỉ ra một **nghịch lý** khi định nghĩa tập hợp một cách tự do không ràng buộc: xét tập hợp tất cả các tập hợp **không** chứa chính nó. Nếu tập hợp này chứa chính nó thì theo định nghĩa nó không được chứa chính nó; ngược lại, nếu nó không chứa chính nó thì theo định nghĩa nó lại phải chứa chính nó, dẫn đến mâu thuẫn logic.
 
@@ -293,7 +293,7 @@ Cả ba đều kiểm tra cùng một câu hỏi: một giá trị có **thuộc
 
 ## Tóm tắt
 
-- **Cantor** đặt nền móng cho khái niệm phần tử thuộc tập; **Russell** chỉ ra nguy cơ của tự tham chiếu không kiểm soát; **Codd** xây dựng cơ sở dữ liệu quan hệ dựa trên tập các bộ có cấu trúc.
+- **Cantor** làm cơ sở cho khái niệm phần tử thuộc tập; **Russell** chỉ ra nguy cơ của tự tham chiếu không kiểm soát; **Codd** xây dựng cơ sở dữ liệu quan hệ dựa trên tập các bộ có cấu trúc.
 - Trong SQL: bảng tương ứng tập các bộ; `WHERE` chọn tập con; `UNION` là phép hợp (loại trùng) khác với `UNION ALL` (đa tập); `INTERSECT` và `EXCEPT` là phép giao và hiệu; `JOIN` là tích Descartes có lọc.
 - Kiểu `set` trong Python dùng trực tiếp `|`, `&`, `-`, `in` cho các phép toán tập hợp.
 - **Bloom filter** và **bảng băm** hỗ trợ kiểm tra phần tử thuộc tập với sự đánh đổi giữa bộ nhớ, tốc độ và độ chính xác.

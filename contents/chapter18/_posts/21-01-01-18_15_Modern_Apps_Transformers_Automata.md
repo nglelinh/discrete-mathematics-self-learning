@@ -20,7 +20,7 @@ excerpt: "Bài ghi chú ứng dụng hiện đại (tiếng Việt) kết nối 
 
 Một câu hỏi cực kỳ hấp dẫn xuất hiện trong kỷ nguyên mô hình ngôn ngữ lớn (LLM): *Nếu một mạng Transformer có độ sâu cố định và độ chính xác dấu phẩy động hữu hạn, nó có thực sự "biết tính toán" như máy Turing hay thực chất chỉ là một máy trạng thái hữu hạn khổng lồ?* Các công trình nghiên cứu giai đoạn 2022–2026 đã dùng chính công cụ của Chương 18 (DFA, máy Turing, mạch ngưỡng) để đo chính xác trần năng lực của Transformer.
 
-### Kiến thức cần nhớ: Ba trụ cột nối Automata cổ điển với Transformer hiện đại
+### Kiến thức cần nhớ: Ba phần chính nối Automata cổ điển với Transformer hiện đại
 
 1. **Giới hạn của Transformer một lượt (Fixed-depth Forward Pass)**:
    Một lượt suy luận thẳng không sinh token trung gian tương ứng với mạch song song độ sâu hằng số ($$\mathrm{TC}^0$$), nên gặp khó khăn khi khái quát độ dài (length generalization) cho các bài toán theo dõi trạng thái tuần tự như kiểm tra chẵn lẻ (`PARITY`).
@@ -31,7 +31,7 @@ Một câu hỏi cực kỳ hấp dẫn xuất hiện trong kỷ nguyên mô hì
 
 Chương này phân loại các mô hình máy theo lớp ngôn ngữ mà chúng nhận dạng được. Từ năm 2021 trở lại đây, một hướng nghiên cứu song song đặt câu hỏi tương tự cho kiến trúc **transformer**. Công trình khảo sát của Strobl, Merrill, Weiss, Chiang và Angluin (*TACL*, 2024) hệ thống hóa lại các kết quả vốn thoạt nhìn có vẻ mâu thuẫn do mỗi bài báo giả định cơ chế che mặt nạ (*mask*), độ chính xác số học và giao diện encoder/decoder khác nhau.
 
-Một nhận định cô đọng từ bài khảo sát (cần đọc bài gốc để nắm đầy đủ điều kiện giả thiết): khi được phép sinh chuỗi suy nghĩ (*chain-of-thought*) hay ký hiệu nháp trung gian, mô hình dạng decoder có thể mô phỏng các lớp máy mạnh hơn; trong khi đó, mô hình chỉ có encoder với cơ chế chú ý hạn chế thường nằm trong các lớp mạch nhỏ (như $$\mathsf{AC}^0$$ hoặc $$\mathsf{TC}^0$$). Điểm cốt lõi cần ghi nhớ: các mốc **chính quy / phi ngữ cảnh / quyết định được** vẫn là thước đo chuẩn xác; không thể nói transformer “vượt phân cấp Chomsky” khi chưa chốt rõ mô hình tính toán cụ thể.
+Một nhận định cô đọng từ bài khảo sát (cần đọc bài gốc để nắm đầy đủ điều kiện giả thiết): khi được phép sinh chuỗi suy nghĩ (*chain-of-thought*) hay ký hiệu nháp trung gian, mô hình dạng decoder có thể mô phỏng các lớp máy mạnh hơn; trong khi đó, mô hình chỉ có encoder với cơ chế chú ý hạn chế thường nằm trong các lớp mạch nhỏ (như $$\mathsf{AC}^0$$ hoặc $$\mathsf{TC}^0$$). Điểm chính cần ghi nhớ: các mốc **chính quy / phi ngữ cảnh / quyết định được** vẫn là thước đo chuẩn xác; không thể nói transformer “vượt phân cấp Chomsky” khi chưa chốt rõ mô hình tính toán cụ thể.
 
 Hãy nắm vững các chứng minh cổ điển theo phong cách Sipser trước, rồi dùng bài khảo sát năm 2024 này như danh mục tài liệu đọc thêm chứ không thay thế nội dung chương.
 

@@ -27,7 +27,7 @@ Tiết 17 (45 phút) — ch07 `07_02`
 
 ---
 
-## Câu hỏi then chốt
+## Câu hỏi quan trọng
 
 Trước khi chọn công thức, hỏi **4** câu:
 
@@ -325,7 +325,7 @@ Luôn đúng: $$P(n,k) \geq C(n,k)$$ (trừ $$k = 0, 1$$).
 
 ---
 
-## Điểm then chốt
+## Điểm chính
 
 - "Chọn đội" → $$C$$
 - "Xếp hạng / gán vai trò" → $$P$$

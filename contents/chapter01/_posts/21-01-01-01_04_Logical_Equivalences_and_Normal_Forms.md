@@ -12,7 +12,7 @@ excerpt: "Trình bày khái niệm tương đương logic, các luật biến đ
 
 Khi một hàm kiểm tra điều kiện có 12 biến Boolean, bảng chân trị phình lên $$2^{12} = 4.096$$ dòng—quá lớn để kiểm tra bằng tay và quá chậm để tối ưu mạch phần cứng. Thay vào đó, các nhà toán học và trình biên dịch dùng **đại số biến đổi tương đương** (như Luật De Morgan, phân phối, hấp thụ) để rút gọn biểu thức và đưa mọi công thức về hai dạng chuẩn vàng: **CNF (Conjunctive Normal Form)** và **DNF (Disjunctive Normal Form)**.
 
-## Kiến thức cần nhớ: Bốn trụ cột của Tương đương Logic & Dạng chuẩn
+## Kiến thức cần nhớ: Bốn phần chính của Tương đương Logic & Dạng chuẩn
 
 1. **Hệ thống Luật Tương đương (Đại số Boole)**:
    Giống như các hằng đẳng thức đại số quen thuộc, bộ luật giao hoán, kết hợp, phân phối, hấp thụ ($$p \lor (p \land q) \equiv p$$), và đặc biệt **Luật De Morgan** ($$\neg(p \land q) \equiv \neg p \lor \neg q$$) cho phép biến đổi biểu thức mà bảo toàn tuyệt đối ngữ nghĩa.
@@ -415,7 +415,7 @@ $$
 
 #### Minh họa: CNF như danh sách ràng buộc
 
-Xét CNF dưới góc nhìn lập trình:
+Xét CNF dưới cách nhìn lập trình:
 
 ```python
 # CNF: (p ∨ q) ∧ (¬p ∨ r) ∧ (q ∨ ¬r)

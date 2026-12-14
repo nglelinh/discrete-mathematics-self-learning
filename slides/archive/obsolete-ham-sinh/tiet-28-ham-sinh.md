@@ -25,7 +25,7 @@ Tiết 28 (45 phút) — Generating Functions
 
 ---
 
-## Ý tưởng cốt lõi
+## Ý chính
 
 **Hàm sinh** (Generating Function) **gói cả dãy** $$a_0, a_1, a_2, \ldots$$ vào **một biểu thức** duy nhất.
 
@@ -185,7 +185,7 @@ Viết hàm sinh tổng giá trị $$n$$ và giải thích hệ số $$x^{10}$$.
 - **Hàm sinh**: $$G(x) = \sum a_n x^{n}$$, $$[x^{n}]G(x) = a_n$$
 - **Chuỗi hình thức**: thao tác hệ số, không cần hội tụ
 - **Cộng, nhân, dịch** phản ánh cấu trúc đếm và truy hồi
-- **Nhân chuỗi** = tích tổ hợp (convolution) — cốt lõi bài đếm
+- **Nhân chuỗi** = tích tổ hợp (convolution) — chính bài đếm
 
 ---
 

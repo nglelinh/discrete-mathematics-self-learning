@@ -25,7 +25,7 @@ excerpt: "Mô hình hóa bài toán quyết định dưới dạng ngôn ngữ h
 
 Một bài toán *giải được* về mặt lý thuyết không có nghĩa là nó *giải được trong thực tế*. Nếu một thuật toán cần $$2^{100}$$ phép tính, ngay cả khi ghép toàn bộ siêu máy tính trên Trái Đất lại chạy từ vụ nổ Big Bang tới nay cũng chưa tính xong! Chương 20 mở ra **Lý thuyết Độ phức tạp Tính toán**: ranh giới giữa những gì thực sự khả thi trong thời gian đa thức (lớp $$P$$) và bức tường hàm mũ.
 
-## Kiến thức cần nhớ: Ba trụ cột của Bài toán Quyết định & Thời gian Đa thức
+## Kiến thức cần nhớ: Ba phần chính của Bài toán Quyết định & Thời gian Đa thức
 
 1. **Mã hóa đầu vào (Binary Encoding) & Kích thước $$n = \vert \langle x \rangle \vert$$**:
    Độ phức tạp luôn đo theo **số bit** biểu diễn đầu vào chứ không phải giá trị số học của nó. Ví dụ số nguyên $$N$$ chỉ cần $$n = \lceil \log_2 N \rceil$$ bit — nên thuật toán thử chia $$\sqrt{N} = 2^{n/2}$$ thực chất là **hàm mũ** theo kích thước đầu vào!

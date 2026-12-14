@@ -23,7 +23,7 @@ excerpt: "Định nghĩa hình thức máy Turing bộ 7, cấu hình và bướ
 
 Năm 1936, khi máy tính điện tử còn chưa ra đời, Alan Turing ngồi tự hỏi: *"Một người tính toán cầm bút chì và cuốn vở kẻ ô có thể làm được những phép tính nào?"* Để trả lời câu hỏi đó, ông rút gọn toàn bộ hành động tính toán của con người thành một thiết bị cực kỳ tối giản: một cuộn băng giấy dài vô hạn chia thành từng ô, một đầu đọc/ghi chỉ di chuyển từng ô sang trái hoặc phải, và một bảng quy tắc hữu hạn. Điều đáng chú ý là mô hình tưởng chừng đơn giản ấy lại mạnh ngang ngửa với mọi siêu máy tính hiện đại ngày nay.
 
-## Kiến thức cần nhớ: Ba trụ cột của Máy Turing
+## Kiến thức cần nhớ: Ba phần chính của Máy Turing
 
 1. **Bộ nhớ đọc/ghi không giới hạn (Băng vô hạn)**:
    Khác với DFA (chỉ nhớ trạng thái hữu hạn) hay PDA (chỉ chạm được đỉnh ngăn xếp LIFO), máy Turing có thể đi tới đi lui tùy ý trên băng, ghi đè kết quả trung gian và dùng chính băng làm bộ nhớ nháp không giới hạn.

@@ -9,7 +9,7 @@ lang: en
 excerpt: "Sự tương đương giữa biểu thức chính quy, ε-NFA, NFA và DFA; phép dựng Thompson và phương pháp loại bỏ trạng thái."
 ---
 
-> **Câu chuyện mở đầu:** Bên tay trái ta có **DFA/NFA** — những cỗ máy trạng thái cơ khí chạy bằng sơ đồ mũi tên. Bên tay phải ta có **Biểu thức Chính quy** — những công thức đại số thuần túy chỉ dùng `+`, `·`, `*`. Năm 1956, Stephen Kleene chứng minh một định lý hợp nhất kinh điển: **hai thế giới tưởng chừng khác hẳn nhau đó định nghĩa CHÍNH XÁC CÙNG MỘT LỚP NGÔN NGỮ**! Và hai thuật toán chuyển đổi hai chiều — **Thompson** (Regex $$\to \varepsilon$$-NFA) và **Khử trạng thái** (DFA $$\to$$ Regex) — chính là trái tim của mọi bộ máy Regex hiện đại!
+> **Câu chuyện mở đầu:** Bên tay trái ta có **DFA/NFA** — những cỗ máy trạng thái cơ khí chạy bằng sơ đồ mũi tên. Bên tay phải ta có **Biểu thức Chính quy** — những công thức đại số thuần túy chỉ dùng `+`, `·`, `*`. Năm 1956, Stephen Kleene chứng minh một định lý hợp nhất kinh điển: **hai thế giới tưởng chừng khác hẳn nhau đó định nghĩa CHÍNH XÁC CÙNG MỘT LỚP NGÔN NGỮ**! Và hai thuật toán chuyển đổi hai chiều — **Thompson** (Regex $$\to \varepsilon$$-NFA) và **Khử trạng thái** (DFA $$\to$$ Regex) — chính là phần chính của mọi bộ máy Regex hiện đại!
 
 <div class="textbook-epigraph" markdown="1">
 

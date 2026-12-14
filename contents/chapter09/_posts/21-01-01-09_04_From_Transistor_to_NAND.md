@@ -106,7 +106,7 @@ Video dài 2 phút 51 giây (chưa có lời dẫn): từ công tắc (transisto
 
 Ở bài Year 2038, chúng ta đã xét bù hai trên công thức: cộng 1 vào cực đại 32-bit có dấu khiến timestamp lùi về năm 1901. Trên breadboard, Ben Eater dùng số **không dấu** để người xem dễ theo dõi chuỗi bit nhớ lan truyền qua các đèn LED từ bit thấp lên bit cao. CPU thực tế dùng **chính mạch cộng không dấu đó**; khác biệt nằm ở tầng tập lệnh (ISA), nơi CPU diễn giải bit cao nhất là bit dấu và bật cờ tràn (overflow flag) khi cộng hai số dương mà kết quả lại mang bit dấu 1.
 
-Xét ví dụ 8-bit để thấy rõ: cực đại không dấu là `11111111` (255), cộng 1 cho ra `00000000` (0) và bỏ bit nhớ ra ngoài. Với mẫu bit `01111111` (127), cộng thêm 1 cho ra `10000000`: nếu đọc **không dấu** thì giá trị là 128, nhưng nếu đọc theo **bù hai** thì đó là −128. **Cùng một mạch cộng nhưng khác quy ước đọc** — đây là cầu nối trực tiếp giữa đèn LED trên breadboard và rủi ro Year 2038 trên firmware PLC mà Lan ghi vào sổ quản lý rủi ro.
+Xét ví dụ 8-bit để thấy rõ: cực đại không dấu là `11111111` (255), cộng 1 cho ra `00000000` (0) và bỏ bit nhớ ra ngoài. Với mẫu bit `01111111` (127), cộng thêm 1 cho ra `10000000`: nếu đọc **không dấu** thì giá trị là 128, nhưng nếu đọc theo **bù hai** thì đó là −128. **Cùng một mạch cộng nhưng khác quy ước đọc** — đây là liên kết trực tiếp giữa đèn LED trên breadboard và rủi ro Year 2038 trên firmware PLC mà Lan ghi vào sổ quản lý rủi ro.
 
 Khi xem lại video về ALU của Ben Eater sau khi đọc bài viết trên Planet Mainframe, Lan nhận ra sự kiện phần cứng đằng sau bài `09_03`: hai số dương cộng với nhau làm bit dấu bật từ 0 lên 1. Mạch silicon không biết đến khái niệm “năm 2038”; nó chỉ thực hiện đúng quy tắc lan truyền bit nhớ.
 
@@ -135,7 +135,7 @@ Gọi $$A = a_1 a_0 = 11_2$$, $$B = b_1 b_0 = 10_2$$.
   - Bit nhớ ra $$c_2 = (a_1 \cdot b_1) + c_1 \cdot (a_1 \oplus b_1) = (1 \cdot 1) + 0 = 1$$.
 - **Kết quả ghép lại:** $$c_2 s_1 s_0 = 101_2 = 4 + 0 + 1 = 5$$. Hoàn toàn khớp với số học thông thường!
 
-### Giải thích: Cầu nối 4 tầng từ vật lý đến chương trình máy tính
+### Giải thích: Liên kết 4 tầng từ vật lý đến chương trình máy tính
 1. **Bước 1 — Vật lý rời rạc hóa điện áp:** Transistor biến điện áp tương tự (0V / 5V) thành hai ký hiệu rời rạc `0` và `1`, giúp loại bỏ nhiễu nhỏ ở mỗi tầng mạch.
 2. **Bước 2 — Đại số Boole tạo khối tính toán:** Nhờ tính đầy đủ hàm của NAND, mọi bảng chân trị hữu hạn — kể cả bộ cộng `Sum = A XOR B` và `Carry = A AND B` — đều đóng gói được thành mạch tổ hợp.
 3. **Bước 3 — Vòng phản hồi tạo ra trí nhớ:** Khi nối đầu ra cổng NAND quay ngược về đầu vào cổng bên cạnh (SR latch), mạch giữ nguyên bit `0` hoặc `1` ngay cả khi tín hiệu kích đã ngắt — biến mạch logic thành thanh ghi và RAM.

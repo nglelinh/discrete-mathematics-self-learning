@@ -43,7 +43,7 @@ Trong một hệ thống biên dịch (build system), mô-đun $$B$$ chỉ đư�
 ## Kiến thức cần nhớ: DAG và Hai Thuật toán Sắp xếp Topo Kinh điển
 
 ### 1. Điều kiện Cần và Đủ để tồn tại Sắp xếp Topo
-- **Định lý cốt lõi:** Một đồ thị có hướng $$G$$ có thứ tự sắp xếp topo (mọi cạnh $$u \to v$$ đều có $$u$$ đứng trước $$v$$) **khi và chỉ khi $$G$$ là một DAG** (không chứa bất kỳ chu trình có hướng nào!).
+- **Định lý chính:** Một đồ thị có hướng $$G$$ có thứ tự sắp xếp topo (mọi cạnh $$u \to v$$ đều có $$u$$ đứng trước $$v$$) **khi và chỉ khi $$G$$ là một DAG** (không chứa bất kỳ chu trình có hướng nào!).
 
 ### 2. Hai thuật toán tuyến tính $$O(V + E)$$
 - **Thuật toán Kahn (Dựa trên Bậc vào — BFS/Queue):** Lặp lại việc rút một đỉnh có `in-degree = 0` (không còn điều kiện tiên quyết nào!), ghi vào kết quả và giảm bậc vào của các đỉnh kề đi 1. Nếu cuối cùng xuất ra ít hơn $$V$$ đỉnh $$\implies$$ **đồ thị chắc chắn có chu trình**!

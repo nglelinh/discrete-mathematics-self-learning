@@ -41,7 +41,7 @@ Số học modulo cung cấp công cụ tính toán trên các lớp số dư, c
 
 </div>
 
-## Kiến thức cần nhớ: Mật mã học Hiện đại dựa trên những trụ cột nào?
+## Kiến thức cần nhớ: Mật mã học Hiện đại dựa trên những phần chính nào?
 
 ### 1. Mật mã Đối xứng (Symmetric) vs. Bất đối xứng (Public-Key)
 - **Đối xứng (Caesar, Affine, AES):** Dùng **chung 1 khóa** để mã hóa và giải mã — siêu nhanh cho dữ liệu lớn, nhưng khó trao đổi khóa qua mạng công cộng.

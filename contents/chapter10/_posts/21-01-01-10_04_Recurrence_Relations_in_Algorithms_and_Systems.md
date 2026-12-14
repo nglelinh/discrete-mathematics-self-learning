@@ -23,7 +23,7 @@ Nếu ba bài đầu của Chương 10 trang bị cho bạn bộ công cụ đ�
 
 ---
 
-## Phần 1: Góc nhìn lịch sử — Fibonacci và bài toán đôi thỏ
+## Phần 1: Cách nhìn lịch sử — Fibonacci và bài toán đôi thỏ
 
 ### Bài toán Fibonacci
 
@@ -40,7 +40,7 @@ Giá trị sâu xa của bài toán không chỉ nằm ở bản thân dãy số
 
 ### Tư duy truy hồi là tư duy cấu trúc
 
-Rất nhiều hiện tượng trong tự nhiên, kinh tế và khoa học máy tính rất khó diễn tả nếu xét từng thời điểm tách rời nhau. Ngược lại, chúng trở nên rõ ràng và gọn gàng hơn nhiều khi được mô tả bằng một quy luật chuyển tiếp: *"Giá trị tiếp theo phụ thuộc vào một vài giá trị trước đó."* Chính vì vậy, hệ thức truy hồi trở thành cầu nối giữa việc nhận diện quy luật (pattern) và dự đoán hành vi hệ thống (prediction).
+Rất nhiều hiện tượng trong tự nhiên, kinh tế và khoa học máy tính rất khó diễn tả nếu xét từng thời điểm tách rời nhau. Ngược lại, chúng trở nên rõ ràng và gọn gàng hơn nhiều khi được mô tả bằng một quy luật chuyển tiếp: *"Giá trị tiếp theo phụ thuộc vào một vài giá trị trước đó."* Chính vì vậy, hệ thức truy hồi trở thành liên kết giữa việc nhận diện quy luật (pattern) và dự đoán hành vi hệ thống (prediction).
 
 ![Xoắn ốc Fibonacci]({{ site.baseurl }}/img/course/Fibonacci_spiral.svg)
 
@@ -133,7 +133,7 @@ def fib(n):
     return memo[n]
 ```
 
-Đây chính là cốt lõi của quy hoạch động (dynamic programming): giữ nguyên công thức truy hồi, nhưng bổ sung bộ nhớ để tránh tính toán dư thừa.
+Đây chính là phần chính của quy hoạch động (dynamic programming): giữ nguyên công thức truy hồi, nhưng bổ sung bộ nhớ để tránh tính toán dư thừa.
 
 ### Quy hoạch động trong thực tế
 
@@ -181,7 +181,7 @@ $$
 
 ### Từ sinh thái học đến tăng trưởng người dùng (User Growth)
 
-Trong lĩnh vực sản phẩm số (digital products), cách tư duy tương tự được dùng để mô hình hóa các chỉ số cốt lõi như:
+Trong lĩnh vực sản phẩm số (digital products), cách tư duy tương tự được dùng để mô hình hóa các chỉ số chính như:
 
 - Lượng người dùng hoạt động (active users).
 - Tỷ lệ giữ chân người dùng (retention) và tỷ lệ rời bỏ (churn).
@@ -212,7 +212,7 @@ $$
 
 ### Ý nghĩa đối với sinh viên Khoa học Máy tính
 
-Dù không phải ai cũng đi sâu vào xử lý tín hiệu, góc nhìn này vẫn rất giá trị trong thiết kế hệ thống nói chung:
+Dù không phải ai cũng đi sâu vào xử lý tín hiệu, cách nhìn này vẫn rất giá trị trong thiết kế hệ thống nói chung:
 
 - Hệ thống có trạng thái (stateful) luôn chịu ảnh hưởng từ lịch sử vận hành.
 - Tính ổn định (stability) của hệ thống phụ thuộc trực tiếp vào độ lớn các hệ số (như mô-đun nghiệm đặc trưng $$\rho$$ đã học ở Bài 10.2).
@@ -236,7 +236,7 @@ Hệ thức truy hồi chính là ngôn ngữ toán học để mô tả những
 
 ## Kết luận
 
-Từ bài toán đôi thỏ của Fibonacci đến Định lý Thợ, quy hoạch động, mô hình tăng trưởng người dùng và bộ lọc IIR, hệ thức truy hồi mang lại một góc nhìn sâu sắc về cấu trúc lặp và sự phụ thuộc theo thời gian. Trong khoa học máy tính, đây là năng lực quan trọng giúp kỹ sư nhìn thấy quy luật tổng thể đằng sau một quá trình, thay vì chỉ quan sát rời rạc từng bước thực thi.
+Từ bài toán đôi thỏ của Fibonacci đến Định lý Thợ, quy hoạch động, mô hình tăng trưởng người dùng và bộ lọc IIR, hệ thức truy hồi mang lại một cách nhìn sâu sắc về cấu trúc lặp và sự phụ thuộc theo thời gian. Trong khoa học máy tính, đây là năng lực quan trọng giúp kỹ sư nhìn thấy quy luật tổng thể đằng sau một quá trình, thay vì chỉ quan sát rời rạc từng bước thực thi.
 
 ---
 
@@ -265,7 +265,7 @@ Hệ thức truy hồi: $$y_n = 0{,}5 x_n + 0{,}5 y_{n-1}$$ với $$y_0 = 0$$. G
   $$w_2 = 1 + 1 = 2, \quad w_3 = 2 + 1 = 3, \quad w_4 = 3 + 2 = 5, \quad w_5 = 5 + 3 = 8\text{ cách.}$$
 - Trong khi đó, đệ quy thuần không lưu bảng phải gọi lại $$w_2$$ tới 3 lần và tổng số lời gọi bùng nổ theo $$O(\varphi^n)$$ với $$\varphi \approx 1{,}618$$.
 
-### Giải thích: Ba góc nhìn thống nhất của tư duy truy hồi trong kỹ thuật
+### Giải thích: Ba cách nhìn thống nhất của tư duy truy hồi trong kỹ thuật
 1. **Bước 1 — Dùng truy hồi để đo chi phí thuật toán:** Khi thấy hàm gọi lại chính nó trên nửa dữ liệu, viết ngay $$T(n) = aT(n/b) + f(n)$$ để biết liệu thuật toán thuộc $$O(n)$$, $$O(n\log n)$$ hay $$O(n^2)$$.
 2. **Bước 2 — Dùng truy hồi để thiết kế thuật toán (DP):** Nếu bài toán tối ưu có cấu trúc con tối ưu, viết công thức truy hồi trước rồi biến nó thành vòng lặp điền bảng — tránh sa lầy vào chi tiết cài đặt quá sớm.
 3. **Bước 3 — Dùng nghiệm đặc trưng để kiểm tra độ ổn định hệ thống:** Trong bộ lọc IIR, chuỗi tăng trưởng người dùng hay kiến trúc AI tuần tự, điều kiện $$\vert r_{\max} \vert < 1$$ đảm bảo nhiễu quá khứ tắt dần thay vì làm mất ổn định hệ thống.

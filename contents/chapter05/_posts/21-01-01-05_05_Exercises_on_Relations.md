@@ -46,7 +46,7 @@ Việc luyện tập trên nhiều dạng bài khác nhau giúp hệ thống hó
 **Từ khóa**: luyện tập quan hệ, quan hệ tương đương, thứ tự bộ phận, bao đóng, thuật toán Warshall.
 </div>
 
-## Ôn tập khái niệm cốt lõi
+## Ôn tập khái niệm chính
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa**: Một quan hệ $$R$$ từ tập $$A$$ đến tập $$B$$ là một tập con của tích Descartes $$A\times B$$. Khi $$A=B$$, ta nói $$R$$ là một quan hệ trên $$A$$.

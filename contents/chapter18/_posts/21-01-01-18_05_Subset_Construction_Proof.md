@@ -35,7 +35,7 @@ excerpt: "Định lý tương đương Rabin–Scott giữa NFA và DFA, chứng
 
 ## Kiến thức cần nhớ: Thuật toán Xây dựng Tập con (Rabin–Scott, 1959)
 
-### 1. Ý tưởng Cốt lõi: Trạng thái của DFA = Tập con trạng thái của NFA ($$Q_D = \mathcal{P}(Q_N)$$)
+### 1. Ý chính: Trạng thái của DFA = Tập con trạng thái của NFA ($$Q_D = \mathcal{P}(Q_N)$$)
 - **Trạng thái khởi đầu:** $$q_{0D} = \{q_0\}$$ (hoặc $$\mathrm{ECLOSE}(q_0)$$ nếu có $$\varepsilon$$).
 - **Hàm chuyển tất định:** $$\delta_D(S, a) = \bigcup_{p \in S} \delta_N(p, a)$$ (luôn xác định duy nhất một tập con $$S' \in \mathcal{P}(Q_N)$$!).
 - **Tập kết thúc:** $$F_D = \{S \subseteq Q_N : S \cap F_N \neq \emptyset\}$$.

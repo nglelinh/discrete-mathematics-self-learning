@@ -280,7 +280,7 @@ Mô tả bằng hợp thành / bao đóng bắc cầu.
 
 ## Liên hệ
 
-**Điểm then chốt**: Hợp thành ≠ hợp tập — thứ tự và đỉnh trung gian quan trọng.
+**Điểm chính**: Hợp thành ≠ hợp tập — thứ tự và đỉnh trung gian quan trọng.
 
 **Liên hệ**:
 - Tiết 12: tương đương = bao đóng phản xạ-đối xứng-bắc cầu

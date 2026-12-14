@@ -18,9 +18,9 @@ excerpt: "Đại số logic trên {0,1}, hệ tiên đề Huntington, các hằn
 </div>
 
 
-Năm 1854, George Boole xuất bản cuốn *The Laws of Thought* với tham vọng biến suy luận logic thành phép tính đại số — khi ấy chưa ai nghĩ đến máy tính điện tử. Gần một thế kỷ sau (1937), chàng sinh viên 21 tuổi Claude Shannon nhận ra trong luận văn thạc sĩ của mình rằng toàn bộ hệ tiên đề khô khan của Boole lại mô tả **chính xác từng công tắc rơ-le đóng–mở** của mạch điện số. Từ đó, đại số Boole trở thành nền móng toán học trực tiếp của mọi bộ vi xử lý trên Trái Đất.
+Năm 1854, George Boole xuất bản cuốn *The Laws of Thought* với tham vọng biến suy luận logic thành phép tính đại số — khi ấy chưa ai nghĩ đến máy tính điện tử. Gần một thế kỷ sau (1937), chàng sinh viên 21 tuổi Claude Shannon nhận ra trong luận văn thạc sĩ của mình rằng toàn bộ hệ tiên đề khô khan của Boole lại mô tả **chính xác từng công tắc rơ-le đóng–mở** của mạch điện số. Từ đó, đại số Boole trở thành cơ sở toán học trực tiếp của mọi bộ vi xử lý trên Trái Đất.
 
-**Mạch bài học:** Đại số logic nhị phân $$B = \{0, 1\}$$ $$\longrightarrow$$ định nghĩa tiên đề của **Đại số Boole trừu tượng** $$\longrightarrow$$ bộ **hằng đẳng thức rút gọn** (hấp thụ, De Morgan, phân phối kép) $$\longrightarrow$$ **Nguyên lý Đối ngẫu (Duality Principle)** nhân đôi mọi định lý miễn phí và cầu nối sang mạch logic.
+**Mạch bài học:** Đại số logic nhị phân $$B = \{0, 1\}$$ $$\longrightarrow$$ định nghĩa tiên đề của **Đại số Boole trừu tượng** $$\longrightarrow$$ bộ **hằng đẳng thức rút gọn** (hấp thụ, De Morgan, phân phối kép) $$\longrightarrow$$ **Nguyên lý Đối ngẫu (Duality Principle)** nhân đôi mọi định lý miễn phí và chuyển sang mạch logic.
 
 ## Kiến thức cần nhớ: Đại số Boole trừu tượng khác gì đại số số thực thông thường?
 
@@ -32,7 +32,7 @@ Năm 1854, George Boole xuất bản cuốn *The Laws of Thought* với tham v�
 
 ![George Boole]({{ site.baseurl }}/img/course/George_Boole.jpg)
 
-<p class="textbook-figure-caption" data-figure="13.1">George Boole (1815–1864), người đặt nền móng đại số cho logic.</p>
+<p class="textbook-figure-caption" data-figure="13.1">George Boole (1815–1864), người xây dựng cơ sở đại số cho logic.</p>
 
 ## Mục tiêu học tập
 

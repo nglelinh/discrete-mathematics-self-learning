@@ -12,7 +12,7 @@ excerpt: "Bài đọc mở rộng phân tích vai trò của nguyên lý Dirichl
 
 Mỗi vài năm trên Internet lại xuất hiện một startup quảng cáo *"thuật toán nén không mất mát thần kỳ, nén MỌI tệp tin xuống còn một nửa kích thước — thậm chí nén đi nén lại nhiều lần!"*. Bạn không cần đọc một dòng code nào của họ để biết chắc chắn 100% đó là trò lừa đảo: chỉ cần đúng **hai dòng Nguyên lý Chuồng chim** của Dirichlet năm 1834!
 
-**Mạch bài học:** Kiến thức cần nhớ (tính tất yếu của va chạm băm, giới hạn nén không mất mát, khoảng cách Hamming trong mã sửa lỗi) → Bốn trụ cột ứng dụng trong Khoa học Máy tính → Ví dụ tính tay làm từng bước: đếm số tệp 8-bit so với tất cả tệp ngắn hơn (256 vs. 255!) và mã Hamming(7,4) → Giải thích: 3 bước dùng Dirichlet thiết lập giới hạn vật lý của tin học → Bài tập.
+**Mạch bài học:** Kiến thức cần nhớ (tính tất yếu của va chạm băm, giới hạn nén không mất mát, khoảng cách Hamming trong mã sửa lỗi) → Bốn phần chính ứng dụng trong Khoa học Máy tính → Ví dụ tính tay làm từng bước: đếm số tệp 8-bit so với tất cả tệp ngắn hơn (256 vs. 255!) và mã Hamming(7,4) → Giải thích: 3 bước dùng Dirichlet thiết lập giới hạn vật lý của tin học → Bài tập.
 
 ## Kiến thức cần nhớ: Ba giới hạn bất khả vượt của Tin học từ Nguyên lý Dirichlet
 
@@ -66,7 +66,7 @@ Mục tiêu của kỹ sư không phải là “triệt tiêu hoàn toàn va ch�
 
 ### Bảng băm trong thực tế
 
-Trong các bảng băm (hash tables), va chạm được xử lý bằng kỹ thuật nối kết (chaining), địa chỉ mở (open addressing) hoặc các chiến lược phân giải khác. Nguyên lý chuồng chim giải thích ngay từ đầu vì sao xử lý va chạm không phải là một trường hợp ngoại lệ phụ, mà là thành phần cốt lõi trong thiết kế cấu trúc dữ liệu này.
+Trong các bảng băm (hash tables), va chạm được xử lý bằng kỹ thuật nối kết (chaining), địa chỉ mở (open addressing) hoặc các chiến lược phân giải khác. Nguyên lý chuồng chim giải thích ngay từ đầu vì sao xử lý va chạm không phải là một trường hợp ngoại lệ phụ, mà là thành phần chính trong thiết kế cấu trúc dữ liệu này.
 
 ![Nguyên lý chuồng chim — hash collision]({{ site.baseurl }}/img/course/Pigeonhole.jpg)
 
@@ -113,7 +113,7 @@ Không gian các chuỗi nhận được có kích thước lớn, trong khi s�
 
 ### Từ bit chẵn lẻ đến lý thuyết mã hóa
 
-Các bộ mã mạnh hơn như Hamming, Reed–Solomon hay LDPC đều giải quyết cùng một bài toán cốt lõi: với một lượng bit dư thừa hữu hạn, ta có thể phân tách không gian lỗi đến mức nào? Phía sau các cận lý thuyết của mã sửa lỗi vẫn là lập luận chuồng chim so sánh số mẫu lỗi cần phân biệt với số trạng thái kiểm tra sẵn có.
+Các bộ mã mạnh hơn như Hamming, Reed–Solomon hay LDPC đều giải quyết cùng một bài toán chính: với một lượng bit dư thừa hữu hạn, ta có thể phân tách không gian lỗi đến mức nào? Phía sau các cận lý thuyết của mã sửa lỗi vẫn là lập luận chuồng chim so sánh số mẫu lỗi cần phân biệt với số trạng thái kiểm tra sẵn có.
 
 ![Cây quyết định — phân tách không gian lỗi]({{ site.baseurl }}/img/course/Decision_tree.svg)
 

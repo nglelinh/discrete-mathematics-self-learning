@@ -282,7 +282,7 @@ $$
 F = (x + y + z)(x + y' + z')(x' + y + z')(x' + y' + z).
 $$
 
-Hai dạng chuẩn cùng mô tả một hàm duy nhất nhưng theo hai góc nhìn bù nhau:
+Hai dạng chuẩn cùng mô tả một hàm duy nhất nhưng theo hai cách nhìn bù nhau:
 
 - **SOP** (tổng các tích) tập trung vào các hàng có $$F = 1$$.
 - **POS** (tích các tổng) tập trung vào các hàng có $$F = 0$$.

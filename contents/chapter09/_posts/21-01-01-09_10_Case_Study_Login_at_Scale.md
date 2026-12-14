@@ -13,7 +13,7 @@ Trong các môn học lý thuyết, từng khái niệm toán rời rạc thư�
 
 **Mạch bài học:** Chẩn đoán đồng thời **5 sự cố thực chiến** trên hệ thống đăng nhập TaskFlow $$\longrightarrow$$ truy vết từng sự cố về đúng công cụ toán rời rạc gốc $$\longrightarrow$$ hợp nhất thành bản thiết kế kiến trúc chịu tải bền vững.
 
-## Kiến thức cần nhớ: Năm trụ cột toán rời rạc hội tụ trong một luồng đăng nhập
+## Kiến thức cần nhớ: Năm phần chính toán rời rạc hội tụ trong một luồng đăng nhập
 
 - **Hàng đợi & Tổ hợp cấu hình (Queueing & Combinatorics):** Định luật Little ($$L = \lambda W$$) định cỡ pool kết nối DB thay vì đoán theo DAU; còn kiểm thử Pairwise cắt bùng nổ tổ hợp $$N = \prod v_i$$ của ma trận trình duyệt–OS–ngôn ngữ–OAuth xuống tập ca kiểm thử chạy kịp trong CI/CD.
 - **Xác suất va chạm & Mã hóa nhị phân (Birthday Bound & Encoding):** Ngưỡng va chạm $$\approx 1{,}177\sqrt{D}$$ bác bỏ việc dùng `INT32` cho `session_id` (buộc dùng 128-bit/UUID v4); còn chuẩn mã hóa **UTF-8 đồng nhất end-to-end** chặn đứng lỗi `????` khi chuỗi đa ngôn ngữ đi qua nhiều tầng ứng dụng–CSDL.

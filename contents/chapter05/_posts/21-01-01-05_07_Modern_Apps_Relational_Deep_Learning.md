@@ -21,7 +21,7 @@ Trong suốt nhiều thập kỷ, mỗi khi muốn đưa dữ liệu doanh nghi�
 
 ![Học sâu Quan hệ trên Cơ sở dữ liệu Đa bảng]({{ site.baseurl }}/img/course/relational_dl_schema.svg)
 
-## Kiến thức cần nhớ: Ba trụ cột của Học sâu Quan hệ (Relational Deep Learning)
+## Kiến thức cần nhớ: Ba phần chính của Học sâu Quan hệ (Relational Deep Learning)
 
 1. **Từ bảng phẳng (Flat Table) sang Đồ thị Quan hệ Dị thể (Heterogeneous Graph)**:
    Mỗi dòng dữ liệu trong bảng là một **đỉnh** (có kiểu theo tên bảng: Khách hàng, Đơn hàng, Sản phẩm), còn mỗi liên kết khóa chính–khóa ngoại $$R_{\text{FK}} \subseteq T_{\text{con}} \times T_{\text{cha}}$$ là một **cung có hướng**.

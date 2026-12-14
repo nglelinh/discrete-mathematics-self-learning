@@ -29,7 +29,7 @@ Tổng hợp và làm bài tập khó từ 3 phần chính.
 
 # Chiều sâu & Liên hệ (Tổng hợp)
 
-**Các định lý cốt lõi cần nắm**:
+**Các định lý chính cần nắm**:
 - Tương đương logic.
 - Quy tắc suy diễn.
 - Nguyên lý đếm.

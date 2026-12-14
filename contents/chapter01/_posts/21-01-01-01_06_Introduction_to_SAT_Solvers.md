@@ -12,12 +12,12 @@ excerpt: "Giới thiệu bài toán thỏa mãn Boolean (SAT), vai trò của d�
 
 Trên lý thuyết độ phức tạp tính toán, bài toán **Thỏa mãn Boolean (SAT)** là "ông tổ" của lớp bài toán **NP-đầy đủ** (Định lý Cook–Levin, 1971): trong trường hợp xấu nhất không có thuật toán đa thức nào được biết để giải nó. Thế nhưng trong thực tế kỹ thuật ngày nay, các bộ giải **SAT Solver hiện đại** (MiniSat, Kissat, CaDiCaL, Z3) giải gọn những công thức có **hàng trăm nghìn biến và hàng triệu mệnh đề** chỉ trong vài giây—từ giải xung đột gói phần mềm (`apt`, `cargo`, `uv`), lập lịch bay cho đến kiểm chứng chip Intel/AMD!
 
-## Kiến thức cần nhớ: Bốn trụ cột biến bài toán NP-đầy đủ thành công cụ thực chiến
+## Kiến thức cần nhớ: Bốn phần chính biến bài toán NP-đầy đủ thành công cụ thực chiến
 
 1. **Định nghĩa SAT & Định dạng chuẩn CNF (DIMACS)**:
    SAT hỏi: *Có tồn tại phép gán `True`/`False` cho các biến sao cho toàn bộ công thức CNF đều Đúng không?* Nếu có, trả về **SAT** kèm nghiệm (model); nếu không tồn tại phép gán nào, trả về **UNSAT** kèm chứng minh bác bỏ.
 
-2. **Lan truyền đơn vị (Unit Propagation) — Trái tim của DPLL**:
+2. **Lan truyền đơn vị (Unit Propagation) — Phần chính của DPLL**:
    Nếu một mệnh đề trong CNF chỉ còn đúng **1 literal chưa gán** (mệnh đề đơn vị, ví dụ $$(\neg x_3)$$), ta **bắt buộc** phải gán $$x_3 = \text{False}$$ mà không cần rẽ nhánh đoán thử. Một phép gán cưỡng bức như vậy thường kéo theo hiệu ứng domino giải hàng trăm biến kế tiếp!
 
 3. **CDCL (Conflict-Driven Clause Learning)**:
@@ -135,7 +135,7 @@ Như đã trình bày ở Mục 1.4, mọi công thức Boolean đều có thể
 2. **Dễ phát hiện mâu thuẫn**: Nếu xuất hiện đồng thời clause $$(p)$$ và $$(\neg p)$$ thì công thức chắc chắn không thỏa mãn.
 3. **Hỗ trợ lan truyền đơn vị (unit propagation)**: Nếu một clause chỉ còn đúng 1 literal chưa gán, ta buộc phải gán giá trị làm literal đó đúng.
 
-### Minh họa: CNF dưới góc nhìn ràng buộc
+### Minh họa: CNF dưới cách nhìn ràng buộc
 
 ```python
 # CNF: (p ∨ q) ∧ (¬p ∨ r) ∧ (q ∨ ¬r)
@@ -203,7 +203,7 @@ def sat_backtracking(clauses, vars, assignment):
 
 ### DPLL (Davis–Putnam–Logemann–Loveland)
 
-DPLL cải tiến thuật toán quay lui bằng hai kỹ thuật then chốt:
+DPLL cải tiến thuật toán quay lui bằng hai kỹ thuật Điểm chính:
 
 1. **Unit Propagation (lan truyền đơn vị)**: Nếu một clause chỉ còn 1 literal chưa gán, buộc phải gán giá trị làm literal đó đúng.
 2. **Pure Literal Elimination (loại bỏ literal thuần)**: Nếu một biến chỉ xuất hiện dưới một dạng duy nhất (chỉ khẳng định hoặc chỉ phủ định) trong toàn bộ công thức, có thể gán ngay giá trị làm các clause chứa nó đều đúng.

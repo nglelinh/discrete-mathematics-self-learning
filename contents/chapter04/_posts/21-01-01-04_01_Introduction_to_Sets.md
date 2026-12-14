@@ -20,9 +20,9 @@ excerpt: "Giới thiệu các khái niệm nền tảng của lý thuyết tập
 
 Trong chương này, chúng ta xây dựng **lý thuyết tập hợp** — nền tảng của toán học rời rạc và khoa học máy tính. Khi viết truy vấn SQL, lọc người dùng theo vai trò, lưu danh sách các nút đã duyệt trong thuật toán, hay mô tả tập ký tự hợp lệ của trình phân tích cú pháp, ta đều đang làm việc với cùng một khái niệm: **tập hợp**. Tập hợp giúp xác định rạch ròi phần tử nào thuộc nhóm và phần tử nào không — đó là ngôn ngữ cơ sở của dữ liệu, quan hệ, hàm số, xác suất và đồ thị. Nếu thiếu tư duy tập hợp, các phát biểu kỹ thuật dễ trở nên mơ hồ; hai điều kiện trông tương tự nhau có thể cho kết quả khác hẳn chỉ vì miền giá trị khác nhau. Mục 4.1 bắt đầu từ khái niệm phần tử, ký hiệu, cách biểu diễn và các loại tập hợp quen thuộc.
 
-Mọi đối tượng trong toán học rời rạc—từ đồ thị, quan hệ, hàm số, bảng cơ sở dữ liệu cho đến kiểu `HashSet`/`set` trong lập trình—đều được xây dựng từ một viên gạch nền duy nhất: **Tập hợp (Set)**. Một tập hợp đơn giản là một bộ sưu tập không phân biệt thứ tự và không lặp lại các phần tử phân biệt.
+Mọi đối tượng trong toán học rời rạc—từ đồ thị, quan hệ, hàm số, bảng cơ sở dữ liệu cho đến kiểu `HashSet`/`set` trong lập trình—đều được xây dựng từ một thành phần cơ bản duy nhất: **Tập hợp (Set)**. Một tập hợp đơn giản là một bộ sưu tập không phân biệt thứ tự và không lặp lại các phần tử phân biệt.
 
-## Kiến thức cần nhớ: Bốn khái niệm cốt lõi mở đầu Lý thuyết Tập hợp
+## Kiến thức cần nhớ: Bốn khái niệm chính mở đầu Lý thuyết Tập hợp
 
 1. **Hai đặc tính bất biến: Không thứ tự & Không trùng lặp**:
    $$\{1, 2, 3\} = \{3, 1, 2\} = \{1, 1, 2, 3\}$$. Nếu cần giữ thứ tự ta dùng **bộ (tuple)**; nếu cần giữ số lần lặp ta dùng **đa tập (multiset / bag)**.
@@ -62,7 +62,7 @@ Mọi đối tượng trong toán học rời rạc—từ đồ thị, quan h�
 
 ![Georg Cantor — cha đẻ lý thuyết tập hợp]({{ site.baseurl }}/img/course/Georg_Cantor_1894.jpg)
 
-<p class="textbook-figure-caption" data-figure="4.1">Georg Cantor (1845–1918), nhà toán học người Đức, người đặt nền móng cho lý thuyết tập hợp hiện đại.</p>
+<p class="textbook-figure-caption" data-figure="4.1">Georg Cantor (1845–1918), nhà toán học người Đức, người làm cơ sở cho lý thuyết tập hợp hiện đại.</p>
 ### Ký hiệu cơ bản
 
 - Tập hợp: $$A, B, C, \ldots$$ (chữ cái in hoa).

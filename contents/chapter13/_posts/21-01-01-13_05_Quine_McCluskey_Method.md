@@ -58,7 +58,7 @@ Kết quả là một dạng SOP hai tầng tối tiểu (hoặc một trong cá
 ### 2. Giai đoạn 2 — Bảng phủ Prime Implicant (Bài toán Set Cover)
 - **Bản chất:** Sau khi thu toàn bộ các PI (những cụm không thể ghép thêm được nữa), ta lập bảng hàng là PI, cột là các minterm gốc cần phủ: chọn hết các **Essential PI** (cột chỉ có đúng 1 dấu `×`), rồi rút gọn hàng/cột bị trội (hoặc dùng **phương pháp Petrick** khi gặp vòng lặp đối xứng).
 
-### 3. Giới hạn Độ phức tạp (NP-hard) & Cầu nối sang Espresso / SAT
+### 3. Giới hạn Độ phức tạp (NP-hard) & Chuyển sang Espresso / SAT
 - **Bản chất:** Số lượng PI trong trường hợp xấu nhất tăng theo hàm mũ $$\Omega(3^n/n)$$, và bài toán Set Cover là NP-hard. Vì thế trong thiết kế chip thực tế (hàng triệu cổng), QM là chuẩn mực chính xác cho $$n$$ nhỏ còn các bộ tổng hợp công nghiệp dùng heuristic (Espresso) và SAT!
 
 ## Ví dụ tính tay làm từng bước: Chạy Quine–McCluskey cho $$f(A,B,C) = \sum m(0, 1, 2, 5, 6, 7)$$
@@ -399,7 +399,7 @@ Nếu vẽ tập minterm **5, 6, 7, 9, 11, 15** lên K-map 4 biến, ta sẽ th�
 | Quine–McCluskey | Quy trình bảng, phép dán và bảng phủ | Dễ thuật toán hóa; áp dụng cho số biến lớn hơn |
 | Công cụ phần mềm EDA | Tự động hóa trên cùng khung nguyên lý | Mạch quy mô lớn |
 
-Cốt lõi chung của cả hai phương pháp là **gộp các hạng tử kề nhau (khác nhau đúng 1 bit)** rồi **chọn một phủ đầy đủ và ngắn gọn nhất**.
+Ý chính chung của cả hai phương pháp là **gộp các hạng tử kề nhau (khác nhau đúng 1 bit)** rồi **chọn một phủ đầy đủ và ngắn gọn nhất**.
 
 <div class="interactive-demo" markdown="1">
 <div data-demo="quine-mccluskey-simplifier"></div>

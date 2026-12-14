@@ -19,11 +19,11 @@ Bên dưới mọi mô hình trí tuệ nhân tạo, hệ cơ sở dữ liệu h
 
 <div class="content-box insight-box textbook-block" markdown="1">
 
-**Tư tưởng hạt nhân xuyên suốt 20 chương.** Toàn bộ sức mạnh của Toán rời rạc trong Khoa học Máy tính xoay quanh sự chuyển hóa qua lại giữa **ba trụ cột không thể tách rời**:
+**Tư tưởng hạt nhân xuyên suốt 20 chương.** Toàn bộ sức mạnh của Toán rời rạc trong Khoa học Máy tính xoay quanh sự chuyển hóa qua lại giữa **ba phần chính không thể tách rời**:
 
 $$\text{Đặc tả Logic \& Bất biến} \;\Longleftrightarrow\; \text{Cấu trúc Tổ hợp \& Đồ thị} \;\Longleftrightarrow\; \text{Thuật toán \& Giới hạn Tính toán}$$
 
-*Hiểu trực quan qua bài toán 30 giây:* Nếu $$n = 30$$ máy chủ trong trung tâm dữ liệu cần nối cáp trực tiếp đôi một với nhau (kiến trúc *full-mesh*), ta cần bao nhiêu sợi cáp? Dưới góc nhìn **Tổ hợp**, mỗi cặp máy chủ là một tổ hợp chập 2 nên cần $$\binom{30}{2} = \frac{30 \times 29}{2} = 435$$ sợi cáp. Dưới góc nhìn **Đồ thị**, đó là số cạnh của đồ thị đầy đủ $$K_{30}$$ — quá tốn kém so với một *cây khung* chỉ cần đúng $$n - 1 = 29$$ cạnh để giữ toàn mạng thông suốt. Và dưới góc nhìn **Độ phức tạp**, tốc độ tăng $$\Theta(n^2)$$ cảnh báo ngay vì sao kiến trúc mạng ngang hàng không thể mở rộng trực tiếp lên hàng triệu nút!
+*Hiểu trực quan qua bài toán 30 giây:* Nếu $$n = 30$$ máy chủ trong trung tâm dữ liệu cần nối cáp trực tiếp đôi một với nhau (kiến trúc *full-mesh*), ta cần bao nhiêu sợi cáp? Dưới cách nhìn **Tổ hợp**, mỗi cặp máy chủ là một tổ hợp chập 2 nên cần $$\binom{30}{2} = \frac{30 \times 29}{2} = 435$$ sợi cáp. Dưới cách nhìn **Đồ thị**, đó là số cạnh của đồ thị đầy đủ $$K_{30}$$ — quá tốn kém so với một *cây khung* chỉ cần đúng $$n - 1 = 29$$ cạnh để giữ toàn mạng thông suốt. Và dưới cách nhìn **Độ phức tạp**, tốc độ tăng $$\Theta(n^2)$$ cảnh báo ngay vì sao kiến trúc mạng ngang hàng không thể mở rộng trực tiếp lên hàng triệu nút!
 
 </div>
 
@@ -39,7 +39,7 @@ $$\text{Đặc tả Logic \& Bất biến} \;\Longleftrightarrow\; \text{Cấu t
 Giáo trình gồm **20 chương (145 bài giảng chi tiết)**, đi kèm **88 công cụ tương tác trực tiếp trên trình duyệt** (chạy từng bước BFS/DFS/Dijkstra, rút gọn bìa Karnaugh, mô phỏng máy trạng thái, tam giác Pascal...) và **136 video ngắn Manim**, sắp xếp theo sáu chặng logic – tính toán:
 
 1. **Phần I · Chương 01–03 — Logic Hình thức và Nghệ thuật Chứng minh (16 bài):** Logic mệnh đề, logic vị từ với lượng từ $$\forall, \exists$$, quy tắc suy diễn (nền tảng của điều kiện rẽ nhánh, truy vấn SQL và bộ giải SMT hiện đại), cùng các phương pháp chứng minh trực tiếp, phản chứng, quy nạp toán học và bất biến vòng lặp.
-2. **Phần II · Chương 04–06 — Tập hợp, Quan hệ và Hàm số (17 bài):** Ngôn ngữ mô hình hóa dữ liệu cốt lõi: phép toán tập hợp, quan hệ tương đương (phân hoạch bảng băm), thứ tự bộ phận (lập lịch phụ thuộc công việc DAG), song ánh và lực lượng tập hợp đếm được / không đếm được của Cantor.
+2. **Phần II · Chương 04–06 — Tập hợp, Quan hệ và Hàm số (17 bài):** Ngôn ngữ mô hình hóa dữ liệu chính: phép toán tập hợp, quan hệ tương đương (phân hoạch bảng băm), thứ tự bộ phận (lập lịch phụ thuộc công việc DAG), song ánh và lực lượng tập hợp đếm được / không đếm được của Cantor.
 3. **Phần III · Chương 07–11 — Đếm Tổ hợp, Dữ liệu Nhị phân, Truy hồi và Hàm sinh (35 bài):** Quy tắc cộng – nhân, hoán vị – tổ hợp, nguyên lý chuồng bồ câu Dirichlet (xác suất va chạm băm), biểu diễn nhị phân/bù hai/Unicode thực tế trong máy tính (Chương 09), phương trình truy hồi phân tích thuật toán đệ quy và phép biến đổi **hàm sinh** $$A(x) = \sum_{n\ge 0} a_n x^n$$.
 4. **Phần IV · Chương 12–13, 16–17 — Đại số Boole, Đồ thị và Cây (22 bài):** Rút gọn mạch logic bằng đại số Boole và bìa Karnaugh; mô hình hóa mạng lưới bằng đồ thị Euler/Hamilton, cây tìm kiếm, cây khung nhỏ nhất (MST), đường đi ngắn nhất Dijkstra, tô màu đồ thị và luồng mạng.
 5. **Phần V · Chương 14–15 — Thiết kế Thuật toán và Lý thuyết Số Mật mã (11 bài):** Đánh giá độ phức tạp tiệm cận $$\mathcal{O}, \Omega, \Theta$$, thuật toán Euclid mở rộng, số học đồng dư modulo, định lý số dư Trung Hoa, định lý Fermat – Euler và cơ chế mật mã khóa công khai **RSA**.
@@ -47,7 +47,7 @@ Giáo trình gồm **20 chương (145 bài giảng chi tiết)**, đi kèm **88 
 
 <div class="note-box" markdown="1">
 
-**Trải nghiệm thực chiến phần cứng — Cầu nối sang Nand2Tetris.** Muốn tự tay nhìn thấy các phép toán đại số Boole, số bù hai, mạch tuần tự và văn phạm dịch biến thành một chiếc máy tính hoàn chỉnh chạy được trò chơi Tetris? Hãy khám phá chuyên trang [Nand2Tetris: Xây dựng máy tính từ cổng NAND]({{ '/nand2tetris/' | relative_url }}) — đối chiếu trực tiếp 12 dự án kiến trúc máy tính với từng bài học trong giáo trình này.
+**Trải nghiệm thực chiến phần cứng — Chuyển sang Nand2Tetris.** Muốn tự tay nhìn thấy các phép toán đại số Boole, số bù hai, mạch tuần tự và văn phạm dịch biến thành một chiếc máy tính hoàn chỉnh chạy được trò chơi Tetris? Hãy khám phá chuyên trang [Nand2Tetris: Xây dựng máy tính từ cổng NAND]({{ '/nand2tetris/' | relative_url }}) — đối chiếu trực tiếp 12 dự án kiến trúc máy tính với từng bài học trong giáo trình này.
 
 </div>
 
@@ -55,7 +55,7 @@ Giáo trình gồm **20 chương (145 bài giảng chi tiết)**, đi kèm **88 
 
 **Kiến thức cần biết trước:** Chỉ cần đại số trung học phổ thông và biết đọc các đoạn mã/giả mã cơ bản; hoàn toàn không yêu cầu Giải tích. Mọi ký hiệu logic và phương pháp chứng minh đều được rèn luyện cẩn thận từ Chương 01.
 
-| Đối tượng người học | Lộ trình đề xuất | Trọng tâm cốt lõi cần nắm vững |
+| Đối tượng người học | Lộ trình đề xuất | Trọng tâm chính cần nắm vững |
 |---|---|---|
 | **Sinh viên KHMT & Kỹ thuật Phần mềm (Chuẩn chính quy)** | Học tuần tự **Chương 01–08** $$\rightarrow$$ **Chương 10, 12, 14, 16–17** $$\rightarrow$$ **Chương 18–20** | Logic vị từ, quy nạp, quan hệ tương đương, đếm tổ hợp, truy hồi chia để trị, đồ thị/cây, độ phức tạp và lớp $$\mathrm{NP}$$-Đầy đủ |
 | **Kỹ sư Hệ thống, Phần cứng Nhúng & Bảo mật** | Chương 01–03 $$\rightarrow$$ **Chương 09, 13** (+ *Nand2Tetris*) $$\rightarrow$$ **Chương 15, 18** | Biểu diễn bit/endianness/dấu phẩy động, tối thiểu hóa mạch cổng Boole, máy hữu hạn trạng thái và số học modulo / mật mã RSA |

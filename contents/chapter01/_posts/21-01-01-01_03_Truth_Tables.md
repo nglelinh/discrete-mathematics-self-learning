@@ -12,7 +12,7 @@ excerpt: "Giới thiệu bảng chân trị (truth table) — công cụ liệt 
 
 Làm sao chứng minh tuyệt đối rằng hai đoạn mã `if` phức tạp cho ra kết quả giống hệt nhau trên mọi đầu vào, hoặc một công thức logic luôn đúng trong mọi vũ trụ khả dĩ? Khi số biến còn nhỏ, **Bảng chân trị (Truth Table)** là kính hiển vi vét cạn: nó liệt kê toàn bộ $$2^n$$ tổ hợp chân trị của $$n$$ biến mệnh đề, không bỏ sót bất kỳ trường hợp biên nào.
 
-## Kiến thức cần nhớ: Bốn ý niệm cốt lõi xung quanh Bảng chân trị
+## Kiến thức cần nhớ: Bốn ý niệm chính xung quanh Bảng chân trị
 
 1. **Quy mô tổ hợp $$2^n$$ và Bùng nổ hàm mũ**:
    Với $$n$$ biến mệnh đề, bảng chân trị có đúng $$2^n$$ dòng ($$n=2 \Rightarrow 4$$, $$n=3 \Rightarrow 8$$, $$n=10 \Rightarrow 1.024$$, $$n=64 \Rightarrow 1{,}8 \times 10^{19}$$). Đây chính là lý do bảng chân trị hoàn hảo cho kiểm chứng tay với $$n \le 4$$, nhưng ở quy mô hàng nghìn biến ta phải chuyển sang biến đổi tương đương và SAT Solver.

@@ -18,7 +18,7 @@ Một mệnh đề đơn lẻ như *"Mật khẩu đúng"* hiếm khi đủ đ�
    Thứ tự ưu tiên chuẩn từ cao xuống thấp là: dấu ngoặc `()` $$\succ$$ Phủ định ($$\neg$$) $$\succ$$ Hội ($$\land$$) $$\succ$$ Tuyển ($$\lor$$) $$\succ$$ Kéo theo ($$\to$$) $$\succ$$ Tương đương ($$\leftrightarrow$$). Nắm chắc thứ tự này giúp đọc công thức phức hợp không sai ngoặc.
 
 2. **Tuyển bao hàm (Inclusive OR $$\lor$$) vs. Tuyển loại trừ (XOR $$\oplus$$)**:
-   Trong tiếng Việt hàng ngày, chữ *"hoặc"* thường mang nghĩa chọn 1 trong 2 (XOR: *"trà hoặc cà phê"*). Trong toán học và lập trình, $$\lor$$ (`||`) là **tuyển bao hàm** (đúng cả khi cả hai vế cùng đúng), còn $$\oplus$$ (`^`) chỉ đúng khi hai vế **khác nhau**—và là phép toán xương sống của mật mã đối xứng và mã sửa lỗi.
+   Trong tiếng Việt hàng ngày, chữ *"hoặc"* thường mang nghĩa chọn 1 trong 2 (XOR: *"trà hoặc cà phê"*). Trong toán học và lập trình, $$\lor$$ (`||`) là **tuyển bao hàm** (đúng cả khi cả hai vế cùng đúng), còn $$\oplus$$ (`^`) chỉ đúng khi hai vế **khác nhau**—và là phép toán phần chính của mật mã đối xứng và mã sửa lỗi.
 
 3. **Phép kéo theo ($$p \to q$$) — "Lời hứa hợp đồng"**:
    $$p \to q$$ chỉ **Sai** trong duy nhất một trường hợp: điều kiện $$p$$ Đúng nhưng kết luận $$q$$ Sai (thất hứa). Khi $$p$$ Sai, lời hứa không hề bị vi phạm nên $$p \to q$$ mặc nhiên **Đúng** (*vacuously true*).

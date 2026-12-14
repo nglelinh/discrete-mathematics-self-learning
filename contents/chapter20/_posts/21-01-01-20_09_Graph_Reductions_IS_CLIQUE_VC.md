@@ -17,14 +17,14 @@ excerpt: "Chứng minh đầy đủ các phép rút gọn 3SAT≤ₚIS, IS≡CLI
 
 </div>
 
-Tập độc lập (Independent Set), Clique và Phủ đỉnh (Vertex Cover) là ba bài toán đồ thị cốt lõi, làm nền cho nhiều chứng minh độ khó NP-complete khác.
+Tập độc lập (Independent Set), Clique và Phủ đỉnh (Vertex Cover) là ba bài toán đồ thị chính, làm nền cho nhiều chứng minh độ khó NP-complete khác.
 
 Làm sao biến một công thức logic khô khan đầy dấu $$\lor, \land, \neg$$ thành một đồ thị gồm các đỉnh và cạnh? Phép rút gọn kinh điển từ `3SAT` sang `INDEPENDENT-SET` (tập độc lập), rồi nối tiếp sang `CLIQUE` (đồ thị đầy đủ con) và `VERTEX-COVER` (tập phủ đỉnh) là kiệt tác đầu tiên của nghệ thuật **thiết kế mảnh ghép (gadget design)** trong lý thuyết độ phức tạp.
 
 ## Kiến thức cần nhớ: Chuỗi rút gọn Tam giác Vàng trên Đồ thị
 
 1. **Rút gọn $$\mathrm{3SAT} \le_p \mathrm{IS}$$ (Mỗi mệnh đề = 1 tam giác)**:
-   Với $$m$$ mệnh đề, dựng $$m$$ tam giác (mỗi tam giác 3 đỉnh ứng với 3 literal). Nối cạnh xung đột giữa mọi cặp literal mâu thuẫn $$x_i$$ và $$\neg x_i$$. Chọn được tập độc lập cỡ $$m$$ tương đương chọn đúng 1 literal Đúng trong mỗi mệnh đề mà không có hai literal nào mâu thuẫn nhau!
+   Với $$m$$ mệnh đề, dựng $$m$$ tam giác (mỗi tam giác 3 đỉnh ứng với 3 literal). Nối cạnh xung đột giữa mọi cặp literal mâu thuẫn $$x_i$$ và $$\neg x_i$$. Chọn được tập độc lập cỡ $$m$$ tương đương chọn 1 literal Đúng trong mỗi mệnh đề mà không có hai literal nào mâu thuẫn nhau!
 2. **Đồ thị bù $$\overline{G}$$ nối $$\mathrm{IS} \equiv \mathrm{CLIQUE}$$**:
    Tập đỉnh $$S$$ là tập độc lập trong $$G$$ (không có cạnh nào giữa các đỉnh trong $$S$$) **khi và chỉ khi** $$S$$ là một clique trong đồ thị bù $$\overline{G}$$ (mọi cặp đỉnh trong $$S$$ đều có cạnh nối).
 3. **Quan hệ bù tập đỉnh nối $$\mathrm{IS} \equiv \mathrm{VC}$$**:
@@ -49,7 +49,7 @@ Làm sao biến một công thức logic khô khan đầy dấu $$\lor, \land, \
 **Phép dựng:** Cho công thức 3CNF gồm $$m$$ mệnh đề $$C_j=\{\ell_{j1},\ell_{j2},\ell_{j3}\}$$. Ta dựng đồ thị $$G$$ gồm $$3m$$ đỉnh $$v_{j,r}$$ (mỗi đỉnh ứng với một literal trong một mệnh đề) với hai loại cạnh: (i) nối thành tam giác giữa 3 đỉnh trong cùng một mệnh đề, và (ii) nối mọi cặp đỉnh ứng với hai literal mâu thuẫn nhau (như $$x$$ và $$\neg x$$) thuộc hai mệnh đề khác nhau. Đặt ngưỡng kích thước tập độc lập $$k=m$$.
 
 **Tính đúng đắn:**  
-- *Nếu $$\varphi$$ thỏa mãn được:* trong mỗi mệnh đề chọn đúng một literal nhận giá trị đúng. Tập $$m$$ đỉnh tương ứng không chứa hai đỉnh cùng tam giác và không chứa cặp literal mâu thuẫn, nên là một tập độc lập kích thước $$m$$.  
+- *Nếu $$\varphi$$ thỏa mãn được:* trong mỗi mệnh đề chọn một literal nhận giá trị đúng. Tập $$m$$ đỉnh tương ứng không chứa hai đỉnh cùng tam giác và không chứa cặp literal mâu thuẫn, nên là một tập độc lập kích thước $$m$$.  
 - *Nếu $$G$$ có tập độc lập kích thước $$m$$:* vì mỗi tam giác đóng góp tối đa 1 đỉnh nên mỗi mệnh đề có đúng 1 đỉnh được chọn. Gán các literal tương ứng bằng đúng là nhất quán vì giữa các đỉnh được chọn không có cạnh mâu thuẫn; do đó $$\varphi$$ thỏa mãn được.
 
 **Thời gian dựng:** $$O(m^2)$$, là thời gian đa thức.

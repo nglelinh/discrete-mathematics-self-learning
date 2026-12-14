@@ -23,9 +23,9 @@ Với bài toán người du lịch (TSP), **kiểm tra** một hành trình cho
 
 <p class="textbook-figure-caption" data-figure="20.2">$$x\in L$$ khi và chỉ khi tồn tại chứng chỉ $$c$$ đủ ngắn sao cho bộ kiểm chứng $$V(x,c)=\mathrm{Yes}$$.</p>
 
-Giải một câu đố Sudoku cỡ $$100 \times 100$$ từ đầu có thể tốn hàng thế kỷ, nhưng nếu ai đó đưa cho bạn một bảng đã điền sẵn và bảo *"Đây là lời giải!"*, bạn chỉ mất vài giây để kiểm tra từng hàng, từng cột và từng ô vuông xem có đúng không. Sự bất đối xứng kỳ lạ giữa **tự tìm lời giải** và **kiểm chứng một lời giải cho sẵn** chính là linh hồn của lớp $$NP$$ và bài toán thiên niên kỷ trị giá 1 triệu USD: **$$P \stackrel{?}{=} NP$$**.
+Giải một câu đố Sudoku cỡ $$100 \times 100$$ từ đầu có thể tốn hàng thế kỷ, nhưng nếu ai đó đưa cho bạn một bảng đã điền sẵn và bảo *"Đây là lời giải!"*, bạn chỉ mất vài giây để kiểm tra từng hàng, từng cột và từng ô vuông xem có đúng không. Sự bất đối xứng kỳ lạ giữa **tự tìm lời giải** và **kiểm chứng một lời giải cho sẵn** chính là phần chính của lớp $$NP$$ và bài toán thiên niên kỷ trị giá 1 triệu USD: **$$P \stackrel{?}{=} NP$$**.
 
-## Kiến thức cần nhớ: Ba trụ cột của Lớp $$NP$$
+## Kiến thức cần nhớ: Ba phần chính của Lớp $$NP$$
 
 1. **Định nghĩa theo Bộ kiểm chứng (Polynomial-Time Verifier)**:
    $$L \in NP$$ khi và chỉ khi tồn tại thuật toán đa thức $$V(x, c)$$ sao cho $$x \in L \iff \exists c$$ (độ dài $$\vert c \vert \le \text{poly}(\vert x \vert)$$) để $$V(x, c) = 1$$. Chuỗi $$c$$ gọi là **chứng chỉ (certificate / witness)**.

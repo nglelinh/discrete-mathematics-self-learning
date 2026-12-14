@@ -22,9 +22,9 @@ Một mật khẩu 8 ký tự gồm chữ thường và chữ số mất bao lâ
 
 Trong chương này, chúng ta nghiên cứu **phép đếm** và **tổ hợp** — bộ công cụ giúp tính số lượng cấu hình mà không cần liệt kê thủ công từng trường hợp. Một hệ thống có bao nhiêu cách đăng nhập, một quy tắc đặt mật khẩu tạo ra bao nhiêu khả năng, hay một thuật toán phải duyệt qua bao nhiêu cấu hình — tất cả đều là bài toán đếm. Mục 7.1 bắt đầu với hai nguyên tắc nền tảng nhất: **quy tắc cộng** và **quy tắc nhân**.
 
-Quy tắc cộng được áp dụng khi các lựa chọn loại trừ lẫn nhau; quy tắc nhân được áp dụng khi một quá trình gồm nhiều bước thực hiện nối tiếp. Hai nguyên tắc này là nền móng cho hầu hết các kỹ thuật đếm về sau. Sai lầm trong bài toán đếm thường không đến từ công thức phức tạp, mà từ việc xác định nhầm cấu trúc bài toán: đâu là lựa chọn "hoặc" và đâu là chuỗi bước "và".
+Quy tắc cộng được áp dụng khi các lựa chọn loại trừ lẫn nhau; quy tắc nhân được áp dụng khi một quá trình gồm nhiều bước thực hiện nối tiếp. Hai nguyên tắc này là cơ sở cho hầu hết các kỹ thuật đếm về sau. Sai lầm trong bài toán đếm thường không đến từ công thức phức tạp, mà từ việc xác định nhầm cấu trúc bài toán: đâu là lựa chọn "hoặc" và đâu là chuỗi bước "và".
 
-## Kiến thức cần nhớ: Bốn nguyên lý cốt lõi của Nghệ thuật Đếm cơ bản
+## Kiến thức cần nhớ: Bốn nguyên lý phần chính của Nghệ thuật Đếm cơ bản
 
 1. **Quy tắc Cộng (Addition Principle) — "Hoặc trường hợp này, hoặc trường hợp kia"**:
    Nếu một công việc có thể hoàn thành theo một trong $$k$$ phương án **đôi một rời nhau** ($$A_i \cap A_j = \emptyset$$), thì tổng số cách là tổng số cách của từng phương án: $$\lvert A_1 \cup \dots \cup A_k \rvert = \sum \lvert A_i \rvert$$.

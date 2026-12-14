@@ -357,7 +357,7 @@ Big-O từ **đếm thao tác** — quy tắc nhân (tiết 16).
 
 ---
 
-## Hash Collision: Hai góc nhìn
+## Hash Collision: Hai cách nhìn
 
 | Khái niệm | Công cụ | Khi nào |
 |:---|:---|:---|
