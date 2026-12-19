@@ -73,6 +73,14 @@ $$S \to 0S \mid 1S \mid 0A, \qquad A \to 1B, \qquad B \to \varepsilon.$$
 
 Từng bước dẫn xuất của văn phạm khớp **1–1** với từng bước nhảy trạng thái của NFA!
 
+### Video ngắn: Ánh xạ trực tiếp Văn phạm chính quy ↔ DFA
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-1905-regular-grammars.mp4"></video>
+</div>
+
+Video dài khoảng 23 giây (có nhạc nền nhẹ): từng quy tắc tuyến tính phải thắp sáng cạnh chuyển tương ứng trên DFA và chạy thử chuỗi "abb".
+
 ## Bài tập
 
 1. Xây dựng văn phạm tuyến tính phải tương ứng với DFA kiểm tra tính chẵn lẻ số bit 1.

@@ -81,6 +81,14 @@ Bây giờ thử phân tích lại `10 - 3 - 2`: vì toán hạng bên phải d�
 $$E \Rightarrow E - T \Rightarrow (E - T) - T \Rightarrow (10 - 3) - 2 = \mathbf{5}.$$
 Cây phân tích sai `(10 - (3 - 2))` bị loại bỏ hoàn toàn về mặt cú pháp!
 
+### Video ngắn: Hai cây phân tích gây mơ hồ cho 2 + 3 × 4
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-1907-parse-trees-ambiguity.mp4"></video>
+</div>
+
+Video dài khoảng 15 giây (có nhạc nền nhẹ): so sánh trực diện hai cây cho kết quả (2+3)×4 = 20 và 2+(3×4) = 14 trên cùng một biểu thức.
+
 ## Bài tập
 
 1. Vẽ hai cây phân tích khác nhau cho chuỗi $$\mathrm{id}+\mathrm{id}*\mathrm{id}$$ khi phép `*` và `+` chưa được phân tầng độ ưu tiên.

@@ -78,6 +78,14 @@ Cho hai ngôn ngữ cực nhỏ $$L_1 = \{a\}$$ và $$L_2 = \{b\}$$:
 $$h(010) = h(0)h(1)h(0) = ab \cdot c \cdot ab = \text{abcab}.$$
 Phép thử nhỏ này giúp tránh nhầm lẫn giữa phân phối phép nối và phép bao đóng Kleene trong các bài chứng minh đại số ngôn ngữ.
 
+### Video ngắn: Hợp, nối ghép, đảo chuỗi và bao đóng Kleene
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-1902-language-ops.mp4"></video>
+</div>
+
+Video dài khoảng 27 giây (có nhạc nền nhẹ): biểu đồ Venn cho L₁∪L₂, lưới cặp nối ghép L₁·L₂, lật ngược chuỗi CODE→EDOC và các tầng L*.
+
 ## Bài tập
 
 1. Chứng minh tính chất phân phối (3): $$(L_1\cup L_2)L_3=L_1L_3\cup L_2L_3$$.

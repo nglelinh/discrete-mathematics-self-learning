@@ -78,6 +78,14 @@ PDA khởi tạo ngăn xếp bằng $$S$$ (chỉ có 1 trạng thái $$q$$ duy n
 
 Nhìn vào cột "Hành động", PDA đã thực hiện lại chính xác từng bước của dẫn xuất trái nhất $$S \Rightarrow aSb \Rightarrow aaSbb \Rightarrow aabb$$!
 
+### Video ngắn: Ngăn xếp PDA nhận dạng chuỗi aabb
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-1909-cfg-equals-pda.mp4"></video>
+</div>
+
+Video dài khoảng 20 giây (có nhạc nền nhẹ): mô phỏng trực tiếp thao tác Push/Pop trên ngăn xếp khi đọc từng ký tự của "aabb" cho tới khi chấp nhận.
+
 ## Bài tập
 
 1. Xây dựng PDA tương ứng với văn phạm $$S\to aSb\mid\varepsilon$$.

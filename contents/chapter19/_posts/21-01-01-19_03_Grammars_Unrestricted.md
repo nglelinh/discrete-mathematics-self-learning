@@ -69,6 +69,14 @@ Theo dõi từng bước dẫn xuất chuỗi `aabbcc` ($$n = 2$$):
 
 Chính khả năng đổi chỗ $$CB \to BC$$ nhờ vế trái có 2 ký hiệu đã cho văn phạm Loại 0/Loại 1 sức mạnh vượt xa CFG!
 
+### Video ngắn: Dẫn xuất văn phạm tổng quát (Loại 0)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-1903-unrestricted-grammars.mp4"></video>
+</div>
+
+Video dài khoảng 21 giây (có nhạc nền nhẹ): mô phỏng từng bước viết lại chuỗi để sinh a²b²c² bằng văn phạm Loại 0 ngang sức Máy Turing.
+
 ## Bài tập
 
 1. Viết đầy đủ các bước dẫn xuất chuỗi $$aaabbb$$ từ văn phạm ví dụ trên.
