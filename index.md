@@ -77,10 +77,10 @@ Giáo trình gồm **20 chương (145 bài giảng chi tiết)**, đi kèm **88 
 - **Phương pháp xác suất trong Tổ hợp (*The Probabilistic Method*):** Khởi nguồn từ Paul Erdős, nhánh toán học này dùng kỳ vọng và bất đẳng thức xác suất để chứng minh sự tồn tại chắc chắn của những đồ thị/cấu hình tổ hợp cực trị mà mọi thuật toán dựng tường minh đều bất lực.
 
 ### Liên thông trực tiếp trong hệ sinh thái khóa học
-- **[Đại số tuyến tính](https://nglelinh.github.io/linear-algebra-self-learning/):** Biểu diễn đồ thị bằng ma trận kề và ma trận Laplacian mở ra *Lý thuyết đồ thị phổ* (phân cụm đồ thị, chuỗi Markov và xếp hạng PageRank).
-- **[Xác suất và Thống kê tính toán](https://nglelinh.github.io/probability-and-statistics-self-learning/):** Nối trực tiếp từ tổ hợp đếm (Chương 07–08) sang không gian xác suất rời rạc, phân phối nhị thức, thuật toán ngẫu nhiên (*Randomized Algorithms*) và bảng băm.
-- **[Tối ưu hóa trong Khoa học Dữ liệu](https://nglelinh.github.io/optimization-for-data-science-self-learning/):** Các bài toán đường đi ngắn nhất, ghép cặp cực đại và luồng mạng trên đồ thị hội tụ với đối ngẫu quy hoạch tuyến tính (Chương 10) và quy hoạch số nguyên hỗn hợp MIP (Chương 24–25).
-- **[Giải tích phức](https://nglelinh.github.io/complex-analysis-self-learning/) & [Math Enthusiast](https://nglelinh.github.io/math-enthusiast/):** Mở rộng hàm sinh sang giải tích tiệm cận phức, đồng thời đào sâu câu chuyện giải thưởng Turing và bài toán thiên niên kỷ $$\mathrm{P}$$ vs $$\mathrm{NP}$$.
+- **[Đại số tuyến tính](https://linear-algebra-self-learning.pages.dev/):** Biểu diễn đồ thị bằng ma trận kề và ma trận Laplacian mở ra *Lý thuyết đồ thị phổ* (phân cụm đồ thị, chuỗi Markov và xếp hạng PageRank).
+- **[Xác suất và Thống kê tính toán](https://probability-and-statistics-self-learning.pages.dev/):** Nối trực tiếp từ tổ hợp đếm (Chương 07–08) sang không gian xác suất rời rạc, phân phối nhị thức, thuật toán ngẫu nhiên (*Randomized Algorithms*) và bảng băm.
+- **[Tối ưu hóa trong Khoa học Dữ liệu](https://optimization-for-data-science-self-learning.pages.dev/):** Các bài toán đường đi ngắn nhất, ghép cặp cực đại và luồng mạng trên đồ thị hội tụ với đối ngẫu quy hoạch tuyến tính (Chương 10) và quy hoạch số nguyên hỗn hợp MIP (Chương 24–25).
+- **[Giải tích phức](https://complex-analysis-self-learning.pages.dev/) & [Math Enthusiast](https://math-enthusiast.pages.dev/):** Mở rộng hàm sinh sang giải tích tiệm cận phức, đồng thời đào sâu câu chuyện giải thưởng Turing và bài toán thiên niên kỷ $$\mathrm{P}$$ vs $$\mathrm{NP}$$.
 
 ---
 

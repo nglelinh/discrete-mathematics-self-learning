@@ -14,6 +14,11 @@ layout: default
 {% endif %}
 
 <article class="textbook-chapter-page">
+  <nav class="seo-breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ '/' | relative_url }}">Home</a>
+    <span aria-hidden="true">/</span>
+    <span>{{ page.title }}</span>
+  </nav>
   <header class="textbook-chapter-header">
     <p class="textbook-chapter-label">Chương {{ page.chapter }}</p>
     <h1 class="textbook-chapter-title">{{ ch_meta.title_vn }}</h1>
