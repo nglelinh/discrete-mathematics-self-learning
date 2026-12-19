@@ -90,6 +90,14 @@ Theo Bổ đề Bơm, đối thủ chia $$s = uvxyz$$ với $$\vert vxy \vert \l
 
 Mâu thuẫn hoàn toàn với Bổ đề Bơm — vậy $$a^n b^n c^n$$ chắc chắn nằm ngoài lớp CFL!
 
+### Video ngắn: Bổ đề bơm CFL trên chuỗi aᵖbᵖcᵖ
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-1910-pumping-lemma-cfl.mp4"></video>
+</div>
+
+Video dài khoảng 20 giây (có nhạc nền nhẹ): cửa sổ |vxy| ≤ p trượt dọc chuỗi a⁴b⁴c⁴ chứng minh không thể chạm đồng thời cả a lẫn c, dẫn tới mâu thuẫn khi bơm k=2.
+
 ## Bài tập
 
 1. Chứng minh ngôn ngữ $$\{ww : w \in \{a,b\}^*\}$$ không phải là ngôn ngữ phi ngữ cảnh.

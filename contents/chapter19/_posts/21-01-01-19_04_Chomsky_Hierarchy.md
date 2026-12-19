@@ -78,6 +78,14 @@ $$\mathcal{L}_3\subset\mathcal{L}_2\subset\mathcal{L}_1\subset\mathcal{L}_0$$
 
 Nắm chắc 4 ví dụ mốc $$a^n b^m \subset a^n b^n \subset a^n b^n c^n \subset A_{\mathrm{TM}}$$ giúp bạn phân loại tức thì hầu hết bài toán trong đề thi và thực tế thiết kế ngôn ngữ.
 
+### Video ngắn: Bốn tầng lồng nhau của Phân cấp Chomsky
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-1904-chomsky-hierarchy.mp4"></video>
+</div>
+
+Video dài khoảng 21 giây (có nhạc nền nhẹ): bốn vòng tròn lồng chặt REG ⊂ CFL ⊂ CSL ⊂ RE gắn với DFA, PDA, LBA, TM và ngôn ngữ đại diện.
+
 ## Bài tập
 
 1. Xác định cấp Chomsky của văn phạm $$S\to aS\mid b$$.

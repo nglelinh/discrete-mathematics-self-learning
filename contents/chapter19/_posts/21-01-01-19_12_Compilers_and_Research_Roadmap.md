@@ -87,6 +87,14 @@ Nhờ bảng 3 tầng này, bạn thấy rõ lý do trình biên dịch không n
 
 Sipser; Hopcroft–Ullman; Aho et al., *Compilers*; Grune, *Parsing Techniques*; Sakarovitch; Kozen.
 
+### Video ngắn: Dây chuyền biên dịch Lexer → Parser → Codegen
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-1912-compilers-parsers.mp4"></video>
+</div>
+
+Video dài khoảng 18 giây (có nhạc nền nhẹ): một token chạy qua 4 tầng từ Lexer (DFA), Parser (CFG/LR), Semantic/IR đến mã máy.
+
 ## Tóm tắt Chương 19
 
 Qua 12 bài học từ khái niệm chuỗi cơ bản đến CFL, PDA và thuật toán CYK, chương này kết nối chặt chẽ giữa Chương 18 (ô-tô-mát chính quy và máy Turing) với Chương 20 (độ phức tạp tính toán: bài toán thành viên cho CNF thuộc lớp P, nhưng nhiều bài toán khác trên văn phạm lại khó).

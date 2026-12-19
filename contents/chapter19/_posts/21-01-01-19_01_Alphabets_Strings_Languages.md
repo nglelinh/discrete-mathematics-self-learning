@@ -80,6 +80,14 @@ Cho bảng chữ cái nhị phân $$\Sigma = \{0, 1\}$$ (có $$\vert \Sigma \ver
 - $$L \cdot \emptyset = \emptyset$$ (không chọn được phần tử nào từ $$\emptyset$$, giống số $$0$$ trong phép nhân).
 - Lưu ý $$\emptyset^* = \{\varepsilon\}$$ (vì bao đóng Kleene luôn chứa lũy thừa bậc 0 là $$\Sigma^0 = \{\varepsilon\}$$), còn $$\emptyset^+ = \emptyset$$!
 
+### Video ngắn: Bảng chữ cái, phép nối chuỗi và Σᵏ
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-1901-alphabets-strings.mp4"></video>
+</div>
+
+Video dài khoảng 26 giây (có nhạc nền nhẹ): minh họa ghép chuỗi u·v, tiền tố trượt trên 10101 và sự nhân đôi kích thước Σᵏ = 2ᵏ.
+
 ## Bài tập
 
 1. Liệt kê tất cả các chuỗi trong $$\Sigma^{\le 2}$$ với $$\Sigma=\{a,b\}$$.

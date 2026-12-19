@@ -82,6 +82,14 @@ $$E \to E + T \mid T, \qquad T \to T * F \mid F, \qquad F \to (E) \mid \mathrm{i
 
 Cả hai cách viết trông khác thứ tự nhưng đều sinh ra **đúng một cây phân tích duy nhất**, trong đó `id * id` được gom nhóm trước khi cộng với `id` bên trái!
 
+### Video ngắn: Dẫn xuất ngoặc đúng bằng CFG
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-1906-cfg-derivations.mp4"></video>
+</div>
+
+Video dài khoảng 19 giây (có nhạc nền nhẹ): triển khai từng bước dẫn xuất S → (S)S | ε để sinh chuỗi (())() kèm cung nối các cặp ngoặc khớp.
+
 ## Bài tập
 
 1. Viết dẫn xuất cho chuỗi $$()(())$$ bằng văn phạm ngoặc cân bằng.

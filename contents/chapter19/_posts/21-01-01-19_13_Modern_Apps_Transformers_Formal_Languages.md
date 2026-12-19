@@ -55,6 +55,14 @@ Giả sử ta yêu cầu LLM trả về JSON theo văn phạm nhỏ:
 
 Ví dụ làm từng bước này cho thấy lý thuyết CFG năm 1956 đang trực tiếp giải quyết bài toán kỹ thuật nóng nhất của hệ thống AI tác nhân (AI Agent) giai đoạn 2024–2026!
 
+### Video ngắn: Self-Attention và giới hạn trên ngôn ngữ lồng sâu
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-1913-transformers-formal-lang.mp4"></video>
+</div>
+
+Video dài khoảng 17 giây (có nhạc nền nhẹ): cung chú ý nối các cặp ngoặc và biểu đồ minh họa độ chính xác suy giảm khi độ dài chuỗi tăng mạnh.
+
 ## Video tham khảo
 
 - **Nên xem trước:** <a href="https://www.youtube.com/watch?v=wjZofJX0v4M">Transformers, the tech behind LLMs &#124; Deep Learning Chapter 5</a> — 3Blue1Brown, tiếng Anh. Giới thiệu kiến trúc transformer — mô hình được đặt lên bản đồ ngôn ngữ hình thức trong bài.
