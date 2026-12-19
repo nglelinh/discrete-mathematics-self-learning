@@ -134,6 +134,14 @@ Giả sử bạn gặp bài toán **Xếp lịch coi thi đại học** sao cho 
 
 Đây chính là cách các kỹ sư thuật toán và nhà nghiên cứu biến lý thuyết NP-complete từ "tin xấu" thành lộ trình giải quyết vấn đề bài bản!
 
+### Video ngắn: Lộ trình 4 chặng đọc lý thuyết độ phức tạp
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-2014-research-roadmap.mp4"></video>
+</div>
+
+Video dài khoảng 13 giây (có nhạc nền nhẹ): đi từ Sipser đến Garey–Johnson, Vazirani/Cygan và Arora–Barak.
+
 ## Bài tập cuối chương
 
 1. **Hồ sơ chứng minh:** biên soạn một tệp PDF gọn gồm 3 chứng minh đầy đủ (tính bắc cầu của $$\le_p$$, xấp xỉ tỷ lệ 2 cho VC và rút gọn $$3\mathrm{SAT}\le_p\mathrm{IS}$$).

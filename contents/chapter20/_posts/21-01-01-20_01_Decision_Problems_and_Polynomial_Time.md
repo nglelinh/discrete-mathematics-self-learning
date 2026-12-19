@@ -109,6 +109,14 @@ Giả sử máy tính thực hiện đúng **$$10^9$$ phép tính/giây** (1 t�
 
 Nhìn bảng số này, bạn hiểu ngay vì sao tăng tốc phần cứng gấp 10 lần chỉ giúp thuật toán $$2^n$$ giải thêm được đúng $$\log_2(10) \approx 3{,}3$$ biến, trong khi cải tiến từ $$2^n$$ xuống $$n^3$$ mở khóa tức thì bài toán quy mô hàng nghìn biến!
 
+### Video ngắn: Tăng trưởng đa thức n³ so với hàm mũ 2ⁿ
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-2001-decision-poly-time.mp4"></video>
+</div>
+
+Video dài khoảng 13 giây (có nhạc nền nhẹ): so sánh trực quan tốc độ bùng nổ của n³ và 2ⁿ khi n = 10, 20, 30 trong bài toán quyết định.
+
 ## Bài tập
 
 1. Nếu mã hóa một đồ thị vô hướng $$n$$ đỉnh bằng ma trận kề thì độ dài mã hóa $$\lvert x\rvert$$ là bao nhiêu?

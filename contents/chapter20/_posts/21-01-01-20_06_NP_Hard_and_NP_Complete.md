@@ -112,6 +112,14 @@ Nói cách khác, dưới giả thuyết $$P\neq NP$$, tồn tại những bài 
 
 Bảng phân loại 5 dòng này xóa sạch hiểu lầm phổ biến nhất của người học: *"NP-hard nghĩa là bài toán nằm trong NP nhưng rất khó"* — hoàn toàn sai, NP-hard có thể nằm vượt ra ngoài $$NP$$ rất xa!
 
+### Video ngắn: Biểu đồ NP, NP-hard và NP-complete
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-2006-np-hard-np-complete.mp4"></video>
+</div>
+
+Video dài khoảng 14 giây (có nhạc nền nhẹ): giao điểm của NP và NP-hard chứa 3SAT, VC, CLIQUE và quy trình 2 bước chứng minh NP-complete.
+
 ## Bài tập
 
 1. Trình bày lại đầy đủ chứng minh hai ý (1) và (3) của định lý quan trọng.

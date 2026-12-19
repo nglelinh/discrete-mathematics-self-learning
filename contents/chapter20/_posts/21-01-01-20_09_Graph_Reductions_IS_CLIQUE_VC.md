@@ -109,6 +109,14 @@ Xét công thức $$\varphi = (x_1 \lor \neg x_2 \lor x_3) \land (\neg x_1 \lor 
    - Ngược lại, không thể chọn đồng thời $$a_1(x_1)$$ và $$b_1(\neg x_1)$$ vì giữa chúng có cạnh xung đột!
 4. **Kiểm tra ngay sang `VERTEX-COVER`:** Vì $$\vert V \vert = 6$$ và có tập độc lập $$S = \{a_1, b_2\}$$ cỡ $$2$$, phần bù $$V \setminus S = \{a_2, a_3, b_1, b_3\}$$ cỡ $$6 - 2 = \mathbf{4}$$ chắc chắn là một tập phủ đỉnh hợp lệ của đồ thị!
 
+### Video ngắn: Đối ngẫu IS ↔ VC ↔ Clique trên đồ thị
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-2009-graph-reductions.mp4"></video>
+</div>
+
+Video dài khoảng 14 giây (có nhạc nền nhẹ): chuyển đổi trực quan trên chu trình C₄ từ tập độc lập IS sang phần bù Vertex Cover VC.
+
 ## Bài tập
 
 1. Vẽ đồ thị gadget tương ứng với công thức gồm 2 mệnh đề $$(x\lor y\lor z)\land(\neg x\lor y\lor w)$$.

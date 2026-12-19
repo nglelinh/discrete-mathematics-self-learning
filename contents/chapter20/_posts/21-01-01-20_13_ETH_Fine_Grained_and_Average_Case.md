@@ -93,6 +93,14 @@ Bên cạnh đó còn các nhánh lớn như lớp ngẫu nhiên **BPP** cùng k
 
 Mối quan hệ kéo theo chặt chẽ là: $$\text{SETH} \implies \text{ETH} \implies P \neq NP$$. Nắm được chuỗi này giúp bạn đọc hiểu ngay phần "Hardness Assumptions" trong các bài báo STOC/FOCS/SODA ngày nay.
 
+### Video ngắn: Giả thuyết ETH và các cận dưới mịn
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-2013-eth-fine-grained.mp4"></video>
+</div>
+
+Video dài khoảng 12 giây (có nhạc nền nhẹ): tóm tắt ETH (3SAT), 3SUM và APSP cùng sự khác nhau giữa trường hợp xấu nhất và trung bình.
+
 ## Bài tập
 
 1. Viết một ghi chú ngắn (khoảng 1 trang) giải thích cách dùng ETH để chứng minh một cận trên thuật toán là chặt.

@@ -80,6 +80,14 @@ Cho đồ thị 4 đỉnh $$G$$ có các cạnh $$\{(1,2), (2,3), (3,4), (4,1), 
 - **Nếu ta xóa cạnh $$(3,4)$$ khỏi $$G$$** (khiến $$G$$ không còn chu trình Hamilton): bất kỳ hành trình nào đi qua cả 4 đỉnh trong $$K_4$$ đều phải dùng ít nhất **1 cạnh không có trong $$G$$** (trọng số `2`), nên tổng chi phí ít nhất là $$1 + 1 + 1 + 2 = \mathbf{5} > 4$$!
 - **Kiểm tra bất đẳng thức tam giác:** Với mọi bộ ba đỉnh $$(u,v,w)$$, tổng hai cạnh luôn $$\ge 1 + 1 = 2 \ge w(u,w)$$. Vậy phép rút gọn chứng minh luôn **Metric TSP** là NP-complete!
 
+### Video ngắn: Chu trình Hamilton và bài toán TSP quyết định
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-2010-hamilton-tsp.mp4"></video>
+</div>
+
+Video dài khoảng 16 giây (có nhạc nền nhẹ): hành trình đi qua đúng 5 đỉnh một lần duy nhất với tổng chi phí ≤ K và rút gọn từ Hamilton Cycle.
+
 ## Bài tập
 
 1. Trình bày lại đầy đủ chứng minh $$\mathrm{HC}\le_p\mathrm{TSP\text{-}DEC}$$.
