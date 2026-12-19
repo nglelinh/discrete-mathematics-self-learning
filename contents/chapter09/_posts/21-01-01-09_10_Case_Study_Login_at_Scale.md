@@ -81,7 +81,7 @@ Tech lead Tuấn đề xuất: “Tăng pool lên 50 mỗi pod vì lượng ngư
 Minh mở bảng tính năng lực (capacity) đã chuẩn bị từ tuần trước:
 
 - DAU: 1.000.000 (số người dùng trong cả ngày, không phải 1 triệu request/giây).
-- Tải đăng nhập lúc cao điểm: khoảng 3.000 request/giây (kịch bản giả định 0,3% DAU cùng đăng nhập trong một khung cao điểm buổi sáng).
+- Tải đăng nhập lúc cao điểm: khoảng 3.000 request/giây (trường hợp giả định 0,3% DAU cùng đăng nhập trong một khung cao điểm buổi sáng).
 - Mỗi lượt đăng nhập thành công thực hiện 4 truy vấn DB (tra cứu người dùng, ghi nhận xác thực, tạo phiên, ghi audit).
 - Độ trễ truy vấn trung vị (p50): 8 ms.
 

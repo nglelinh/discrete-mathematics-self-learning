@@ -43,7 +43,7 @@ Sau khi có ngôn ngữ tiệm cận Big-O ở bài trước, mục này trình 
 
 ## Kiến thức cần nhớ: Phân tích Độ phức tạp Thời gian & Không gian
 
-### 1. Mô hình RAM & Ba kịch bản Phân tích
+### 1. Mô hình RAM & Ba trường hợp Phân tích
 - **Bản chất:** Trên mô hình RAM chuẩn, mỗi phép toán cơ bản (cộng, so sánh, truy cập mảng) tốn $$O(1)$$. Ta phân biệt **tốt nhất (best-case)**, **xấu nhất (worst-case)** — chuẩn an toàn cho kỹ thuật — và **trung bình (average-case)** (dùng kỳ vọng xác suất).
 
 ### 2. Vòng lặp Lồng nhau & Tổng Chuỗi kinh điển

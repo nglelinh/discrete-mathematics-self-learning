@@ -205,14 +205,14 @@ Minh hoạ nguyên lý chuồng bồ câu: điều chỉnh số bồ câu và s�
    $$
    N_{\min} = k(m - 1) + 1 = 12 \times (4 - 1) + 1 = \mathbf{37\text{ người}}!
    $$
-   *(Với 36 người, kịch bản xấu nhất là mỗi tháng đúng 3 người — chưa đạt; người thứ 37 bắt buộc đẩy một tháng lên 4!)*
+   *(Với 36 người, trường hợp xấu nhất là mỗi tháng đúng 3 người — chưa đạt; người thứ 37 bắt buộc đẩy một tháng lên 4!)*
 
 ### Giải thích: 3 bước giải mọi bài toán Dirichlet không bao giờ bị bí
 #### Bước 1: Xác định rõ cái gì là "Chim" ($$N$$) và cái gì là "Chuồng" ($$k$$)
 Đừng chọn bừa! Hãy nhìn vào **kết luận cần chứng minh** ("hai phần tử có cùng tính chất X"): chính **các giá trị có thể của tính chất X** là số chuồng $$k$$ (ví dụ: 4 hình vuông con, 12 tháng, hoặc $$m$$ số dư modulo $$m$$).
 
-#### Bước 2: Kiểm tra kịch bản "xấu nhất" (phân bố đều nhất có thể)
-Thử nhét tối đa $$m - 1$$ con chim vào mỗi chuồng: tổng cộng chứa được nhiều nhất $$k(m - 1)$$ con. Hễ $$N \ge k(m - 1) + 1$$ (tương đương $$\lceil N/k \rceil \ge m$$), kịch bản xấu nhất lập tức vỡ trận!
+#### Bước 2: Kiểm tra trường hợp "xấu nhất" (phân bố đều nhất có thể)
+Thử nhét tối đa $$m - 1$$ con chim vào mỗi chuồng: tổng cộng chứa được nhiều nhất $$k(m - 1)$$ con. Hễ $$N \ge k(m - 1) + 1$$ (tương đương $$\lceil N/k \rceil \ge m$$), trường hợp xấu nhất lập tức vỡ trận!
 
 #### Bước 3: Dịch ngược kết luận từ "cùng chuồng" về tính chất toán học
 Hai con chim nằm chung chuồng nghĩa là chúng có chung số dư modulo $$m$$ (hiệu chia hết cho $$m$$), nằm chung hình vuông con (khoảng cách $$\le \sqrt{2}$$), hoặc rơi vào cùng một bucket bảng băm (gây va chạm)!

@@ -143,7 +143,7 @@ Trung bình sẽ có khoảng **568 lần** bệnh nhân mới trùng mã với 
 Công thức giả định mỗi bệnh nhân chọn mã **đều và độc lập** trong $$D$$ giá trị. Khi có dịch bệnh tập trung cục bộ (một vài mã chiếm tỷ lệ lớn), số lần trùng thực tế sẽ **cao hơn** mức phân bố đều. Cần xem $$E$$ là mức chuẩn ban đầu rồi hiệu chỉnh theo phân bố dữ liệu thực tế.
 </div>
 
-Xét thêm kịch bản mở rộng quy mô với danh mục rút gọn $$D = 200$$ mã bệnh nhưng $$n = 5{,}000$$ bệnh nhân:
+Xét thêm trường hợp mở rộng quy mô với danh mục rút gọn $$D = 200$$ mã bệnh nhưng $$n = 5{,}000$$ bệnh nhân:
 
 <div class="textbook-equation" markdown="1">
 $$E = 5000 - 200 + 200 \cdot \left(\frac{199}{200}\right)^{5000}$$

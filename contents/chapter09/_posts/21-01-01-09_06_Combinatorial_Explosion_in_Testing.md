@@ -9,7 +9,7 @@ lang: en
 excerpt: "Phân tích hiện tượng bùng nổ tổ hợp (combinatorial explosion) theo quy tắc nhân trong kiểm thử phần mềm và cách kiểm thử pairwise (2-wise) giảm 324 cấu hình xuống khoảng 15 ca kiểm thử."
 ---
 
-Một yêu cầu tưởng rất hợp lý trong buổi họp sprint — *"nhớ test hết mọi tổ hợp trình duyệt, hệ điều hành, thiết bị và cổng thanh toán nhé!"* — thực ra lại là một cái bẫy toán học. Chỉ cần thêm vài tùy chọn vào giao diện, số kịch bản kiểm thử không cộng thêm vài chục ca mà nhân vọt lên hàng nghìn, vượt xa quỹ thời gian của cả đội QA.
+Một yêu cầu tưởng rất hợp lý trong buổi họp sprint — *"nhớ test hết mọi tổ hợp trình duyệt, hệ điều hành, thiết bị và cổng thanh toán nhé!"* — thực ra lại là một cái bẫy toán học. Chỉ cần thêm vài tùy chọn vào giao diện, số trường hợp kiểm thử không cộng thêm vài chục ca mà nhân vọt lên hàng nghìn, vượt xa quỹ thời gian của cả đội QA.
 
 **Mạch bài học:** **Quy tắc nhân** và hiện tượng bùng nổ tổ hợp $$N = \prod v_i$$ $$\longrightarrow$$ quan sát thực nghiệm rằng phần lớn lỗi phần mềm xuất phát từ tương tác **1 hoặc 2 tham số** $$\longrightarrow$$ **kiểm thử theo cặp (pairwise / covering arrays)** rút 324 ca xuống ~15 ca.
 
@@ -106,7 +106,7 @@ Quy trình thực tế với Microsoft PICT:
 pict model.txt > tests.txt
 ```
 
-Mỗi dòng trong `tests.txt` là một bộ cấu hình; `pytest.mark.parametrize`, testRigor hoặc framework tương đương đọc tệp này để chạy cùng một kịch bản với các đầu vào khác nhau. Thay vì tranh luận cảm tính, quy mô tổ hợp được lượng hóa rõ ràng: PM thấy 15 dòng thay vì 324, còn lập trình viên dễ dàng rà soát trực tiếp tệp `model.txt`.
+Mỗi dòng trong `tests.txt` là một bộ cấu hình; `pytest.mark.parametrize`, testRigor hoặc framework tương đương đọc tệp này để chạy cùng một trường hợp với các đầu vào khác nhau. Thay vì tranh luận cảm tính, quy mô tổ hợp được lượng hóa rõ ràng: PM thấy 15 dòng thay vì 324, còn lập trình viên dễ dàng rà soát trực tiếp tệp `model.txt`.
 
 <div class="content-box warning-box textbook-block" markdown="1">
 Pairwise **không** đảm bảo phủ mọi bộ ba (3-tuple). Những lỗi chỉ xảy ra khi **Chrome + Linux + cổng thanh toán X** đồng thời xuất hiện cần kiểm thử **3-wise** hoặc ca kiểm thử nhắm mục tiêu (targeted test) cho các tổ hợp rủi ro cao. Pairwise là phương pháp **giảm tổ hợp có chủ đích**, không thay thế kiểm thử vét cạn khi quy định tuân thủ (compliance) hoặc hợp đồng bắt buộc kiểm tra 100% cấu hình.

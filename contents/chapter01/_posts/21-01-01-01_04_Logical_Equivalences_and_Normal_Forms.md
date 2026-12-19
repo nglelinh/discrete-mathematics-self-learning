@@ -22,7 +22,7 @@ Khi một hàm kiểm tra điều kiện có 12 biến Boolean, bảng chân tr�
 
 3. **Dạng chuẩn hội (CNF) và Dạng chuẩn tuyển (DNF)**:
    - **CNF** là phép HỘI ($$\land$$) của các mệnh đề tuyển (*clauses*): $$(l_1 \lor l_2) \land (l_3 \lor \neg l_4)$$. Đây là đầu vào tiêu chuẩn bắt buộc của mọi **SAT Solver**.
-   - **DNF** là phép TUYỂN ($$\lor$$) của các mệnh đề hội: $$(l_1 \land l_2) \lor (\neg l_1 \land l_3)$$. Rất trực quan để liệt kê các kịch bản làm biểu thức Đúng (ví dụ trong bảng chân trị hoặc luật kinh doanh).
+   - **DNF** là phép TUYỂN ($$\lor$$) của các mệnh đề hội: $$(l_1 \land l_2) \lor (\neg l_1 \land l_3)$$. Rất trực quan để liệt kê các trường hợp làm biểu thức Đúng (ví dụ trong bảng chân trị hoặc luật kinh doanh).
 
 4. **Ứng dụng tối ưu hóa mã nguồn & vi mạch**:
    Trình biên dịch (LLVM/GCC) và công cụ tổng hợp mạch (FPGA/ASIC) áp dụng chính các luật rút gọn này để loại bỏ cổng logic thừa, giảm diện tích silicon và tiết kiệm điện năng.

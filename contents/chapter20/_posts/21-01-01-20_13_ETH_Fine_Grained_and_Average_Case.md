@@ -65,7 +65,7 @@ Ngay bên trong lớp $$P$$, nhiều bài toán đặt ra câu hỏi về số m
 
 ## Độ khó trung bình và năm thế giới của Impagliazzo
 
-Impagliazzo (1995) phác họa năm kịch bản có thể xảy ra cho thế giới độ phức tạp:
+Impagliazzo (1995) phác họa năm trường hợp có thể xảy ra cho thế giới độ phức tạp:
 
 | Thế giới | Đặc trưng |
 |:---|:---|

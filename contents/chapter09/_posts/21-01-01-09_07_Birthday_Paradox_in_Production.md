@@ -142,9 +142,9 @@ Nhìn vào bảng này, Huy thấy rõ vì sao giải pháp “dùng INT32 ngẫ
 
 ## Tom Archer — từ phân tích lý thuyết đến mã kiểm chứng
 
-Tom Archer tóm lược một số kịch bản phổ biến trong production:
+Tom Archer tóm lược một số trường hợp phổ biến trong production:
 
-| Kịch bản | Không gian ID | Mức rủi ro |
+| Trường hợp | Không gian ID | Mức rủi ro |
 |:---|:---|:---|
 | Startup MVP, 32-bit ngẫu nhiên, 10.000 phần tử | INT32 | **Vượt xa** ngưỡng 1 phần triệu (~1,2% xác suất trùng) |
 | SaaS 10 triệu người dùng, 64-bit | INT64 | An toàn trong nhiều năm |

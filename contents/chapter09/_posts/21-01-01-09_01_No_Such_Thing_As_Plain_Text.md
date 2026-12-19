@@ -152,7 +152,7 @@ print(utf8_bytes.decode("latin-1"))     # Nguyá»…n
 
 Ba byte `E1 BB 85` của chữ `ễ` bị hiểu nhầm thành ba ký tự Latin-1 rời nhau: `á`, `»`, `…` — khớp chính xác với ảnh chụp màn hình trên staging. Không có byte nào bị mất, chỉ có **bảng tra bị chọn sai**.
 
-Một biến thể nghiêm trọng hơn là **mã hóa kép** (double encoding): chuỗi UTF-8 bị giải mã nhầm thành Latin-1 rồi lại bị mã hóa sang UTF-8 lần nữa trước khi ghi vào cơ sở dữ liệu. Khi đó dữ liệu trong bảng **đã bị hỏng thực sự**, không thể sửa chỉ bằng cách chỉnh tiêu đề HTTP mà phải chạy kịch bản chuyển đổi dữ liệu (migration). May mắn cho Minh là `psql` vẫn hiển thị đúng, chứng tỏ dãy byte trong PostgreSQL còn nguyên vẹn và lỗi chỉ xảy ra khi driver đọc dữ liệu sang Java.
+Một biến thể nghiêm trọng hơn là **mã hóa kép** (double encoding): chuỗi UTF-8 bị giải mã nhầm thành Latin-1 rồi lại bị mã hóa sang UTF-8 lần nữa trước khi ghi vào cơ sở dữ liệu. Khi đó dữ liệu trong bảng **đã bị hỏng thực sự**, không thể sửa chỉ bằng cách chỉnh tiêu đề HTTP mà phải chạy trường hợp chuyển đổi dữ liệu (migration). May mắn cho Minh là `psql` vẫn hiển thị đúng, chứng tỏ dãy byte trong PostgreSQL còn nguyên vẹn và lỗi chỉ xảy ra khi driver đọc dữ liệu sang Java.
 
 Lỗi encoding hiếm khi ném ra ngoại lệ rõ ràng; biểu hiện thường thấy chỉ là các ký tự lạ trên giao diện — giống sự cố email tiếng Nhật của Joel hay tên khách hàng Việt trên TaskFlow.
 

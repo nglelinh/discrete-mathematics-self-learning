@@ -85,7 +85,7 @@ Một lỗi kinh điển là chỉ kiểm tra `left < root < right` — phải k
 - Có 2 con: thay khóa nút đó bằng **phần tử kế tiếp Inorder** (nút nhỏ nhất của cây con phải — vốn chỉ có tối đa 1 con phải!), rồi xóa nút kế tiếp ấy!
 
 #### Bước 4: Giữ cây cân bằng để khóa chặt hiệu năng $$O(\log n)$$
-Tốc độ mọi thao tác BST đều là $$O(h)$$; các cơ chế xoay cây (AVL, Red–Black) bảo đảm $$h = O(\log n)$$ trong mọi kịch bản đầu vào!
+Tốc độ mọi thao tác BST đều là $$O(h)$$; các cơ chế xoay cây (AVL, Red–Black) bảo đảm $$h = O(\log n)$$ trong mọi trường hợp đầu vào!
 
 $$
 \text{Min-Heap tần suất} \xrightarrow{\text{Gộp 2 nhỏ nhất}} \text{Mã Huffman tối ưu}
