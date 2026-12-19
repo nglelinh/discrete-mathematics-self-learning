@@ -116,7 +116,7 @@ Các bộ giải tiêu biểu gồm: **SAT** (Kissat, Glucose), **SMT** (Z3) và
 | 8 | Rút gọn SAT → 3SAT | Làm chủ bài toán nguồn |
 | 9 | IS, CLIQUE, Vertex Cover | Rút gọn trên đồ thị |
 | 10 | Chu trình Hamilton và TSP | Độ khó bài toán định tuyến |
-| 11 | Thuật toán xấp xỉ | Chứng minh tỉ số xấp xỉ |
+| 11 | Thuật toán xấp xỉ | Chứng minh tỷ số xấp xỉ |
 | 12 | Parameterized Complexity (FPT) | Phân tích theo tham số |
 | 13 | ETH, fine-grained, average-case | Bản đồ độ phức tạp hiện đại |
 | 14 | Thực hành nghiên cứu | Triển khai dự án nghiên cứu |

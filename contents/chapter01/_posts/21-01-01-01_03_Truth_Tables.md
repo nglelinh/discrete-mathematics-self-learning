@@ -99,7 +99,7 @@ Với 3 biến $$p, q, r$$:
 
 **Ví dụ minh họa**:
 
-```python
+```text
 # Biểu thức: (p ∧ q) → r
 # Ta tính theo thứ tự:
 

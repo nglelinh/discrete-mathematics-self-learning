@@ -75,7 +75,7 @@ Lưu ý quan trọng: **đa thức bất kỳ $$n^k$$ luôn bị hàm mũ $$2^n$
    Chọn cặp chứng nhân **$$C = 15,\; n_0 = 1$$** $$\implies 3n^2 + 5n + 7 = O(n^2)$$! ✓
 2. **Chứng minh $$3n^2 + 5n + 7 = \Omega(n^2)$$:** Với mọi $$n \ge 1$$, $$5n + 7 > 0$$ nên $$3n^2 + 5n + 7 \ge 3n^2$$. Chọn **$$c = 3,\; n_0 = 1$$** $$\implies \Omega(n^2)$$! ✓
 3. **Kết hợp (1) và (2):** $$3n^2 + 5n + 7 = \Theta(n^2)$$!
-4. **Phản chứng $$2^{2n} \neq O(2^n)$$:** Xét tỉ số $$\frac{2^{2n}}{2^n} = 2^n \to +\infty$$ khi $$n \to \infty$$ — không thể bị chặn bởi bất kỳ hằng số $$C$$ nào! (Ngược lại, $$2^{n+10} = 1024 \cdot 2^n = \Theta(2^n)$$!)
+4. **Phản chứng $$2^{2n} \neq O(2^n)$$:** Xét tỷ số $$\frac{2^{2n}}{2^n} = 2^n \to +\infty$$ khi $$n \to \infty$$ — không thể bị chặn bởi bất kỳ hằng số $$C$$ nào! (Ngược lại, $$2^{n+10} = 1024 \cdot 2^n = \Theta(2^n)$$!)
 
 ### Giải thích: 4 bước làm chủ Ký hiệu Big-O không nhầm lẫn
 #### Bước 1: Đừng nhầm Big-O với "trường hợp xấu nhất"
@@ -184,7 +184,7 @@ Hàm $$n^2$$ có thuộc $$O(n^3)$$ không? Ngược lại, $$n^3$$ có thuộc 
 <summary>Đáp án</summary>
 
 - $$n^2 = O(n^3)$$ là **đúng**, vì $$n^2 \le n^3$$ với mọi $$n \ge 1$$ (chọn $$c=1, n_0=1$$).  
-- $$n^3 = O(n^2)$$ là **sai**, vì tỉ số $$n^3/n^2 = n \to \infty$$ không thể bị chặn trên bởi bất kỳ hằng số $$c$$ nào.
+- $$n^3 = O(n^2)$$ là **sai**, vì tỷ số $$n^3/n^2 = n \to \infty$$ không thể bị chặn trên bởi bất kỳ hằng số $$c$$ nào.
 
 </details>
 

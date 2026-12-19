@@ -6,7 +6,7 @@ date: 2021-01-01
 order: 11
 required: true
 lang: en
-excerpt: "Định nghĩa tỉ số xấp xỉ, PTAS và FPTAS; chứng minh thuật toán xấp xỉ tỷ lệ 2 cho Vertex Cover; thuật toán Christofides 3/2 cho Metric TSP và giới hạn không xấp xỉ được."
+excerpt: "Định nghĩa tỷ số xấp xỉ, PTAS và FPTAS; chứng minh thuật toán xấp xỉ tỷ lệ 2 cho Vertex Cover; thuật toán Christofides 3/2 cho Metric TSP và giới hạn không xấp xỉ được."
 ---
 
 <div class="textbook-epigraph" markdown="1">
@@ -35,7 +35,7 @@ Khi biết bài toán của công ty là NP-hard, kỹ sư không thể quay l�
 
 <div class="textbook-objectives" markdown="1">
 
-- **Định nghĩa** tỉ số xấp xỉ (*approximation ratio*), PTAS và FPTAS.
+- **Định nghĩa** tỷ số xấp xỉ (*approximation ratio*), PTAS và FPTAS.
 - **Chứng minh** thuật toán APPROX-VC đạt tỷ lệ xấp xỉ 2.
 - **Phát biểu** định lý Christofides cho Metric TSP và tính khó xấp xỉ của TSP tổng quát.
 
@@ -47,7 +47,7 @@ Khi biết bài toán của công ty là NP-hard, kỹ sư không thể quay l�
 
 <div class="textbook-definition" markdown="1">
 
-Đối với bài toán tối thiểu hóa, một thuật toán đạt **tỉ số xấp xỉ** $$\rho \ge 1$$ nếu với mọi thể hiện đầu vào $$I$$, giá trị lời giải $$A(I)$$ thỏa $$A(I)\le\rho\cdot\mathrm{OPT}(I)$$.
+Đối với bài toán tối thiểu hóa, một thuật toán đạt **tỷ số xấp xỉ** $$\rho \ge 1$$ nếu với mọi thể hiện đầu vào $$I$$, giá trị lời giải $$A(I)$$ thỏa $$A(I)\le\rho\cdot\mathrm{OPT}(I)$$.
 
 - **PTAS** (*Polynomial-Time Approximation Scheme*): với mọi $$\varepsilon>0$$ cố định, cho lời giải tỷ lệ $$1+\varepsilon$$ trong thời gian đa thức theo $$n$$ (số mũ có thể phụ thuộc vào $$1/\varepsilon$$).
 - **FPTAS** (*Fully PTAS*): thời gian chạy là đa thức theo cả $$n$$ lẫn $$1/\varepsilon$$.
@@ -71,7 +71,7 @@ while còn cạnh:
 
 **Chứng minh.**  
 - *Hợp lệ:* mọi cạnh đều chỉ bị xóa sau khi ít nhất một đầu mút của nó được đưa vào $$C$$, nên $$C$$ phủ toàn bộ cạnh của đồ thị.  
-- *Tỉ số 2:* gọi $$M$$ là tập các cạnh $$e=\{u,v\}$$ đã được chọn trong vòng lặp. Vì sau mỗi bước ta xóa toàn bộ cạnh kề với $$u$$ và $$v$$, tập $$M$$ là một ghép cặp (*matching*) không chung đỉnh, do đó $$\lvert C\rvert=2\lvert M\rvert$$. Mặt khác, mọi phủ đỉnh tối ưu đều phải chọn ít nhất một đầu mút cho mỗi cạnh trong $$M$$, suy ra $$\mathrm{OPT}\ge\lvert M\rvert$$, và từ đó $$\lvert C\rvert\le 2\,\mathrm{OPT}$$.
+- *Tỷ số 2:* gọi $$M$$ là tập các cạnh $$e=\{u,v\}$$ đã được chọn trong vòng lặp. Vì sau mỗi bước ta xóa toàn bộ cạnh kề với $$u$$ và $$v$$, tập $$M$$ là một ghép cặp (*matching*) không chung đỉnh, do đó $$\lvert C\rvert=2\lvert M\rvert$$. Mặt khác, mọi phủ đỉnh tối ưu đều phải chọn ít nhất một đầu mút cho mỗi cạnh trong $$M$$, suy ra $$\mathrm{OPT}\ge\lvert M\rvert$$, và từ đó $$\lvert C\rvert\le 2\,\mathrm{OPT}$$.
 
 </div>
 
@@ -96,7 +96,7 @@ Chọn dần từng cạnh chưa được phủ và thêm cả hai đầu mút v
 
 ## Giới hạn không thể xấp xỉ (*Inapproximability*)
 
-Với TSP tổng quát (không thỏa bất đẳng thức tam giác), không tồn tại thuật toán xấp xỉ với bất kỳ tỉ số hằng số nào trừ khi $$P=NP$$ (Sahni–Gonzalez). Định lý PCP còn mở đường cho nhiều kết quả giới hạn xấp xỉ sâu hơn đối với MAX-3SAT, CLIQUE và nhiều bài toán tối ưu khác (xem Arora–Barak).
+Với TSP tổng quát (không thỏa bất đẳng thức tam giác), không tồn tại thuật toán xấp xỉ với bất kỳ tỷ số hằng số nào trừ khi $$P=NP$$ (Sahni–Gonzalez). Định lý PCP còn mở đường cho nhiều kết quả giới hạn xấp xỉ sâu hơn đối với MAX-3SAT, CLIQUE và nhiều bài toán tối ưu khác (xem Arora–Barak).
 
 ### Giải thích: Chứng minh tay vì sao General TSP không thể xấp xỉ với tỷ lệ 1.000 (trừ khi $$P = NP$$)
 
@@ -129,5 +129,5 @@ Thuật toán xấp xỉ cung cấp bảo đảm định lượng chặt chẽ c
 ## Video tham khảo
 
 - **Nên xem trước:** <a href="https://www.youtube.com/watch?v=6t8luYUjw88">Vertex Cover Approximation</a> — Computational Thinking, tiếng Anh. Giới thiệu thuật toán xấp xỉ phủ đỉnh, ví dụ trọng tâm của bài.
-- <a href="https://www.youtube.com/watch?v=nwZjiQra0EA">Approximation Algorithms: Introduction by the Example of Vertex Cover</a> — Algorithms Lab, tiếng Anh. Phân tích tỉ số xấp xỉ trên bài toán Vertex Cover.
+- <a href="https://www.youtube.com/watch?v=nwZjiQra0EA">Approximation Algorithms: Introduction by the Example of Vertex Cover</a> — Algorithms Lab, tiếng Anh. Phân tích tỷ số xấp xỉ trên bài toán Vertex Cover.
 - <a href="https://www.youtube.com/watch?v=xyqIXdUXeU0">Approximation Algorithms 1 - Introduction and  Vertex Cover Problem</a> — Learn@Home, tiếng Anh. Khung lý thuyết thuật toán xấp xỉ trước khi đi vào chứng minh chi tiết.

@@ -10,7 +10,7 @@ lang: en
 excerpt: "Trình bày lực lượng tập hợp, tập lũy thừa, nguyên lý bao hàm–loại trừ cho hai và ba tập, tập đếm được và không đếm được, lập luận đường chéo Cantor và định lý Schröder–Bernstein."
 ---
 
-Đếm số phần tử của một tập hữu hạn thì dễ—nhưng làm sao so sánh kích thước của hai **tập vô hạn** như tập số tự nhiên $$\mathbb{N}$$, tập số chẵn, tập số hữu tỉ $$\mathbb{Q}$$ và tập số thực $$\mathbb{R}$$? Georg Cantor đã làm rung chuyển toàn bộ nền toán học thế kỷ 19 khi chứng minh rằng **có những cái vô hạn lớn hơn cái vô hạn khác**—và chính kỹ thuật **đường chéo hóa (diagonalization)** của ông sau này đã giúp Alan Turing chứng minh tồn tại những bài toán *không một máy tính nào giải được*!
+Đếm số phần tử của một tập hữu hạn thì dễ—nhưng làm sao so sánh kích thước của hai **tập vô hạn** như tập số tự nhiên $$\mathbb{N}$$, tập số chẵn, tập số hữu tỷ $$\mathbb{Q}$$ và tập số thực $$\mathbb{R}$$? Georg Cantor đã làm rung chuyển toàn bộ nền toán học thế kỷ 19 khi chứng minh rằng **có những cái vô hạn lớn hơn cái vô hạn khác**—và chính kỹ thuật **đường chéo hóa (diagonalization)** của ông sau này đã giúp Alan Turing chứng minh tồn tại những bài toán *không một máy tính nào giải được*!
 
 ## Kiến thức cần nhớ: Bốn phần chính của Lực lượng (Cardinality) & Tập Vô hạn
 

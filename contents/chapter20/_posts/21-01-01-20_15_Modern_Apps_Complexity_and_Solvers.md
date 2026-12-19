@@ -34,7 +34,7 @@ SAT là bài toán NP-complete (như đã chứng minh trong chương này), nh�
 1. **Bộ giải SAT công nghiệp.** Kissat 4.0 giành cả ba huy chương vàng ở các hạng mục chính tại SAT Competition 2024. Các bộ giải theo kiến trúc CDCL thường xuyên xử lý thành công những công thức CNF kiểm chứng phần mềm có hàng triệu biến. Tính NP-complete ở trường hợp xấu nhất và hiệu năng thực tế ở trường hợp trung vị là hai phát biểu hoàn toàn khác nhau — kết quả cuộc thi là minh chứng cụ thể cho sự phân biệt đó.
 2. **Thuật toán học từ dữ liệu.** Bộ chuẩn CLRS-30 (ICML 2022) cho thấy nhiều mô hình mạng nơ-ron đạt độ chính xác cao trên đồ thị nhỏ nhưng sụp đổ khi kích thước $$n$$ tăng lên. Đây là hạn chế về khả năng **tổng quát hóa thực nghiệm** chứ không tạo ra một lớp độ phức tạp mới, đồng thời nhắc nhở rằng không thể xem một mạng đã huấn luyện là một thuật toán thời gian đa thức có chứng minh tính đúng đắn.
 
-Liên hệ với Bài 20.13 (độ phức tạp mịn và trường hợp trung bình): khoảng cách thực tế ở các bộ giải SAT và hiện tượng sụt giảm ngoài phân phối (OOD) trên CLRS chính là *lý do* các lý thuyết phân tích sâu hơn này ra đời. Ghi chú này không bổ sung thêm phép rút gọn mới.
+Liên hệ với Bài 20-13 (độ phức tạp mịn và trường hợp trung bình): khoảng cách thực tế ở các bộ giải SAT và hiện tượng sụt giảm ngoài phân phối (OOD) trên CLRS chính là *lý do* các lý thuyết phân tích sâu hơn này ra đời. Ghi chú này không bổ sung thêm phép rút gọn mới.
 
 **Câu hỏi.** (1) Hãy phát biểu định lý Cook–Levin và kết quả huy chương của Kissat tại SAT Competition 2024 thành hai câu *không mâu thuẫn* với nhau. (2) Nếu một GNN đạt độ chính xác 99% cho bài toán BFS trên đồ thị 16 đỉnh của CLRS, nhận định nào về mặt lý thuyết thuật toán vẫn không được phép đưa ra?
 

@@ -111,7 +111,7 @@ Quan sát quá trình dựng ε-NFA theo từng khối từ biểu thức chính
 
 ## Chiều NFA → DFA
 
-Thực hiện bằng phép xây dựng tập con (*subset construction*) đã trình bày ở Bài 18.5.
+Thực hiện bằng phép xây dựng tập con (*subset construction*) đã trình bày ở Bài 18-05.
 
 ## Chiều DFA → biểu thức chính quy
 
