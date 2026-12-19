@@ -737,8 +737,8 @@ if (user.is_active and not user.is_banned) or (user.is_active and user.has_vip):
 
 (c) Mã nguồn sau khi rút gọn:
     ```python
-    if user.is_active and (not user.is_banned or user.has_vip):
-        grant_access()
+if user.is_active and (not user.is_banned or user.has_vip):
+    grant_access()
     ```
 
 (d) Kiểm tra với $a = T, b = T, v = F$:

@@ -38,7 +38,7 @@ excerpt: "Áp dụng hàm sinh để giải quan hệ truy hồi theo quy trình
 
 - **Thực hiện** quy trình 4 bước: đặt $$G(x)$$, nhân hai vế truy hồi với $$x^n$$ rồi lấy tổng, giải đại số tìm $$G(x)$$ và khai triển đọc hệ số.
 - **Giải** hệ thức truy hồi tuyến tính bậc 1 và bậc 2 (như Fibonacci) bằng hàm sinh.
-- **Phân tích** hàm sinh dạng phân thức hữu tỉ thành tổng các phân thức đơn giản.
+- **Phân tích** hàm sinh dạng phân thức hữu tỷ thành tổng các phân thức đơn giản.
 - **So sánh** phương pháp hàm sinh với phương pháp phương trình đặc trưng (Chương 10).
 
 **Từ khóa**: giải truy hồi bằng hàm sinh, nhân $$x^n$$, phân thức từng phần, Fibonacci, phương trình đặc trưng.
@@ -57,7 +57,7 @@ excerpt: "Áp dụng hàm sinh để giải quan hệ truy hồi theo quy trình
 
 ## Ví dụ Fibonacci
 
-Dưới đây là minh họa đầy đủ quy trình 4 bước cho dãy Fibonacci — hệ thức truy hồi bậc 2 kinh điển có hàm sinh ở dạng phân thức hữu tỉ.
+Dưới đây là minh họa đầy đủ quy trình 4 bước cho dãy Fibonacci — hệ thức truy hồi bậc 2 kinh điển có hàm sinh ở dạng phân thức hữu tỷ.
 
 Xét dãy Fibonacci:
 
@@ -111,7 +111,7 @@ Từ biểu thức phân thức này, ta có thể khai triển để suy ra cô
 
 ## Phân thức từng phần
 
-Khi hàm sinh có dạng phân thức hữu tỉ, ta thường phân tích nó thành tổng các phân thức đơn giản hơn. Chẳng hạn, phân thức
+Khi hàm sinh có dạng phân thức hữu tỷ, ta thường phân tích nó thành tổng các phân thức đơn giản hơn. Chẳng hạn, phân thức
 
 <div class="textbook-equation" markdown="1">
 $$
@@ -262,7 +262,7 @@ So sánh ưu điểm và hạn chế của phương pháp hàm sinh so với ph�
 - **Quy trình 4 bước**: đặt $$G(x)=\sum a_n x^n$$; nhân truy hồi với $$x^n$$ rồi lấy tổng; giải phương trình đại số tìm $$G(x)$$; khai triển để đọc hệ số.
 - Phép dịch chỉ số trong truy hồi tương ứng với việc nhân $$x$$ hoặc $$x^2$$ vào hàm sinh.
 - Dãy Fibonacci có $$G(x) = x/(1-x-x^2)$$, cho kết quả tương đương phương trình đặc trưng.
-- **Phân tích phân thức từng phần** giúp chuyển hàm sinh hữu tỉ về các chuỗi chuẩn để đọc công thức đóng $$a_n$$.
+- **Phân tích phân thức từng phần** giúp chuyển hàm sinh hữu tỷ về các chuỗi chuẩn để đọc công thức đóng $$a_n$$.
 - Với truy hồi bậc 1 không thuần nhất, chẳng hạn $$a_n=2a_{n-1}+1$$, ta thu được $$G(x)=x/((1-x)(1-2x))$$.
 
 Ở bài tiếp theo, chúng ta sẽ tìm hiểu **nguyên lý bao hàm–loại trừ** — công cụ đếm khi các tập hợp có phần giao nhau.

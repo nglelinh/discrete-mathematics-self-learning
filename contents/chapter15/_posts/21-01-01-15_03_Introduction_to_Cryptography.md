@@ -50,7 +50,7 @@ Số học modulo cung cấp công cụ tính toán trên các lớp số dư, c
 ### 2. Kiến trúc Toán học của Hệ mật RSA
 - Chọn hai số nguyên tố lớn $$p, q$$; đặt $$n = pq$$ và $$\varphi(n) = (p-1)(q-1)$$.
 - Chọn $$e$$ nguyên tố cùng nhau với $$\varphi(n)$$, tính $$d = e^{-1} \bmod \varphi(n)$$.
-- **Mã hóa:** $$C = M^e \bmod n$$. **Giải mã:** $$M = C^d \bmod n$$ (đúng nhờ Định lý Euler: $$(M^e)^d = M^{ed} = M^{1 + k\varphi(n)} \equiv M \pmod n$$!).
+- **Mã hóa:** $$C = M^e \bmod n$$. **Giải mã:** $$M = C^d \bmod n$$ (đúng với $$\gcd(M,n)=1$$ nhờ Định lý Euler: $$(M^e)^d = M^{ed} = M^{1 + k\varphi(n)} \equiv M \pmod n$$; mở rộng cho mọi $$M$$ bằng Định lý thặng dư Trung Hoa!).
 
 ### 3. Chữ ký Số (Digital Signatures)
 - **Bản chất:** Đảo ngược vai trò khóa: người gửi ký bằng **khóa bí mật $$d$$** ($$S = h(M)^d \bmod n$$), bất kỳ ai cũng xác thực được bằng **khóa công khai $$e$$** (kiểm tra $$S^e \equiv h(M) \pmod n$$) — bảo đảm tính xác thực và chống chối bỏ!

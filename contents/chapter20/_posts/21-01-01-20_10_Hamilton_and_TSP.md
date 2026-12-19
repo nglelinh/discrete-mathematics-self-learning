@@ -88,7 +88,7 @@ Cho đồ thị 4 đỉnh $$G$$ có các cạnh $$\{(1,2), (2,3), (3,4), (4,1), 
 
 ## Tài liệu đọc thêm
 
-Garey–Johnson (phần Hamilton); Vazirani (thuật toán xấp xỉ cho Metric TSP ở Bài 20.11).
+Garey–Johnson (phần Hamilton); Vazirani (thuật toán xấp xỉ cho Metric TSP ở Bài 20-11).
 
 ## Tóm tắt
 

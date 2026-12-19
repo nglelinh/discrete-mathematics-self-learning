@@ -108,14 +108,14 @@ Nói cách khác, dưới giả thuyết $$P\neq NP$$, tồn tại những bài 
 | `3SAT` (mỗi mệnh đề 3 literal) | Chưa biết | Có | **Có** | **NP-complete** |
 | `TSP-OPT` (tìm hành trình ngắn nhất, trả về giá trị) | Chưa biết | Không (không phải bài quyết định) | **Có** | **NP-hard** (không phải NPC) |
 | `HALT` (Bài toán Dừng) | Không | Không (bất khả quyết định!) | **Có** | **NP-hard** (và undecidable) |
-| `FACTORING` (phân tích thừa số) | Chưa biết | Có (và $$\in \mathrm{coNP}$$) | Có lẽ không | **Ứng viên NP-intermediate** |
+| `FACTORING` (phiên bản quyết định) | Chưa biết | Có (và $$\in \mathrm{coNP}$$, nhờ chứng chỉ Pratt) | Có lẽ không | **Ứng viên NP-intermediate** |
 
 Bảng phân loại 5 dòng này xóa sạch hiểu lầm phổ biến nhất của người học: *"NP-hard nghĩa là bài toán nằm trong NP nhưng rất khó"* — hoàn toàn sai, NP-hard có thể nằm vượt ra ngoài $$NP$$ rất xa!
 
 ## Bài tập
 
 1. Trình bày lại đầy đủ chứng minh hai ý (1) và (3) của định lý quan trọng.
-2. Giả sử đã biết Independent Set (IS) là NP-complete và có rút gọn $$\mathrm{IS}\le_p\mathrm{VC}$$ (xem Bài 20.9), hãy suy ra Vertex Cover (VC) là NP-complete.
+2. Giả sử đã biết Independent Set (IS) là NP-complete và có rút gọn $$\mathrm{IS}\le_p\mathrm{VC}$$ (xem Bài 20-09), hãy chứng minh $$\mathrm{VC}\in NP$$ và suy ra Vertex Cover (VC) là NP-complete.
 3. Đọc phần phác thảo chứng minh định lý Ladner trong Arora–Barak.
 
 ## Tài liệu đọc thêm

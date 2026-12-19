@@ -378,7 +378,7 @@ Kiểm tra với $$n = 1$$: công thức cho $$a_1 = 18 - 3 - 7 = 8$$, khớp v�
 </div>
 
 <div class="content-box warning-box textbook-block" markdown="1">
-**Sai lầm thường gặp**: Khi chọn dạng nghiệm riêng, người học thường quên kiểm tra xem dạng thử có bị trùng với nghiệm thuần nhất hay không. Nếu xảy ra trùng lặp (cộng hưởng), ta phải nhân thêm $$n$$ (hoặc $$n^s$$) vào dạng nghiệm thử. Trường hợp này sẽ được trình bày đầy đủ ở Bài 10.3.
+**Sai lầm thường gặp**: Khi chọn dạng nghiệm riêng, người học thường quên kiểm tra xem dạng thử có bị trùng với nghiệm thuần nhất hay không. Nếu xảy ra trùng lặp (cộng hưởng), ta phải nhân thêm $$n$$ (hoặc $$n^s$$) vào dạng nghiệm thử. Trường hợp này sẽ được trình bày đầy đủ ở Bài 10-03.
 </div>
 
 ## Ứng dụng trong Khoa học Máy tính

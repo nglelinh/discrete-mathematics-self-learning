@@ -28,7 +28,7 @@ Chạy thử một hàm với 1.000 số chẵn thấy bình phương của chú
    Giả sử $$P$$ đúng với một đối tượng **tùy ý** (không chọn số cụ thể như $$n = 4$$!), khai triển định nghĩa hình thức của $$P$$, biến đổi đại số hợp lệ, và chỉ ra đối tượng kết quả thỏa đúng định nghĩa của $$Q$$.
 
 2. **Định nghĩa hình thức là "đòn bẩy" đầu tiên**:
-   Phần lớn bế tắc khi viết chứng minh đến từ việc không mở định nghĩa: số chẵn là $$n = 2k$$ ($$k \in \mathbb{Z}$$), số lẻ là $$n = 2k+1$$, chia hết $$a \mid b$$ là $$\exists c \in \mathbb{Z},\; b = ac$$, số hữu tỉ là $$p/q$$ với $$q \neq 0$$.
+   Phần lớn bế tắc khi viết chứng minh đến từ việc không mở định nghĩa: số chẵn là $$n = 2k$$ ($$k \in \mathbb{Z}$$), số lẻ là $$n = 2k+1$$, chia hết $$a \mid b$$ là $$\exists c \in \mathbb{Z},\; b = ac$$, số hữu tỷ là $$p/q$$ với $$q \neq 0$$.
 
 3. **Chứng minh phản đảo (Proof by Contraposition) — Người anh em song sinh**:
    Khi $$P \to Q$$ khó đi thẳng (ví dụ *"Nếu $$n^2$$ chẵn thì $$n$$ chẵn"*), ta dùng luật tương đương $$(P \to Q) \equiv (\neg Q \to \neg P)$$ và chứng minh trực tiếp từ $$\neg Q$$ sang $$\neg P$$ dễ hơn gấp bội!

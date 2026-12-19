@@ -215,7 +215,7 @@ $$
 Dù không phải ai cũng đi sâu vào xử lý tín hiệu, cách nhìn này vẫn rất giá trị trong thiết kế hệ thống nói chung:
 
 - Hệ thống có trạng thái (stateful) luôn chịu ảnh hưởng từ lịch sử vận hành.
-- Tính ổn định (stability) của hệ thống phụ thuộc trực tiếp vào độ lớn các hệ số (như mô-đun nghiệm đặc trưng $$\rho$$ đã học ở Bài 10.2).
+- Tính ổn định (stability) của hệ thống phụ thuộc trực tiếp vào độ lớn các hệ số (như mô-đun nghiệm đặc trưng $$\rho$$ đã học ở Bài 10-02).
 - Hành vi dài hạn của hệ thống có thể được dự đoán sớm thông qua việc phân tích hệ thức truy hồi.
 
 Tư duy này liên kết chặt chẽ với hệ thống điều khiển (control systems), xử lý luồng dữ liệu (stream processing), vòng phản hồi (feedback loops) và các mô hình chuỗi thời gian trong học máy.

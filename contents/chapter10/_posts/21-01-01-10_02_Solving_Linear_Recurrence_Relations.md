@@ -163,7 +163,7 @@ $$
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/fibonacci-binet.mp4"></video>
 </div>
 
-Video dài khoảng 2 phút 40 giây: hình xoắn ốc từ các hình vuông cạnh Fibonacci, tỉ số $$F_{n+1}/F_n$$ tiến về $$\varphi$$, thế $$F_n = r^n$$ để được phương trình đặc trưng $$r^2 = r + 1$$ với hai nghiệm $$\varphi, \psi$$, dùng $$F_0 = 0, F_1 = 1$$ tìm hằng số và ra công thức Binet $$F_n = \frac{\varphi^n - \psi^n}{\sqrt5}$$, giải thích vì sao $$F_n$$ là số nguyên gần $$\varphi^n/\sqrt5$$ nhất, và ví dụ nghiệm kép $$a_n = 4a_{n-1} - 4a_{n-2}$$ cho $$a_n = (1+2n)2^n$$.
+Video dài khoảng 2 phút 40 giây: hình xoắn ốc từ các hình vuông cạnh Fibonacci, tỷ số $$F_{n+1}/F_n$$ tiến về $$\varphi$$, thế $$F_n = r^n$$ để được phương trình đặc trưng $$r^2 = r + 1$$ với hai nghiệm $$\varphi, \psi$$, dùng $$F_0 = 0, F_1 = 1$$ tìm hằng số và ra công thức Binet $$F_n = \frac{\varphi^n - \psi^n}{\sqrt5}$$, giải thích vì sao $$F_n$$ là số nguyên gần $$\varphi^n/\sqrt5$$ nhất, và ví dụ nghiệm kép $$a_n = 4a_{n-1} - 4a_{n-2}$$ cho $$a_n = (1+2n)2^n$$.
 
 ## Trường hợp 2: Nghiệm bội
 
