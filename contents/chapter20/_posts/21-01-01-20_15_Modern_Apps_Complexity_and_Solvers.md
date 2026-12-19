@@ -49,6 +49,14 @@ $$C_1 = (\neg x_1 \lor x_2), \qquad C_2 = (\neg x_1 \lor \neg x_2 \lor x_3), \qq
    - Thế vào $$C_3 = (\neg x_1 \lor \neg x_3)$$ → **MÂU THUẪN!**
 3. **Học mệnh đề mới:** Thay vì chỉ lùi lại thử nhánh khác rồi sau này lại vô tình đặt $$x_1 = \text{True}$$ lần nữa ở một nhánh khác, CDCL rút ra ngay mệnh đề học được $$C_{\text{learned}} = (\neg x_1)$$ và bổ sung vào công thức! Từ giây phút đó, toàn bộ nửa không gian tìm kiếm có $$x_1 = \text{True}$$ bị cắt tỉa vĩnh viễn!
 
+### Video ngắn: Vòng lặp bộ giải SAT CDCL hiện đại
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-2015-complexity-solvers.mp4"></video>
+</div>
+
+Video dài khoảng 14 giây (có nhạc nền nhẹ): luồng lan truyền đơn vị (BCP), phát hiện mâu thuẫn, học mệnh đề mới và quay lui thông minh.
+
 ## Video tham khảo
 
 - **Nên xem trước:** <a href="https://www.youtube.com/watch?v=YX40hbAHx3s">P vs. NP and the Computational Complexity Zoo</a> — hackerdashery, tiếng Anh. Nhấn mạnh rằng NP-complete phản ánh độ khó trường hợp xấu nhất, không có nghĩa mọi thể hiện đều khó.

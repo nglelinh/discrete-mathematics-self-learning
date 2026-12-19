@@ -95,6 +95,14 @@ Giả sử bạn cần kiểm tra xem một đồ thị khổng lồ $$G$$ có *
 
 Từ đồ thị 10.000 đỉnh ban đầu, quy tắc Buss nén bài toán xuống một hạt nhân nhỏ xíu tối đa **25 cạnh** trong vài mili-giây trước khi chạy tìm kiếm!
 
+### Video ngắn: So sánh độ phức tạp XP O(nᵏ) và FPT O(2ᵏ·n)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-2012-parameterized-fpt.mp4"></video>
+</div>
+
+Video dài khoảng 13 giây (có nhạc nền nhẹ): đặt k = 10, n = 10⁵ cho thấy sự khác biệt khổng lồ giữa 10⁵⁰ và ≈ 10⁸.
+
 ## Bài tập
 
 1. Viết đầy đủ chứng minh tính đúng đắn và độ phức tạp cho thuật toán VC-FPT.

@@ -115,6 +115,14 @@ Thử trên đầu vào $$N = 91, k = 10$$:
 
 Vì cả trường hợp CÓ lẫn trường hợp KHÔNG đều có chứng chỉ đa thức, $$\mathrm{FACT} \in NP \cap \mathrm{coNP}$$.
 
+### Video ngắn: So sánh NP, coNP và giao NP ∩ coNP
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-2004-conp-consequences.mp4"></video>
+</div>
+
+Video dài khoảng 13 giây (có nhạc nền nhẹ): đối chiếu chứng chỉ YES của SAT (NP), chứng chỉ NO của TAUT (coNP) và vị trí FACTORING (quyết định).
+
 ## Bài tập
 
 1. Viết lại chứng minh $$P\subseteq\mathrm{coNP}$$ đầy đủ từng bước.

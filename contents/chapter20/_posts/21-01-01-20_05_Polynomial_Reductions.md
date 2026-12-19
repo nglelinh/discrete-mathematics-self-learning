@@ -116,6 +116,14 @@ Giả sử bạn đã biết `3SAT` là bài toán rất khó (NP-complete) và 
 
 **Mẹo nhớ không bao giờ nhầm:** Dấu $$\le_p$$ đọc là *"dễ hơn hoặc bằng"*. Muốn chứng minh $$B$$ khó, phải đặt bài toán **ĐÃ BIẾT KHÓ ở bên TRÁI** ($$\text{Đã biết khó} \le_p B$$) để đẩy độ khó sang $$B$$!
 
+### Video ngắn: Sơ đồ rút gọn đa thức A ≤ₚ B
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-2005-poly-reductions.mp4"></video>
+</div>
+
+Video dài khoảng 14 giây (có nhạc nền nhẹ): biến đổi x → f(x) trong thời gian đa thức bảo toàn câu trả lời x ∈ A ⇔ f(x) ∈ B.
+
 ## Bài tập
 
 1. Chứng minh định lý bắc cầu với chặn cụ thể khi $$f$$ chạy trong thời gian $$n^2$$ và $$g$$ chạy trong thời gian $$m^3$$.

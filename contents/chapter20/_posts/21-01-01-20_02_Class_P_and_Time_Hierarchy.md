@@ -106,6 +106,14 @@ Vì sao ta chứng minh được $$\mathrm{TIME}(n^2) \subsetneq \mathrm{TIME}(n
 
 **Kiểm tra mâu thuẫn:** Giả sử có máy $$M^*$$ chạy trong $$c \cdot n^2$$ bước giải được ngôn ngữ $$L(D)$$. Chọn phiên bản đệm dài của $$\langle M^* \rangle$$ sao cho $$n > c$$ (tức $$c \cdot n^2 < n^3$$). Khi chạy $$D(\langle M^* \rangle)$$, đồng hồ $$n^3$$ **đủ giờ** để mô phỏng trọn vẹn $$M^*(\langle M^* \rangle)$$ rồi lật ngược đáp án — mâu thuẫn! Do đó $$L(D) \in \mathrm{TIME}(n^4) \setminus \mathrm{TIME}(n^2)$$.
 
+### Video ngắn: Các tầng TIME(n) ⊊ TIME(n²) ⊊ TIME(n³)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-2002-class-p-time-hierarchy.mp4"></video>
+</div>
+
+Video dài khoảng 13 giây (có nhạc nền nhẹ): ba vòng tròn lồng chặt minh họa Định lý Time Hierarchy trong lớp P.
+
 ## Bài tập
 
 1. Chứng minh chi tiết: nếu $$A,B\in P$$ thì $$A\cap B\in P$$.

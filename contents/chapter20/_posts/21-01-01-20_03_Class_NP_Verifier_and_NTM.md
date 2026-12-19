@@ -111,6 +111,14 @@ Giải một câu đố Sudoku cỡ $$100 \times 100$$ từ đầu có thể t�
 
 **Cảnh báo lỗi kinh điển:** Nếu bạn chỉ dùng thuật toán quay lui vét cạn để tìm nghiệm mà không chỉ ra chứng chỉ $$c$$ ngắn, bạn chưa chứng minh được bài toán thuộc $$NP$$. Trong mọi bài chứng minh $$A \in NP$$, chỉ cần viết đúng 3 dòng: (1) $$c$$ là gì, (2) vì sao $$\vert c \vert = \text{poly}(\vert x \vert)$$, và (3) bộ kiểm chứng $$V(x, c)$$ chạy đa thức ra sao.
 
+### Video ngắn: Kiểm chứng chứng chỉ đa thức V(x, y)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-2003-class-np-verifier.mp4"></video>
+</div>
+
+Video dài khoảng 13 giây (có nhạc nền nhẹ): đầu vào x và chứng chỉ y đi qua Verifier đa thức trả về YES để minh họa định nghĩa lớp NP.
+
 ## Bài tập
 
 1. Viết giả mã bộ kiểm chứng cho bài toán chu trình Hamilton (HC) và phân tích thời gian chạy.

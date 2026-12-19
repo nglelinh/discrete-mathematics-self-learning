@@ -110,6 +110,14 @@ Giả sử có một thuật toán đa thức $$\mathcal{A}$$ luôn tìm đượ
 
 Vậy chỉ cần nhìn xem $$\mathcal{A}$$ trả về $$\le 1.000n$$ hay $$> 1.000n$$ là ta giải được ngay `Hamilton Cycle` trong thời gian đa thức $$\implies P = NP$$! Đây là lý do **bất đẳng thức tam giác** là chiếc chìa khóa thần kỳ phân tách Metric TSP (xấp xỉ được 1,5) với General TSP (không thể xấp xỉ).
 
+### Video ngắn: Đảm bảo xấp xỉ 2-lần cho Vertex Cover
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dm-2011-approximation.mp4"></video>
+</div>
+
+Video dài khoảng 13 giây (có nhạc nền nhẹ): so sánh thanh chi phí OPT với nghiệm ALG ≤ 2·OPT của thuật toán ghép cặp.
+
 ## Bài tập
 
 1. Tự trình bày lại chứng minh thuật toán xấp xỉ tỷ lệ 2 cho Vertex Cover mà không xem tài liệu.
