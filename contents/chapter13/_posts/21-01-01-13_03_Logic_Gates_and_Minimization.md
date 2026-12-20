@@ -394,6 +394,11 @@ Quan sát mạch SOP (AND–OR, vòng tròn nhỏ biểu thị đảo tín hiệ
 <script src="{{ '/public/js/explainers/boolean-explainer.js' | relative_url }}"></script>
 
 
+### Thí nghiệm mạch số trên breadboard
+
+[Digital Systems Lab — Thí nghiệm Hệ thống số](https://digital-lab-simulation.vercel.app/) là phòng thí nghiệm mạch số tương tác trên breadboard 2D/3D. Người học có thể đặt các IC cổng logic lên breadboard, nối nguồn Vcc và GND, sau đó đối chiếu bảng chân trị do công cụ tự lập (có thể xuất ra tệp CSV) và theo dõi giản đồ thời gian của các tín hiệu.
+
+
 ## Bài tập
 
 ### Bài tập 1

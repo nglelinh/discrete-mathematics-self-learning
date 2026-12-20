@@ -341,6 +341,9 @@ Thử xây dựng dạng SOP (tổng các tích) và POS (tích các tổng) t�
 </div>
 <script src="{{ '/public/js/boolean-expression-evaluator.js' | relative_url }}"></script>
 
+Bảng chân trị của một hàm Boole cũng có thể được kiểm chứng trên mạch thực: [Digital Systems Lab — Thí nghiệm Hệ thống số](https://digital-lab-simulation.vercel.app/) cho phép lắp mạch tổ hợp từ các IC cổng logic trên breadboard 2D/3D và tự động lập bảng chân trị của mạch.
+
+
 ## Bài tập
 
 ### Bài tập 1

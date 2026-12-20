@@ -506,6 +506,11 @@ Như vậy, khối ALU là một mạng cổng tổ hợp có cấu trúc gồm 
 
 Half adder và full adder vốn đã có biểu thức gọn (XOR và hàm đa số). Các mạch MUX và decoder ở dạng SOP chuẩn ánh xạ trực tiếp sang các bảng tra cứu LUT trên FPGA (Mục 13.6). Khi cần hiện thực chỉ bằng cổng NAND, ta biến đổi biểu thức qua luật De Morgan và các kỹ thuật tối thiểu hóa ở Mục 13.3–13.5.
 
+## Thí nghiệm mạch số
+
+Các mạch tổ hợp trong bài có thể được lắp thử trên [Digital Systems Lab — Thí nghiệm Hệ thống số](https://digital-lab-simulation.vercel.app/), phòng thí nghiệm breadboard 2D/3D cho phép đặt IC, nối dây, lập bảng chân trị tự động và quan sát giản đồ thời gian, chẳng hạn độ trễ lan truyền của bit nhớ trong bộ cộng.
+
+
 ## Bài tập
 
 ### Bài tập 1
