@@ -131,7 +131,7 @@ Mệnh đề trong logic được phân thành hai loại:
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/logical-ops.mp4"></video>
 </div>
 
-Video dài 2 phút 45 giây (thuyết minh sẽ được thêm sau): điều kiện đăng nhập p ∧ q ∧ (¬r ∨ s); phép hội cần cả hai, phép tuyển chỉ cần một; phép kéo theo chỉ sai khi đúng kéo theo sai. Đố: không mưa mà đường ướt, câu «nếu mưa thì đường ướt» đúng hay sai?
+Video dài 2 phút 45 giây: điều kiện đăng nhập p ∧ q ∧ (¬r ∨ s); phép hội cần cả hai, phép tuyển chỉ cần một; phép kéo theo chỉ sai khi đúng kéo theo sai. Đố: không mưa mà đường ướt, câu «nếu mưa thì đường ướt» đúng hay sai?
 
 ### Giải thích: Tính tay giá trị một điều kiện kiểm tra quyền truy cập và bảng chân trị $$p \to q$$
 

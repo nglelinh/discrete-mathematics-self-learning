@@ -218,7 +218,7 @@ Cách làm thực hành luôn có hệ thống: duyệt cột $$F$$, lấy tất
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/half-adder-sum-sop.mp4"></video>
 </div>
 
-Video dài 2 phút 54 giây (chưa có lời dẫn): từ bảng chân trị viết hai minterm của bit tổng, mô phỏng cả bốn đầu vào trên mạch SOP, rồi nhận ra đó chính là XOR.
+Video dài 2 phút 54 giây: từ bảng chân trị viết hai minterm của bit tổng, mô phỏng cả bốn đầu vào trên mạch SOP, rồi nhận ra đó chính là XOR.
 
 
 ### Hai cách lập dạng nối rời chính tắc (SOP chuẩn)

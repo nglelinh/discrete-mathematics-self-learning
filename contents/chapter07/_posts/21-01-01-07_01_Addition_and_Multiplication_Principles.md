@@ -159,7 +159,7 @@ Quy tắc nhân thực chất là hệ quả trực tiếp của công thức t�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/add-mult.mp4"></video>
 </div>
 
-Video dài 2 phút 47 giây (thuyết minh sẽ được thêm sau): chọn một món thì cộng (3+2=5), chọn combo thì nhân (3×2=6); Hà Nội–Đà Nẵng: 3 chuyến thẳng cộng 4×2 quá cảnh bằng 11 cách. Đố: PIN có ít nhất một chữ 9, có được cộng bốn vị trí không?
+Video dài 2 phút 47 giây: chọn một món thì cộng (3+2=5), chọn combo thì nhân (3×2=6); Hà Nội–Đà Nẵng: 3 chuyến thẳng cộng 4×2 quá cảnh bằng 11 cách. Đố: PIN có ít nhất một chữ 9, có được cộng bốn vị trí không?
 
 ### Thử nghiệm: cây quy tắc cộng và nhân
 

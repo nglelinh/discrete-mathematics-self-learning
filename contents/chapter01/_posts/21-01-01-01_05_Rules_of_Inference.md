@@ -116,7 +116,7 @@ Các biểu thức $$p_1, p_2, \dots, p_n$$ gọi là **giả thiết** (hay **t
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/inference-rules.mp4"></video>
 </div>
 
-Video dài 2 phút 47 giây (thuyết minh sẽ được thêm sau): từ bốn tiền đề, nối tam đoạn luận giả định, modus tollens rồi tam đoạn luận tuyển để buộc kết luận cơ sở dữ liệu bị ngắt. Đố: cảnh báo đỏ bật, suy ra CPU quá tải được không?
+Video dài 2 phút 47 giây: từ bốn tiền đề, nối tam đoạn luận giả định, modus tollens rồi tam đoạn luận tuyển để buộc kết luận cơ sở dữ liệu bị ngắt. Đố: cảnh báo đỏ bật, suy ra CPU quá tải được không?
 
 ### Giải thích: Dựng chuỗi suy diễn 6 bước tìm nguyên nhân sập máy chủ
 

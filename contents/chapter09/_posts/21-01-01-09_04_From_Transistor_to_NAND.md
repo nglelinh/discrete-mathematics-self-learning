@@ -94,7 +94,7 @@ Mạch **full-adder** (mạch cộng đầy đủ) bổ sung thêm đầu vào c
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/nand-to-adder.mp4"></video>
 </div>
 
-Video dài 2 phút 51 giây (chưa có lời dẫn): từ công tắc (transistor) và cổng NAND, dựng half adder chỉ bằng NAND, rồi chạy tay $$3+2=5$$ ($$11_2+10_2$$) trên bộ cộng 2-bit, cuối cùng thoáng qua chuỗi 8-bit.
+Video dài 2 phút 51 giây: từ công tắc (transistor) và cổng NAND, dựng half adder chỉ bằng NAND, rồi chạy tay $$3+2=5$$ ($$11_2+10_2$$) trên bộ cộng 2-bit, cuối cùng thoáng qua chuỗi 8-bit.
 
 <div data-demo="logic-gates-builder"></div>
 

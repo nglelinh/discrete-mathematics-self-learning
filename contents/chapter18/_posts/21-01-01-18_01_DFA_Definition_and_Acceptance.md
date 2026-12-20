@@ -133,7 +133,7 @@ DFA thường được biểu diễn theo hai cách trực quan: bằng **sơ đ
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/dfa-acceptance.mp4"></video>
 </div>
 
-Video dài 2 phút 55 giây (thuyết minh sẽ được thêm sau): máy hai trạng thái chỉ nhớ số bit 1 chẵn hay lẻ; chạy tay 10110 thì từ chối, 1010 thì chấp nhận.
+Video dài 2 phút 55 giây: máy hai trạng thái chỉ nhớ số bit 1 chẵn hay lẻ; chạy tay 10110 thì từ chối, 1010 thì chấp nhận.
 
 ## Công cụ tương tác
 

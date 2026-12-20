@@ -88,7 +88,7 @@ Với văn phạm ở dạng chuẩn CNF, thuật toán CYK dùng quy hoạch đ
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/cyk-aabb.mp4"></video>
 </div>
 
-Video dài 2 phút 54 giây (thuyết minh sẽ được thêm sau): điền bảng tam giác CYK cho chuỗi aabb trên văn phạm CNF sinh a^n b^n; S nằm ở ô đỉnh nên chuỗi thuộc ngôn ngữ.
+Video dài 2 phút 54 giây: điền bảng tam giác CYK cho chuỗi aabb trên văn phạm CNF sinh a^n b^n; S nằm ở ô đỉnh nên chuỗi thuộc ngôn ngữ.
 
 ### Giải thích: Điền tay bảng tam giác CYK cho chuỗi `aabb`
 

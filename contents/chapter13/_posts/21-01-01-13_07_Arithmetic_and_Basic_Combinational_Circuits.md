@@ -81,7 +81,7 @@ Thay $$G = (0,0,1,0)$$ và $$P = (1,1,0,1)$$: số hạng $$P_3 P_2 G_1 = 1\cdot
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/carry-lookahead.mp4"></video>
 </div>
 
-Video dài 3 phút 7 giây (chưa có lời dẫn): tín hiệu $$G_i = A_i B_i$$, $$P_i = A_i \oplus B_i$$, công thức $$C_4$$, và ví dụ $$1011_2 + 0110_2$$ cho $$C_4 = P_3 P_2 G_1 = 1$$ sau hai tầng cổng.
+Video dài 3 phút 7 giây: tín hiệu $$G_i = A_i B_i$$, $$P_i = A_i \oplus B_i$$, công thức $$C_4$$, và ví dụ $$1011_2 + 0110_2$$ cho $$C_4 = P_3 P_2 G_1 = 1$$ sau hai tầng cổng.
 
 ### Giải thích: Kiến trúc phân cấp 4 bước xây dựng Bộ Số học Logic (ALU)
 #### Bước 1: Tách nhỏ phép cộng nhiều bit thành bài toán 1-bit (Full Adder)
@@ -176,7 +176,7 @@ Tên gọi **half adder** (“nửa” bộ cộng) xuất phát từ việc m�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/half-adder.mp4"></video>
 </div>
 
-Video dài 2 phút 55 giây (chưa có lời dẫn): dựng bảng chân trị, đọc ra $$S = A \oplus B$$ và $$C = AB$$, rồi cho tín hiệu chạy qua sơ đồ cổng với hai bộ đầu vào $$01$$ và $$11$$.
+Video dài 2 phút 55 giây: dựng bảng chân trị, đọc ra $$S = A \oplus B$$ và $$C = AB$$, rồi cho tín hiệu chạy qua sơ đồ cổng với hai bộ đầu vào $$01$$ và $$11$$.
 
 ## Full adder (bộ cộng đầy đủ) — cộng ba bit ($$A, B, C_{in}$$)
 
@@ -247,7 +247,7 @@ Biểu thức này tương đương với $$C_{out} = AB + (A \oplus B)C_{in}$$,
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/full-adder.mp4"></video>
 </div>
 
-Video dài 3 phút 6 giây (chưa có lời dẫn): bảng chân trị 8 hàng, biểu thức $$S = A \oplus B \oplus C_{in}$$ và $$C_{out} = AB + (A \oplus B)C_{in}$$, rồi ghép hai half adder với một cổng OR.
+Video dài 3 phút 6 giây: bảng chân trị 8 hàng, biểu thức $$S = A \oplus B \oplus C_{in}$$ và $$C_{out} = AB + (A \oplus B)C_{in}$$, rồi ghép hai half adder với một cổng OR.
 
 ## Bộ cộng lan truyền nhớ (ripple-carry) — cộng $$n$$ bit
 
@@ -339,7 +339,7 @@ Quan sát bộ cộng 4 bit gồm bốn full adder nối tiếp: theo dõi bit n
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/ripple-carry-adder.mp4"></video>
 </div>
 
-Video dài 3 phút 2 giây (chưa có lời dẫn): bốn full adder mắc nối tiếp, ví dụ $$1011_2 + 0110_2 = 10001_2$$, độ trễ $$t_{\mathrm{RCA}} \approx n \cdot t_{FA}$$, và phép trừ nhờ số bù 2 (đảo $$B$$, đặt $$C_0 = 1$$).
+Video dài 3 phút 2 giây: bốn full adder mắc nối tiếp, ví dụ $$1011_2 + 0110_2 = 10001_2$$, độ trễ $$t_{\mathrm{RCA}} \approx n \cdot t_{FA}$$, và phép trừ nhờ số bù 2 (đảo $$B$$, đặt $$C_0 = 1$$).
 
 ## Mạch nhân — tích riêng phần và mạch mảng
 
@@ -395,7 +395,7 @@ $$
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/array-multiplier.mp4"></video>
 </div>
 
-Video dài 2 phút 56 giây (chưa có lời dẫn): tích riêng phần bằng cổng AND, sơ đồ bốn AND và hai half adder, ví dụ $$11_2 \times 11_2 = 1001_2 = 9$$.
+Video dài 2 phút 56 giây: tích riêng phần bằng cổng AND, sơ đồ bốn AND và hai half adder, ví dụ $$11_2 \times 11_2 = 1001_2 = 9$$.
 
 ## Các mạch tổ hợp cơ bản khác
 
@@ -429,7 +429,7 @@ Trong ALU, MUX chọn giữa kết quả của phép cộng, AND, OR… dựa th
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/mux-2to1.mp4"></video>
 </div>
 
-Video dài 2 phút 54 giây (chưa có lời dẫn): biểu thức $$Y = I_0\bar S + I_1 S$$, sơ đồ hai AND–một NOT–một OR, và vai trò chọn kết quả theo opcode trong ALU.
+Video dài 2 phút 54 giây: biểu thức $$Y = I_0\bar S + I_1 S$$, sơ đồ hai AND–một NOT–một OR, và vai trò chọn kết quả theo opcode trong ALU.
 
 ### Bộ giải mã (Decoder) 2-to-4
 
@@ -464,7 +464,7 @@ $$
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/decoder-2to4.mp4"></video>
 </div>
 
-Video dài 2 phút 59 giây (chưa có lời dẫn): bốn minterm, bảng chân trị one-hot, sơ đồ hai NOT và bốn AND, ví dụ $$A_1 A_0 = 10_2$$ chỉ bật $$Y_2$$.
+Video dài 2 phút 59 giây: bốn minterm, bảng chân trị one-hot, sơ đồ hai NOT và bốn AND, ví dụ $$A_1 A_0 = 10_2$$ chỉ bật $$Y_2$$.
 
 ### Bộ so sánh (Comparator) 1-bit
 
@@ -482,7 +482,7 @@ Video dài 2 phút 59 giây (chưa có lời dẫn): bốn minterm, bảng chân
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/comparator-1bit.mp4"></video>
 </div>
 
-Video dài 2 phút 56 giây (chưa có lời dẫn): $$\mathrm{EQ} = (A \oplus B)'$$, $$\mathrm{GT} = A B'$$, $$\mathrm{LT} = A' B$$, sơ đồ cổng, và cách ghép từ MSB khi so sánh $$n$$ bit.
+Video dài 2 phút 56 giây: $$\mathrm{EQ} = (A \oplus B)'$$, $$\mathrm{GT} = A B'$$, $$\mathrm{LT} = A' B$$, sơ đồ cổng, và cách ghép từ MSB khi so sánh $$n$$ bit.
 
 ### Ghép các khối thành ALU
 

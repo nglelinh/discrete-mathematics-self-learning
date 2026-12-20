@@ -418,7 +418,7 @@ Bạn có thể thử tính các số hạng, quan sát đồ thị tăng trư�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/hanoi-recurrence.mp4"></video>
 </div>
 
-Video dài 2 phút 50 giây (thuyết minh sẽ được thêm sau): chuyển tháp 3 đĩa hết 7 bước, đúng 2 lần tháp 2 cộng 1 bước đĩa lớn; hệ thức H(n) = 2H(n-1) + 1 và công thức đóng 2^n − 1. Đố: năm đĩa, H(5) bằng bao nhiêu?
+Video dài 2 phút 50 giây: chuyển tháp 3 đĩa hết 7 bước, đúng 2 lần tháp 2 cộng 1 bước đĩa lớn; hệ thức H(n) = 2H(n-1) + 1 và công thức đóng 2^n − 1. Đố: năm đĩa, H(5) bằng bao nhiêu?
 
 ## Ví dụ tính tay làm từng bước: Mở vòng lặp giải bài toán Tháp Hà Nội $$H_n = 2H_{n-1} + 1$$
 

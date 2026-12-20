@@ -171,7 +171,7 @@ Lưu ý rằng các liên kết mềm (*symlink*) hoặc tham chiếu chéo có 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/trees-intro.mp4"></video>
 </div>
 
-Video dài 2 phút 49 giây (thuyết minh sẽ được thêm sau): năm đỉnh với một cạnh thừa tạo chu trình; bỏ cạnh đó thì E = V − 1, liên thông, đúng một đường đi — đó là cây. Đố: sáu đỉnh, sáu cạnh, liên thông, có phải cây?
+Video dài 2 phút 49 giây: năm đỉnh với một cạnh thừa tạo chu trình; bỏ cạnh đó thì E = V − 1, liên thông, đúng một đường đi — đó là cây. Đố: sáu đỉnh, sáu cạnh, liên thông, có phải cây?
 
 ### Minh họa tương tác
 

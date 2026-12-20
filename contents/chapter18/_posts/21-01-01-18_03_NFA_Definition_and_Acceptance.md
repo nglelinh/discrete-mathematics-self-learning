@@ -103,7 +103,7 @@ Với các mẫu ngôn ngữ như “kết thúc bằng $$x$$” hoặc “chứ
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/nfa-acceptance.mp4"></video>
 </div>
 
-Video dài 2 phút 41 giây (thuyết minh sẽ được thêm sau): NFA đoán khi nào bắt đầu khớp hậu tố 01; chạy tay 001 thì chấp nhận vì S cuối có q2, còn 010 thì từ chối dù đã từng đi qua q2 giữa chuỗi.
+Video dài 2 phút 41 giây: NFA đoán khi nào bắt đầu khớp hậu tố 01; chạy tay 001 thì chấp nhận vì S cuối có q2, còn 010 thì từ chối dù đã từng đi qua q2 giữa chuỗi.
 
 ### Minh họa tương tác
 

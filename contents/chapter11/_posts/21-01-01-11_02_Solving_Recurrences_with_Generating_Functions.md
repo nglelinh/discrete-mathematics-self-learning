@@ -195,7 +195,7 @@ Hãy chạy trọn 4 bước mà **không cần** tách nghiệm thuần nhất 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/generating-functions.mp4"></video>
 </div>
 
-Video dài 2 phút 50 giây (thuyết minh sẽ được thêm sau): tính a(0) đến a(3) theo a(n)=3a(n-1)+2ⁿ, đóng vào G(x), tách thành hai chuỗi hình học 3·3ⁿ và 2·2ⁿ; trừ từng cột khớp đúng dãy, ra a(n)=3ⁿ⁺¹−2ⁿ⁺¹. Đố: a(4)=3⁵−2⁵ bằng bao nhiêu?
+Video dài 2 phút 50 giây: tính a(0) đến a(3) theo a(n)=3a(n-1)+2ⁿ, đóng vào G(x), tách thành hai chuỗi hình học 3·3ⁿ và 2·2ⁿ; trừ từng cột khớp đúng dãy, ra a(n)=3ⁿ⁺¹−2ⁿ⁺¹. Đố: a(4)=3⁵−2⁵ bằng bao nhiêu?
 
 ### Giải thích: Tại sao phương pháp hàm sinh là "cỗ máy tự động"
 1. **Bước 1 — Cẩn thận chỉ số bắt đầu của tổng:** Luôn kiểm tra hệ thức truy hồi đúng từ $$n = 1$$ hay $$n = 2$$, và trừ đúng các số hạng đầu ($$a_0$$, $$a_1 x$$) khi viết vế trái theo $$G(x)$$.

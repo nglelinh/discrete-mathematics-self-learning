@@ -341,7 +341,7 @@ Không tốn thêm một dòng chứng minh nào, ta thu ngay thêm một luật
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/boolean-algebra.mp4"></video>
 </div>
 
-Video dài 2 phút 50 giây (thuyết minh sẽ được thêm sau): mô phỏng mạch x + xy, thấy đèn luôn theo x nên cổng AND thừa (luật hấp thụ); đối ngẫu cho ngay x(x+y)=x; bảng De Morgan khớp từng dòng. Đố: với x=0, y=1, (x+y)' có bằng x' + y' không?
+Video dài 2 phút 50 giây: mô phỏng mạch x + xy, thấy đèn luôn theo x nên cổng AND thừa (luật hấp thụ); đối ngẫu cho ngay x(x+y)=x; bảng De Morgan khớp từng dòng. Đố: với x=0, y=1, (x+y)' có bằng x' + y' không?
 
 ### Giải thích: Bốn mẹo đại số để rút gọn biểu thức Boole nhanh và không sót
 1. **Bước 1 — Đẩy dấu phủ định vào tận biến đơn bằng De Morgan trước tiên:** Biến $$\overline{x + y} = \bar{x}\bar{y}$$ và $$\overline{xy} = \bar{x} + \bar{y}$$ để giải phóng ngoặc lớn.

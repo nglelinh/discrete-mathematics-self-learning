@@ -74,7 +74,7 @@ Theo luận đề Church–Turing, khái niệm trực giác về “thuật to�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/turing-increment.mp4"></video>
 </div>
 
-Video dài 2 phút 47 giây (thuyết minh sẽ được thêm sau): máy Turing cộng 1 vào 1011 trên băng; q_right đi tìm ô trống, q_carry đổi 1 thành 0 rồi viết 1 khi gặp 0, ra 1100 (11 + 1 = 12).
+Video dài 2 phút 47 giây: máy Turing cộng 1 vào 1011 trên băng; q_right đi tìm ô trống, q_carry đổi 1 thành 0 rồi viết 1 khi gặp 0, ra 1100 (11 + 1 = 12).
 
 ### Minh họa máy Turing: băng, đầu đọc và trạng thái
 

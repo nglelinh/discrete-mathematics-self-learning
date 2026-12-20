@@ -204,7 +204,7 @@ Nếu một hệ thống đủ mạnh có thể tự chứng minh rằng nó kh�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/propositions.mp4"></video>
 </div>
 
-Video dài 2 phút 50 giây (thuyết minh sẽ được thêm sau): phân loại sáu câu vào cửa Mệnh đề hoặc Không — câu đúng, câu sai vẫn là mệnh đề, mệnh lệnh thì không, vị từ có biến tự do thì chưa, chân trị khách quan dù chưa biết, và nghịch lý kẻ nói dối. Đố: «Hôm nay là thứ Hai» có phải mệnh đề không?
+Video dài 2 phút 50 giây: phân loại sáu câu vào cửa Mệnh đề hoặc Không — câu đúng, câu sai vẫn là mệnh đề, mệnh lệnh thì không, vị từ có biến tự do thì chưa, chân trị khách quan dù chưa biết, và nghịch lý kẻ nói dối. Đố: «Hôm nay là thứ Hai» có phải mệnh đề không?
 
 ### Giải thích: Phân loại 6 phát biểu thực tế bằng tiêu chuẩn mệnh đề
 

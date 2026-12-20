@@ -164,7 +164,7 @@ Với thuật toán Kahn: ban đầu chỉ có $$A$$ đạt bậc vào bằng 0;
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/topo-sort-kahn.mp4"></video>
 </div>
 
-Video dài 2 phút 48 giây (thuyết minh sẽ được thêm sau): đếm bậc vào từng môn, rồi chạy Kahn với hàng đợi bậc 0 cho đến khi xếp đủ 5/5 môn.
+Video dài 2 phút 48 giây: đếm bậc vào từng môn, rồi chạy Kahn với hàng đợi bậc 0 cho đến khi xếp đủ 5/5 môn.
 
 ### Minh họa sắp xếp topo: Kahn và DFS từng bước
 

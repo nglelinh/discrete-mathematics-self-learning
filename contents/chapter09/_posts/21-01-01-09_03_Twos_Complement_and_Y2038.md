@@ -130,7 +130,7 @@ Tương tự bài endianness, cần tách hai lớp: **(1)** dãy bit vật lý 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/twos-complement.mp4"></video>
 </div>
 
-Video dài 2 phút 50 giây (thuyết minh sẽ được thêm sau): vòng 16 mẫu bit, 0111 cộng 1 thành −8, lấy số đối của 5, rồi tính 6 − 5 chỉ bằng mạch cộng.
+Video dài 2 phút 50 giây: vòng 16 mẫu bit, 0111 cộng 1 thành −8, lấy số đối của 5, rồi tính 6 − 5 chỉ bằng mạch cộng.
 
 ### Minh họa bù hai, cộng có nhớ và Y2038
 

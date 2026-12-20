@@ -115,7 +115,7 @@ Phần hiện thực vật lý (công tắc, mạch tích hợp, sơ đồ mạc
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:8px;background:#0e0e10;" src="{{ site.baseurl }}/public/videos/reels/basic-logic-gates.mp4"></video>
 </div>
 
-Video dài 2 phút 47 giây (chưa có lời dẫn): lần lượt gắn AND, OR, NOT, NAND, NOR, XOR rồi XNOR vào hai công tắc và một đèn, bật mọi tổ hợp, và nhớ rằng chỉ riêng NAND đã đủ dựng mọi cổng còn lại.
+Video dài 2 phút 47 giây: lần lượt gắn AND, OR, NOT, NAND, NOR, XOR rồi XNOR vào hai công tắc và một đèn, bật mọi tổ hợp, và nhớ rằng chỉ riêng NAND đã đủ dựng mọi cổng còn lại.
 
 
 ![Cổng AND chuẩn ANSI]({{ site.baseurl }}/img/course/AND_ANSI_Labelled.svg)
