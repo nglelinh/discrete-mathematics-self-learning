@@ -13,7 +13,7 @@ enableTimeBar: true
 
 Tiết 35b (45 phút) — ch13 `13_07`
 
-*Bài học: [Mạch Cộng, Mạch Nhân và Các Mạch Tổ hợp Cơ bản](https://discrete-mathematics-for-computer-science-iuh.pages.dev/contents/chapter13/21/01/01/Arithmetic_and_Basic_Combinational_Circuits.html)*
+*Bài học: [Mạch Cộng, Mạch Nhân và Các Mạch Tổ hợp Cơ bản](https://discrete-mathematics-self-learning.pages.dev/contents/chapter13/21/01/01/Arithmetic_and_Basic_Combinational_Circuits.html)*
 
 ---
 

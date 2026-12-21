@@ -1,7 +1,7 @@
 name: Deploy to Cloudflare Pages
 
 # Builds the site (both configs) and deploys it plus functions/ (Mezon login) to the
-# Cloudflare Pages project "discrete-mathematics-for-computer-science-iuh" as production. Needs repo secrets
+# Cloudflare Pages project "discrete-mathematics-self-learning" as production. Needs repo secrets
 # CLOUDFLARE_API_TOKEN (Cloudflare Pages: Edit) and CLOUDFLARE_ACCOUNT_ID.
 
 on:
@@ -122,7 +122,7 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           wranglerVersion: '4.171.0'
-          command: pages deploy _site --project-name=discrete-mathematics-for-computer-science-iuh --branch=main --commit-hash=${{ github.sha }}
+          command: pages deploy _site --project-name=discrete-mathematics-self-learning --branch=main --commit-hash=${{ github.sha }}
 
       - name: Deploy skipped
         if: env.HAS_CF_TOKEN != 'true'

@@ -13,7 +13,7 @@ enableTimeBar: true
 
 Tiết 16 (45 phút) — ch07 `07_01`
 
-*Bài học: [Quy tắc Cộng và Nhân](https://discrete-mathematics-for-computer-science-iuh.pages.dev/contents/chapter07/21/01/01/Addition_and_Multiplication_Principles.html)*
+*Bài học: [Quy tắc Cộng và Nhân](https://discrete-mathematics-self-learning.pages.dev/contents/chapter07/21/01/01/Addition_and_Multiplication_Principles.html)*
 
 ---
 
