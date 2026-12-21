@@ -118,5 +118,11 @@
     "title_vn": "Độ phức tạp Tính toán",
     "title_en": "Computational Complexity",
     "summary": "Lộ trình NCS 14 bài: P/NP/coNP, ≤ₚ, Cook–Levin, rút gọn 3SAT–IS–VC–TSP (có chứng minh), xấp xỉ, FPT, ETH/average-case, và thực hành bắt đầu nghiên cứu. Có bài tùy chọn về SAT 2024 và CLRS OOD."
+  },
+  "21": {
+    "slug": "chapter21",
+    "title_vn": "Đề thi",
+    "title_en": "Exam Problems",
+    "summary": "Đề thi Toán rời rạc của các trường đại học kèm lời giải ngắn gọn, có dẫn về bài học tương ứng."
   }
 }
