@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 250" width="520" height="250" role="img" aria-labelledby="t-en" font-family="Georgia, 'Times New Roman', serif" font-size="17">
+<title id="t-en">Hasse diagram of (B, S)</title>
+<rect width="520" height="250" fill="#ffffff"/>
+<g stroke="#24292f" stroke-width="1.6" fill="none">
+<line x1="90" y1="190" x2="55" y2="120"/><line x1="90" y1="190" x2="125" y2="120"/>
+<line x1="55" y1="120" x2="90" y2="50"/><line x1="125" y1="120" x2="90" y2="50"/>
+<line x1="280" y1="190" x2="245" y2="120"/><line x1="280" y1="190" x2="315" y2="120"/>
+<line x1="245" y1="120" x2="280" y2="50"/><line x1="315" y1="120" x2="280" y2="50"/>
+<line x1="440" y1="190" x2="440" y2="120"/>
+</g>
+<g fill="#ffffff" stroke="#24292f" stroke-width="1.6">
+<circle cx="90" cy="190" r="6"/><circle cx="55" cy="120" r="6"/><circle cx="125" cy="120" r="6"/><circle cx="90" cy="50" r="6"/>
+<circle cx="280" cy="190" r="6"/><circle cx="245" cy="120" r="6"/><circle cx="315" cy="120" r="6"/><circle cx="280" cy="50" r="6"/>
+<circle cx="440" cy="190" r="6"/><circle cx="440" cy="120" r="6"/>
+</g>
+<g fill="#24292f" text-anchor="middle">
+<text x="90" y="216">1</text><text x="38" y="126">5</text><text x="143" y="126">7</text><text x="90" y="34">35</text>
+<text x="280" y="216">2</text><text x="224" y="126">10</text><text x="337" y="126">14</text><text x="280" y="34">70</text>
+<text x="440" y="216">3</text><text x="440" y="104">15</text>
+</g>
+</svg>
