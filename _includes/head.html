@@ -45,8 +45,6 @@
 <script src="{{ site.baseurl }}/public/js/exercise-system.js"></script>
   <script src="{{ site.baseurl }}/public/js/textbook.js" defer></script>
 
-  <link rel="apple-touch-icon-precomposed" sizes="122x144" href="{{ '/public/logo.png' | absolute_url }}">
-  <link rel="shortcut icon" href="{{ '/public/convex-logo-144x144.png' | absolute_url }}">
 
   <link rel="alternate" type="application/rss+xml" title="RSS" href="{{ '/atom.xml' | absolute_url }}">
 
@@ -64,4 +62,9 @@
   {% if site.cloudflare_analytics_token and site.cloudflare_analytics_token != "" %}
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.cloudflare_analytics_token }}"}'></script>
   {% endif %}
+  <meta name="theme-color" content="#4c1d95">
+  <link rel="icon" type="image/svg+xml" href="{{ '/public/favicon.svg' | relative_url }}">
+  <link rel="icon" type="image/x-icon" href="{{ '/public/favicon.ico' | relative_url }}" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ '/public/apple-touch-icon.png' | relative_url }}">
+  <script src="{{ '/public/js/reader-ux.js' | relative_url }}" defer></script>
 </head>
