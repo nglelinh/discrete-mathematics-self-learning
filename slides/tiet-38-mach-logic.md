@@ -197,7 +197,7 @@ Không xét nhớ **vào** từ cột trước.
 
 ## Half adder — sơ đồ
 
-![Half adder](../img/course/Half_Adder.svg)
+![Half adder](../img/course/half_adder.svg)
 
 **Sum** = XOR; **Carry** = AND.  
 Không có nhớ **vào** (Cin) → “nửa” bộ cộng.

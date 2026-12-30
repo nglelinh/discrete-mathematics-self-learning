@@ -90,7 +90,7 @@ $$
 
 ## Half adder — Hình
 
-![Half adder](../img/course/Half_Adder.svg)
+![Half adder](../img/course/half_adder.svg)
 
 XOR → Sum · AND → Carry
 
