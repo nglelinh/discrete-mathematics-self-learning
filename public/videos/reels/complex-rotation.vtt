@@ -1,0 +1,150 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.042
+Số phức z bằng hai cộng i.
+
+2
+00:00:02.042 --> 00:00:03.769
+Nhân với i, nó đi đâu?
+
+3
+00:00:05.400 --> 00:00:08.950
+Nó quay một góc vuông, sang trừ một cộng hai i.
+
+4
+00:00:09.100 --> 00:00:11.683
+Nhân i thêm lần nữa, rồi lần nữa.
+
+5
+00:00:11.683 --> 00:00:13.641
+Mỗi lần là một góc vuông.
+
+6
+00:00:13.641 --> 00:00:17.946
+Sau bốn lần, điểm về đúng chỗ cũ, vì i mũ bốn bằng một.
+
+7
+00:00:23.400 --> 00:00:27.123
+Nhưng phép nhân không chỉ tác động lên một điểm.
+
+8
+00:00:27.123 --> 00:00:32.785
+Cả mặt phẳng cùng quay chín mươi độ, lưới, lá cờ, và hai vectơ một với i.
+
+9
+00:00:34.400 --> 00:00:39.938
+Nhân với số thực hai thì khác: không quay gì cả, mọi thứ chỉ to gấp đôi.
+
+10
+00:00:43.000 --> 00:00:48.196
+Nhân với một cộng i: mặt phẳng quay bốn lăm độ và giãn căn hai lần.
+
+11
+00:00:48.196 --> 00:00:52.538
+Điểm màu xanh đi tới không phẩy năm cộng một phẩy năm i.
+
+12
+00:00:53.200 --> 00:00:58.015
+Giờ nhân lặp với số có độ dài không phẩy chín, góc ba mươi độ.
+
+13
+00:00:58.015 --> 00:01:01.354
+Mỗi bước: quay ba mươi độ, co lại một chút.
+
+14
+00:01:04.800 --> 00:01:10.008
+Mười hai bước là đủ một vòng, bán kính chỉ còn khoảng một phẩy một.
+
+15
+00:01:10.008 --> 00:01:12.185
+Cứ thế, nó xoáy dần vào gốc.
+
+16
+00:01:18.100 --> 00:01:23.832
+Nếu độ dài đúng bằng một và góc là bảy mươi hai độ, điểm không co lại nữa.
+
+17
+00:01:23.832 --> 00:01:29.331
+Năm bước, nó vẽ một ngũ giác đều rồi quay về chỗ cũ: w mũ năm bằng một.
+
+18
+00:01:35.600 --> 00:01:37.650
+Quy tắc chung là gì?
+
+19
+00:01:37.800 --> 00:01:39.799
+z dài hai, góc hai lăm độ.
+
+20
+00:01:39.799 --> 00:01:42.567
+w dài một phẩy năm, góc năm mươi độ.
+
+21
+00:01:42.567 --> 00:01:46.950
+Tích có độ dài ba, góc bảy lăm độ: độ dài nhân, góc cộng.
+
+22
+00:01:47.100 --> 00:01:49.896
+Mô đun nhân nhau, acgumen cộng nhau.
+
+23
+00:01:49.896 --> 00:01:55.023
+Và nhân với a cộng b i chính là nhân với một ma trận hai nhân hai.
+
+24
+00:01:55.800 --> 00:02:01.172
+Nhân với một cộng i chính là nhân với ma trận một, trừ một; một, một.
+
+25
+00:02:01.172 --> 00:02:04.986
+Cả hai cách đều đưa hai cộng i tới một cộng ba i.
+
+26
+00:02:04.986 --> 00:02:08.723
+Cột một là ảnh của số một, cột hai là ảnh của i.
+
+27
+00:02:09.700 --> 00:02:16.482
+Chia cho một cộng i là làm ngược lại: quay ngược bốn mươi lăm độ và co lại căn hai lần.
+
+28
+00:02:16.482 --> 00:02:19.444
+Điểm một cộng ba i về đúng hai cộng i.
+
+29
+00:02:19.444 --> 00:02:21.392
+Đó là ma trận nghịch đảo.
+
+30
+00:02:22.200 --> 00:02:25.393
+Số phức liên hợp là phản xạ qua trục thực.
+
+31
+00:02:25.393 --> 00:02:30.868
+z nhân z ngang bằng năm, bằng bình phương độ dài, vì hai góc triệt tiêu.
+
+32
+00:02:30.868 --> 00:02:35.050
+Phản xạ đảo hướng nên không phải phép nhân số phức nào.
+
+33
+00:02:35.200 --> 00:02:41.385
+Cos theta cộng i sin theta chạy trên đường tròn đơn vị, và ứng với ma trận quay.
+
+34
+00:02:41.385 --> 00:02:50.662
+Quay ba mươi độ rồi bốn mươi lăm độ là quay bảy mươi lăm độ, nên công thức cộng góc của cos chính là phần thực của tích.
+
+35
+00:02:55.600 --> 00:03:01.310
+Câu đố cho bạn: nhân với số w nào thì sau đúng sáu lần là quay về chỗ cũ?
+
+36
+00:03:01.310 --> 00:03:03.187
+Có bao nhiêu số như vậy?
+
+37
+00:03:03.187 --> 00:03:04.908
+Hãy để lại đáp án nhé.
+

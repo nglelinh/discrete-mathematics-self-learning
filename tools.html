@@ -1,0 +1,64 @@
+---
+layout: page
+title: Công cụ Tương tác
+permalink: /tools/
+---
+
+<div class="chapter-intro">
+    <h1>🧮 Công cụ tương tác Toán Rời Rạc</h1>
+    <p class="lead">Mỗi minh hoạ chạy ngay trong bài học: chỉnh dữ liệu, chạy từng bước, thấy phản ví dụ. Bấm tên bài để mở công cụ đúng chỗ trong bài.</p>
+</div>
+
+<style>
+  .hub-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 16px; margin: 24px 0; }
+  .hub-card { border: 1px solid #d0d7de; border-radius: 12px; padding: 16px 18px; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+  .hub-card h3 { margin: 0 0 6px; font-size: 1.05rem; border: 0; }
+  .hub-card .hub-icon { font-size: 1.6rem; line-height: 1; }
+  .hub-card p { margin: 4px 0 8px; color: #475569; font-size: .9rem; }
+  .hub-card ul { margin: 0; padding-left: 1.1rem; font-size: .88rem; }
+  .hub-card li { margin: 2px 0; }
+  .hub-meta { font-size: .8rem; color: #64748b; }
+  .hub-widgets td, .hub-widgets th { vertical-align: top; padding: 4px 8px; }
+</style>
+
+## 🚀 Minh hoạ (Svelte + D3)
+
+<div class="hub-grid">
+{% for t in site.data.tools.explainers %}
+  <div class="hub-card" id="{{ t.id }}">
+    <div class="hub-icon">{{ t.icon }}</div>
+    <h3>{{ t.name }}</h3>
+    <p>{{ t.desc }}</p>
+    <div class="hub-meta">Có trong {{ t.lessons | size }} bài học:</div>
+    <ul>
+    {% for path in t.lessons %}
+      {% assign found = site.posts | where: "path", path | first %}
+      {% if found %}<li><a href="{{ found.url | relative_url }}">{{ found.title }}</a></li>{% endif %}
+    {% endfor %}
+    </ul>
+  </div>
+{% endfor %}
+</div>
+
+## 🧩 Widget cổ điển trong bài
+
+Các widget gốc vẫn được giữ nguyên bên cạnh minh hoạ mới.
+
+<table class="hub-widgets">
+  <thead><tr><th>Widget</th><th>Bài học</th></tr></thead>
+  <tbody>
+  {% for w in site.data.tools.widgets %}
+    <tr>
+      <td>{{ w.name }}</td>
+      <td>
+      {% for path in w.lessons %}
+        {% assign found = site.posts | where: "path", path | first %}
+        {% if found %}<a href="{{ found.url | relative_url }}">{{ found.title }}</a>{% unless forloop.last %}, {% endunless %}{% endif %}
+      {% endfor %}
+      </td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+
+<p class="hub-meta">Danh sách được sinh từ <code>_data/tools.yml</code> (chạy <code>node explainers/gen-tools-data.mjs</code> sau khi thêm/bớt embed).</p>

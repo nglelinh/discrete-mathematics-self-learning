@@ -1,0 +1,142 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.434
+Một khung thép chịu năm mươi trường hợp tải.
+
+2
+00:00:03.434 --> 00:00:07.102
+Cùng một ma trận A, năm mươi vế phải khác nhau.
+
+3
+00:00:07.102 --> 00:00:12.800
+Khử Gauss lại từ đầu cho từng trường hợp là làm đi làm lại cùng một việc.
+
+4
+00:00:12.800 --> 00:00:16.000
+Ý tưởng: khử A một lần, ghi lại các bước.
+
+5
+00:00:21.600 --> 00:00:25.046
+Khử Gauss, và mỗi hệ số nhân được ghi vào L.
+
+6
+00:00:25.046 --> 00:00:28.257
+Hàng hai trừ hai lần hàng một: hệ số hai.
+
+7
+00:00:28.257 --> 00:00:31.155
+Hàng ba cộng hàng một: hệ số trừ một.
+
+8
+00:00:31.155 --> 00:00:34.210
+Rồi hàng ba cộng hàng hai: lại trừ một.
+
+9
+00:00:34.210 --> 00:00:38.831
+U là tam giác trên, L là tam giác dưới chứa các hệ số nhân.
+
+10
+00:00:43.400 --> 00:00:46.130
+Kiểm tra: hàng ba của L nhân với U.
+
+11
+00:00:46.130 --> 00:00:53.152
+Trừ một lần hàng một, trừ một lần hàng hai, cộng hàng ba của U, ra đúng trừ hai, bảy, hai.
+
+12
+00:00:53.152 --> 00:00:54.400
+L nhân U bằng A.
+
+13
+00:00:56.100 --> 00:00:58.821
+Mỗi bước khử là một ma trận sơ cấp.
+
+14
+00:00:58.821 --> 00:01:04.573
+Nhân trái với E hai một của trừ hai là trừ hai lần hàng một khỏi hàng hai.
+
+15
+00:01:04.573 --> 00:01:10.869
+Nghịch đảo của nó cộng lại hai lần, và tích của hai ma trận đó là ma trận đơn vị.
+
+16
+00:01:11.800 --> 00:01:13.739
+L là tích các nghịch đảo.
+
+17
+00:01:13.739 --> 00:01:20.954
+Nhân từng ma trận nghịch đảo, mỗi hệ số nhân rơi đúng vào một ô của L mà không trộn vào nhau.
+
+18
+00:01:31.800 --> 00:01:36.398
+Về hình học, A bằng L nhân U là hai phép biến đổi nối nhau.
+
+19
+00:01:36.398 --> 00:01:38.814
+U trượt ngang, rồi L trượt dọc.
+
+20
+00:01:38.814 --> 00:01:43.723
+Hai phép trượt đều giữ diện tích, nên định thức của A bằng một.
+
+21
+00:02:00.400 --> 00:02:02.893
+Giải A x bằng b qua hai lần thế.
+
+22
+00:02:02.893 --> 00:02:09.982
+Thế xuôi L y bằng b, từ trên xuống: y một bằng năm, y hai bằng trừ mười hai, y ba bằng hai.
+
+23
+00:02:09.982 --> 00:02:16.603
+Rồi thế ngược U x bằng y, từ dưới lên: x ba bằng hai, x hai bằng một, x một bằng một.
+
+24
+00:02:16.603 --> 00:02:18.785
+Kiểm tra A nhân x ra đúng b.
+
+25
+00:02:34.700 --> 00:02:41.322
+Với ma trận cấp một nghìn, mỗi lần khử tốn khoảng ba trăm ba mươi ba triệu phép nhân.
+
+26
+00:02:41.322 --> 00:02:45.139
+Năm mươi vế phải: một phẩy bảy nhân mười mũ mười.
+
+27
+00:02:45.139 --> 00:02:50.592
+LU khử một lần rồi thế năm mươi lần, nhanh hơn khoảng bốn mươi ba lần.
+
+28
+00:02:50.592 --> 00:02:53.085
+Vì vậy thư viện giải hệ bằng LU.
+
+29
+00:02:54.200 --> 00:02:56.926
+Khi chốt bằng không, phải đổi hàng.
+
+30
+00:02:56.926 --> 00:03:01.209
+Gom mọi phép đổi hàng vào ma trận hoán vị P, làm trước.
+
+31
+00:03:01.209 --> 00:03:06.738
+Khi đó P A bằng L U, và mọi ma trận khả nghịch đều có phân rã dạng này.
+
+32
+00:03:17.000 --> 00:03:19.685
+Câu đố: A bằng hai, một; sáu, bảy.
+
+33
+00:03:19.685 --> 00:03:21.739
+Hệ số nhân bằng bao nhiêu?
+
+34
+00:03:21.739 --> 00:03:24.740
+Tìm L và U, rồi từ U suy ra định thức.
+
+35
+00:03:24.740 --> 00:03:25.846
+Bình luận nhé.
+

@@ -1,0 +1,85 @@
+# Setup
+title:               "Discrete Mathematics for Computer Science"
+description:         'Discrete Mathematics for Computer Science'
+url:                 https://nglelinh.github.io
+baseurl:             '/discrete-mathematics-self-learning'
+imgurl:              https://nglelinh.github.io/discrete-mathematics-self-learning/img
+paginate:            5
+permalink:           pretty
+
+# Multi-language support
+#languages:           ["en", "vi"]
+#default_lang:        "en"
+#exclude_from_localization: ["javascript", "images", "css", "public"]
+#parallel_localization: true
+
+# Language-specific configurations
+t:
+  en:
+    title: "Discrete Mathematics for Computer Science"
+    description: "Discrete Mathematics for Computer Science"
+    home: "Home"
+    chapters: "Chapters"
+    language: "Language"
+    switch_language: "Switch to Vietnamese"
+    required: "Required"
+    optional: "Optional"
+  vi:
+    title: "Toán Rời Rạc cho Khoa học Máy tính"
+    description: "Toán Rời Rạc cho Khoa học Máy tính"
+    home: "Trang chủ"
+    chapters: "Các chương"
+    language: "Ngôn ngữ"
+    switch_language: "Chuyển sang tiếng Anh"
+    required: "Bắt buộc"
+    optional: "Tùy chọn"
+
+# Gems
+plugins:
+  - jekyll-paginate
+  - jekyll-feed
+
+plugins_dir: _plugins
+
+# Collections for multilingual content
+collections:
+  posts:
+    output: true
+    permalink: /:categories/:title/
+
+# Custom vars
+version:             0.0.1
+markdown: kramdown
+
+# Analytics
+google_analytics_id: ""
+# Cloudflare Web Analytics (site token, public)
+cloudflare_analytics_token: "3fef8069a9e2442aa884d03715c68f40"
+
+# Explainer toolchain (Svelte/Vite source). Built bundles live in public/js/explainers/.
+exclude:
+  - explainers
+  - node_modules
+  - vendor
+  - functions
+  - tests
+  - MEZON_LOGIN.md
+  - "2026"
+  - README.md
+  - DEPLOYMENT.md
+
+# Login with Mezon (Cloudflare Pages Functions in functions/; see MEZON_LOGIN.md).
+# _config.cloudflare.yml turns it on for the Cloudflare build.
+mezon_login:
+  enabled: false
+  auth_base: ""
+  # Page gate (client-side, _includes/mezon-gate.html). Pages readable without login, matched on page.url;
+  # a trailing * matches a prefix (e.g. "/contents/en/free/*"). The login page is always public, home-page
+  # pagination follows "/", and a page can also set `mezon_public: true` in its front matter.
+  public_paths: ["/", "/index.html", "/404.html"]
+  # Option B SEO: keep chapter/index pages public while gating individual lessons.
+  public_chapters: true
+
+include:
+  - _routes.json
+  - _redirects

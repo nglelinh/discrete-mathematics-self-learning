@@ -1,0 +1,154 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.435
+Hai mươi tư vectơ đơn vị, mỗi màu một hướng.
+
+2
+00:00:03.435 --> 00:00:07.885
+Áp ma trận A lên tất cả cùng lúc: hầu hết đều bị xoay đi.
+
+3
+00:00:07.885 --> 00:00:10.462
+Có hướng nào không bị xoay không?
+
+4
+00:00:10.800 --> 00:00:11.904
+Dò từng hướng.
+
+5
+00:00:11.904 --> 00:00:14.506
+Vectơ vàng là v, vectơ đỏ là A v.
+
+6
+00:00:14.506 --> 00:00:17.265
+Thường thì chúng lệch nhau một góc.
+
+7
+00:00:17.265 --> 00:00:20.656
+Nhưng ở bốn mươi lăm độ, góc lệch về không.
+
+8
+00:00:20.656 --> 00:00:23.415
+Ở một trăm ba mươi lăm độ cũng vậy.
+
+9
+00:00:30.300 --> 00:00:34.583
+Tìm bằng phương trình: A trừ lam đa I nhân v bằng không.
+
+10
+00:00:34.583 --> 00:00:36.496
+Vậy định thức bằng không.
+
+11
+00:00:36.496 --> 00:00:43.150
+Khai triển được lam đa bình phương trừ bốn lam đa cộng ba, nên lam đa bằng ba hoặc một.
+
+12
+00:00:43.300 --> 00:00:45.485
+Đó là hai đường riêng của A.
+
+13
+00:00:45.485 --> 00:00:50.089
+Dọc đường một, một, vectơ chỉ giãn ra ba lần: trị riêng ba.
+
+14
+00:00:50.089 --> 00:00:54.069
+Dọc đường một, trừ một, nó đứng yên: trị riêng một.
+
+15
+00:00:57.100 --> 00:00:58.663
+Đổi sang phép trượt.
+
+16
+00:00:58.663 --> 00:01:02.729
+Lần này chỉ còn một hướng không bị xoay: trục ngang.
+
+17
+00:01:02.729 --> 00:01:06.715
+Trị riêng một, lặp hai lần, nhưng chỉ có một hướng.
+
+18
+00:01:11.500 --> 00:01:15.031
+Còn phép quay sáu mươi độ thì xoay mọi hướng.
+
+19
+00:01:15.031 --> 00:01:17.386
+Không có hướng riêng thực nào.
+
+20
+00:01:17.386 --> 00:01:19.269
+Trị riêng thành số phức.
+
+21
+00:01:26.500 --> 00:01:32.808
+Tóm lại: A v bằng lam đa v, tìm lam đa từ định thức của A trừ lam đa I bằng không.
+
+22
+00:01:36.700 --> 00:01:39.608
+Ma trận không đối xứng ba, một; không, hai.
+
+23
+00:01:39.608 --> 00:01:44.138
+Trị riêng ba theo hướng một, không, và hai theo hướng một, trừ một.
+
+24
+00:01:44.138 --> 00:01:49.750
+Hai hướng riêng lệch nhau bốn lăm độ: chỉ ma trận đối xứng mới cho hướng vuông góc.
+
+25
+00:01:49.900 --> 00:01:52.001
+Phản xạ qua đường y bằng x.
+
+26
+00:01:52.001 --> 00:01:55.191
+Ở giữa chừng, mọi vectơ dồn lên đường đó.
+
+27
+00:01:55.191 --> 00:02:03.438
+Cuối cùng, hướng một, một đứng yên với trị riêng một, còn hướng một, trừ một bị lật với trị riêng trừ một.
+
+28
+00:02:04.500 --> 00:02:09.540
+Kiểm tra nhanh: tổng hai trị riêng bằng vết, tích bằng định thức.
+
+29
+00:02:09.540 --> 00:02:14.192
+Đúng cho cả bốn ma trận, kể cả phép quay với trị riêng phức.
+
+30
+00:02:19.300 --> 00:02:25.463
+Nhân A nhiều lần rồi chuẩn hoá: vectơ quay dần về hướng của trị riêng lớn nhất.
+
+31
+00:02:25.463 --> 00:02:28.427
+Phần còn lại co theo một phần ba mũ k.
+
+32
+00:02:28.427 --> 00:02:30.377
+Đây là phép lặp luỹ thừa.
+
+33
+00:02:33.800 --> 00:02:39.487
+Hình vuông dựng trên hai hướng riêng chỉ bị kéo giãn thành hình chữ nhật.
+
+34
+00:02:39.487 --> 00:02:42.448
+Hình vuông theo trục x, y thì bị xiên.
+
+35
+00:02:42.448 --> 00:02:45.954
+Diện tích cả hai đều nhân ba, bằng định thức.
+
+36
+00:02:47.700 --> 00:02:50.287
+Câu đố: A bằng bốn, một, hai, ba.
+
+37
+00:02:50.287 --> 00:02:54.756
+Hai hướng nào không bị xoay, và trị riêng bằng bao nhiêu?
+
+38
+00:02:54.756 --> 00:02:55.854
+Bình luận nhé.
+

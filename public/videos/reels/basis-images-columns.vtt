@@ -1,0 +1,118 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.846
+Biết e một, e hai đi đâu là biết cả phép biến đổi.
+
+2
+00:00:04.200 --> 00:00:05.835
+Kéo ảnh của e một đi.
+
+3
+00:00:05.835 --> 00:00:10.585
+Cột một của ma trận đổi theo, đúng bằng toạ độ của điểm vàng.
+
+4
+00:00:14.600 --> 00:00:18.952
+Kéo ảnh của e hai: cột hai đổi theo, và cả lưới đi cùng.
+
+5
+00:00:18.952 --> 00:00:22.215
+Điểm một, một đi tới cột một cộng cột hai.
+
+6
+00:00:30.000 --> 00:00:34.053
+Phép quay ba mươi độ: e một tới cos, sin ba mươi độ.
+
+7
+00:00:34.053 --> 00:00:35.923
+Hai vectơ đó là hai cột.
+
+8
+00:00:43.300 --> 00:00:48.992
+Phản xạ qua đường y bằng x: e một và e hai đổi chỗ cho nhau, lá cờ bị lật.
+
+9
+00:00:56.600 --> 00:01:00.677
+Phép trượt ngang: e một đứng yên, e hai tới một, một.
+
+10
+00:01:09.900 --> 00:01:13.161
+Phép chiếu lên trục x: e hai bị ép về gốc.
+
+11
+00:01:13.161 --> 00:01:18.131
+Cả trục y đỏ là hạt nhân, bị ép về không, còn ảnh chỉ là trục x.
+
+12
+00:01:27.000 --> 00:01:30.923
+Tóm lại: cột của ma trận là ảnh của e một và e hai.
+
+13
+00:01:35.700 --> 00:01:40.902
+Co giãn không đều: e một dài gấp rưỡi, e hai co còn không phẩy sáu.
+
+14
+00:01:40.902 --> 00:01:44.085
+Ma trận đường chéo, lá cờ bẹt và rộng ra.
+
+15
+00:01:46.300 --> 00:01:50.225
+Ngược lại, cho một ma trận, đọc hai cột là biết hình.
+
+16
+00:01:50.225 --> 00:01:54.669
+e một đi tới một, hai; e hai đi tới trừ một, không phẩy năm.
+
+17
+00:01:54.669 --> 00:02:00.150
+Vectơ một phẩy năm, một đi một phẩy năm lần cột một, cộng một lần cột hai.
+
+18
+00:02:00.300 --> 00:02:07.643
+Quay một góc theta bất kỳ: cột một là cos theta, sin theta, cột hai là trừ sin theta, cos theta.
+
+19
+00:02:07.643 --> 00:02:11.850
+Hai cột luôn dài một và vuông góc, nên lá cờ không méo.
+
+20
+00:02:12.000 --> 00:02:14.027
+Trượt rồi quay ba mươi độ.
+
+21
+00:02:14.027 --> 00:02:19.095
+Cột của ma trận tích là phép quay áp lên từng cột của phép trượt.
+
+22
+00:02:19.095 --> 00:02:23.538
+Mỗi cột của tích bằng ma trận bên trái nhân cột bên phải.
+
+23
+00:02:28.200 --> 00:02:30.691
+Hai cột dựng một hình bình hành.
+
+24
+00:02:30.691 --> 00:02:34.428
+Diện tích của nó là định thức: một phẩy hai lăm.
+
+25
+00:02:34.428 --> 00:02:40.812
+Với phép phản xạ, định thức trừ một: diện tích giữ nguyên, nhưng lá cờ bị lật mặt.
+
+26
+00:02:40.812 --> 00:02:47.585
+Khi cột hai gấp đôi cột một, hình bình hành dẹt thành đoạn thẳng, định thức bằng không.
+
+27
+00:02:49.000 --> 00:02:52.681
+Câu đố: quay chín mươi độ rồi chiếu lên trục x.
+
+28
+00:02:52.681 --> 00:02:56.519
+Viết ma trận chỉ bằng cách theo dõi e một, e hai.
+
+29
+00:02:56.519 --> 00:02:57.615
+Bình luận nhé.
+

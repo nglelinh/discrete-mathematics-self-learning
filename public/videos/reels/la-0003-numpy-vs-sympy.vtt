@@ -1,0 +1,106 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:01.167
+NumPy hay SymPy?
+
+2
+00:00:01.167 --> 00:00:04.750
+Khi làm đại số tuyến tính trên máy tính, tốc độ và độ chính xác đánh đổi nhau thế nào?
+
+3
+00:00:04.900 --> 00:00:08.400
+Phần một: hai công cụ bổ trợ cho nhau.
+
+4
+00:00:12.600 --> 00:00:21.850
+NumPy tính bằng số thực dấu phẩy động sáu mươi bốn bit, chạy cực nhanh trên C và Fortran, giải hệ nghìn ẩn chỉ trong vài mili-giây.
+
+5
+00:00:22.000 --> 00:00:30.538
+SymPy tính toán ký hiệu chính xác tuyệt đối với phân số và căn thức, nhưng khá chậm khi kích thước ma trận lớn.
+
+6
+00:00:31.400 --> 00:00:39.862
+Nguyên tắc chọn công cụ: bài toán số lớn dùng NumPy, còn chứng minh công thức hay ma trận nhạy cảm dùng SymPy.
+
+7
+00:00:41.600 --> 00:00:45.446
+Phần hai: cạm bẫy số học mang tên ma trận Hilbert.
+
+8
+00:00:51.600 --> 00:01:00.450
+Khi kích thước n tăng lên năm, số điều kiện của ma trận Hilbert vọt lên rất nhanh, làm ta mất dần các chữ số có nghĩa.
+
+9
+00:01:00.600 --> 00:01:03.517
+Tới n bằng mười, số điều kiện vượt mười mũ mười ba.
+
+10
+00:01:03.517 --> 00:01:07.350
+Trong hệ float sáu mươi bốn chỉ có khoảng mười sáu chữ số có nghĩa.
+
+11
+00:01:07.500 --> 00:01:15.450
+Nghĩa là NumPy gần như mất sạch độ chính xác, trong khi SymPy tính bằng phân số vẫn đúng một trăm phần trăm.
+
+12
+00:01:15.600 --> 00:01:19.100
+Phần ba: ba quy tắc vàng khi viết code NumPy.
+
+13
+00:01:22.800 --> 00:01:30.531
+Thứ nhất, không bao giờ dùng dấu bằng kép cho số thực, vì không phẩy một cộng không phẩy hai khác không phẩy ba.
+
+14
+00:01:30.531 --> 00:01:32.050
+Hãy dùng n p allclose.
+
+15
+00:01:32.200 --> 00:01:41.450
+Thứ hai, luôn dùng n p linalg solve A b thay vì tính nghịch đảo inv A rồi nhân b, vì solve dùng phân rã L U nhanh hơn và ít sai số hơn.
+
+16
+00:01:41.600 --> 00:01:49.062
+Thứ ba, tận dụng SymPy để tự kiểm tra kết quả rút gọn bậc thang RREF hay trị riêng dạng căn thức.
+
+17
+00:01:51.800 --> 00:01:56.031
+Phần bốn: những bẫy kinh điển của người mới dùng NumPy.
+
+18
+00:01:59.000 --> 00:02:08.000
+Thứ nhất, A sao B là nhân từng phần tử tương ứng, còn nhân ma trận đúng chuẩn đại số tuyến tính phải dùng dấu a còng.
+
+19
+00:02:08.400 --> 00:02:12.899
+Thứ hai, mảng một chiều không đổi hình dạng khi chuyển vị.
+
+20
+00:02:12.899 --> 00:02:17.554
+Muốn thành vectơ cột thực sự, hãy dùng reshape trừ một, một.
+
+21
+00:02:17.800 --> 00:02:25.569
+Thứ ba, cắt lát tạo ra view dùng chung bộ nhớ, sửa bản cắt sẽ làm hỏng ma trận gốc nếu quên gọi copy.
+
+22
+00:02:28.000 --> 00:02:31.500
+Phần năm: câu hỏi tự kiểm nhanh.
+
+23
+00:02:34.700 --> 00:02:39.511
+Cần giải hệ năm nghìn phương trình năm nghìn ẩn trên máy tính.
+
+24
+00:02:39.511 --> 00:02:43.469
+Bạn chọn SymPy, inv A nhân b, hay n p linalg solve?
+
+25
+00:02:46.600 --> 00:02:49.159
+Đáp án chuẩn là n p linalg solve.
+
+26
+00:02:49.159 --> 00:02:56.369
+SymPy sẽ quá chậm ở cỡ năm nghìn, còn inv A nhân b vừa chậm hơn vừa tích lũy sai số nặng hơn.
+

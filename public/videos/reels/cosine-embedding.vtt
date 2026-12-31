@@ -1,0 +1,138 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.967
+Bốn văn bản, mô tả bằng số lần xuất hiện của ba từ.
+
+2
+00:00:03.967 --> 00:00:06.923
+Văn bản b chính là a viết dài gấp đôi.
+
+3
+00:00:09.800 --> 00:00:14.926
+So bằng khoảng cách Euclid: a đến b là căn năm, a đến c là căn ba.
+
+4
+00:00:14.926 --> 00:00:17.877
+Vậy c gần a hơn b, trái với trực giác.
+
+5
+00:00:19.400 --> 00:00:23.603
+Chuẩn hoá: kéo mỗi vectơ về độ dài một, chỉ giữ hướng.
+
+6
+00:00:23.603 --> 00:00:26.015
+a và b trùng nhau trên mặt cầu.
+
+7
+00:00:28.600 --> 00:00:36.050
+Cosin là cosin của góc giữa hai vectơ: a b bằng một, a c khoảng không phẩy sáu ba, a d khoảng không phẩy bốn hai.
+
+8
+00:00:36.200 --> 00:00:40.474
+Công thức: cos bằng tích vô hướng chia tích hai độ dài.
+
+9
+00:00:40.474 --> 00:00:43.892
+Nhân một vectơ với số dương không đổi cosin.
+
+10
+00:00:45.500 --> 00:00:50.555
+Tóm lại: cosin bằng một khi cùng hướng, bằng không khi vuông góc.
+
+11
+00:00:50.555 --> 00:00:52.577
+Nó không phụ thuộc độ dài.
+
+12
+00:00:56.700 --> 00:01:01.525
+Xếp bốn văn bản thành ma trận dữ liệu X, mỗi hàng một văn bản.
+
+13
+00:01:01.525 --> 00:01:07.440
+Ma trận Gram K bằng X nhân X chuyển vị: mỗi ô là tích vô hướng của hai hàng.
+
+14
+00:01:07.440 --> 00:01:10.008
+Đường chéo là bình phương độ dài.
+
+15
+00:01:10.008 --> 00:01:16.623
+Khoảng cách cũng đọc từ K: c trừ d bình phương bằng hai trừ hai cộng mười, bằng mười.
+
+16
+00:01:28.700 --> 00:01:34.896
+Chuẩn hoá từng hàng của X thành vectơ đơn vị, ta được ma trận độ tương tự cosin.
+
+17
+00:01:34.896 --> 00:01:40.085
+Hàng a cho một, một, không phẩy sáu ba hai, không phẩy bốn hai bốn.
+
+18
+00:01:40.700 --> 00:01:44.227
+Tìm kiếm với truy vấn q bằng một, một, không.
+
+19
+00:01:44.227 --> 00:01:46.736
+Theo khoảng cách, b bị xếp cuối.
+
+20
+00:01:46.736 --> 00:01:49.165
+Theo cosin, b ngang hàng với a.
+
+21
+00:01:49.165 --> 00:01:53.085
+Tìm kiếm bằng embedding so hướng, không so độ dài.
+
+22
+00:01:59.000 --> 00:02:00.964
+Cho vectơ v quay quanh u.
+
+23
+00:02:00.964 --> 00:02:02.849
+Góc không: cos bằng một.
+
+24
+00:02:02.849 --> 00:02:05.992
+Chín mươi độ: cos bằng không, vuông góc.
+
+25
+00:02:05.992 --> 00:02:10.077
+Một trăm tám mươi độ: cos bằng trừ một, ngược hướng.
+
+26
+00:02:27.900 --> 00:02:31.808
+Đổi chiều nhìn: X chuyển vị nhân X so sánh các từ.
+
+27
+00:02:31.808 --> 00:02:34.857
+Mỗi ô là tích vô hướng của hai hàng từ.
+
+28
+00:02:34.857 --> 00:02:37.592
+Ví dụ vectơ nhân ma trận bằng mười.
+
+29
+00:02:49.300 --> 00:02:52.168
+Chuẩn hoá thì được cosin giữa các từ.
+
+30
+00:02:52.168 --> 00:02:59.454
+Vectơ và ma trận khoảng không phẩy năm tám; ma trận và xác suất chỉ khoảng không phẩy một năm.
+
+31
+00:03:00.600 --> 00:03:04.948
+Câu đố: x bằng một, một, không; y bằng không, một, một.
+
+32
+00:03:04.948 --> 00:03:06.767
+cos x y bằng bao nhiêu?
+
+33
+00:03:06.767 --> 00:03:08.032
+Còn cos x, ba x?
+
+34
+00:03:08.032 --> 00:03:09.138
+Bình luận nhé.
+

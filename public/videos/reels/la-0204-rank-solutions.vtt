@@ -1,0 +1,102 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.750
+Chỉ cần biết một con số gọi là hạng của ma trận, ta đoán ngay được hệ phương trình có bao nhiêu nghiệm.
+
+2
+00:00:04.900 --> 00:00:08.823
+Phần một: bất biến quan trọng nhất mang tên rank A.
+
+3
+00:00:12.600 --> 00:00:21.850
+Hạng r của ma trận A chính là số trụ khác không sau khi khử về dạng bậc thang, cũng là số hàng hoặc số cột độc lập tuyến tính.
+
+4
+00:00:22.000 --> 00:00:26.000
+Số biến tự do luôn bằng tổng số cột n trừ đi hạng r.
+
+5
+00:00:31.400 --> 00:00:39.554
+Điều kiện tiên quyết để hệ A x bằng b có nghiệm là hạng của A phải bằng hạng của ma trận mở rộng A gạch b.
+
+6
+00:00:41.600 --> 00:00:47.677
+Phần hai: sơ đồ quyết định ba trường hợp số nghiệm cho hệ m phương trình, n ẩn.
+
+7
+00:00:48.800 --> 00:00:50.408
+Trường hợp một: vô nghiệm.
+
+8
+00:00:50.408 --> 00:00:57.150
+Xảy ra khi hạng của A nhỏ hơn hạng của ma trận mở rộng, tức là xuất hiện một phương trình vô lý không bằng c.
+
+9
+00:00:57.300 --> 00:00:59.751
+Trường hợp hai: nghiệm duy nhất.
+
+10
+00:00:59.751 --> 00:01:05.650
+Xảy ra khi hai hạng bằng nhau và cùng bằng số ẩn n, không còn biến tự do nào.
+
+11
+00:01:05.800 --> 00:01:07.978
+Trường hợp ba: vô số nghiệm.
+
+12
+00:01:07.978 --> 00:01:12.800
+Hai hạng bằng nhau nhưng nhỏ hơn n, tạo ra n trừ r biến tự do.
+
+13
+00:01:15.100 --> 00:01:21.177
+Phần ba: tự tay tìm hạng và viết nghiệm tham số cho hệ hai phương trình bốn ẩn.
+
+14
+00:01:22.300 --> 00:01:31.454
+Từ dạng rút gọn, ta thấy cột một và cột ba có trụ nên hạng r bằng hai, còn cột hai và cột bốn là hai biến tự do s và t.
+
+15
+00:01:31.700 --> 00:01:36.931
+Rút hai biến trụ x một và x ba theo s và t từ từng hàng của ma trận.
+
+16
+00:01:41.100 --> 00:01:51.150
+Gom lại thành dạng vectơ tham số: một điểm gốc cộng s nhân vectơ thứ nhất cộng t nhân vectơ thứ hai, tạo thành mặt phẳng hai chiều trong R bốn.
+
+17
+00:01:51.300 --> 00:01:56.608
+Phần bốn: tại sao một hệ tuyến tính không bao giờ có đúng hai nghiệm?
+
+18
+00:01:58.500 --> 00:02:03.654
+Giả sử có hai nghiệm phân biệt x một và x hai cùng thỏa A x bằng b.
+
+19
+00:02:07.900 --> 00:02:17.150
+Xét tổ hợp một trừ t nhân x một cộng t nhân x hai: nhân A vào vẫn ra đúng b với mọi số thực t, nghĩa là cả đường thẳng qua hai điểm đều là nghiệm.
+
+20
+00:02:17.300 --> 00:02:26.531
+Hệ quả đẹp cho hệ có ít phương trình hơn ẩn: hạng tối đa bằng m nên luôn nhỏ hơn n, hệ không bao giờ có nghiệm duy nhất.
+
+21
+00:02:27.500 --> 00:02:31.000
+Phần năm: câu hỏi tự kiểm nhanh.
+
+22
+00:02:34.200 --> 00:02:39.559
+Ma trận A cỡ bốn nhân sáu có hạng bằng ba và hệ A x bằng b có nghiệm.
+
+23
+00:02:39.559 --> 00:02:42.277
+Tập nghiệm có bao nhiêu biến tự do?
+
+24
+00:02:46.100 --> 00:02:52.070
+Số biến tự do bằng số cột n trừ hạng r, tức là sáu trừ ba bằng ba biến tự do.
+
+25
+00:02:52.070 --> 00:02:55.792
+Nhớ dùng số cột sáu, đừng nhầm sang số hàng bốn.
+

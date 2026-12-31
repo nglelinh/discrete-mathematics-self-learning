@@ -1,0 +1,138 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.034
+Bốn điểm không thẳng hàng.
+
+2
+00:00:02.034 --> 00:00:04.851
+Không đường thẳng nào đi qua cả bốn.
+
+3
+00:00:04.851 --> 00:00:06.650
+Vậy đường nào gần nhất?
+
+4
+00:00:06.800 --> 00:00:07.892
+Thử một đường.
+
+5
+00:00:07.892 --> 00:00:15.224
+Đo khoảng hở theo chiều dọc tới từng điểm, rồi bình phương mỗi khoảng hở thành một hình vuông.
+
+6
+00:00:15.224 --> 00:00:17.954
+Tổng diện tích là tám phẩy hai sáu.
+
+7
+00:00:19.000 --> 00:00:20.402
+Trượt đường thẳng.
+
+8
+00:00:20.402 --> 00:00:25.308
+Các hình vuông co lại, tổng giảm dần, và dừng ở không phẩy bảy.
+
+9
+00:00:35.400 --> 00:00:37.276
+Giờ nhìn theo cách khác.
+
+10
+00:00:37.276 --> 00:00:40.717
+Bốn số y ghép thành một vectơ b trong R bốn.
+
+11
+00:00:40.717 --> 00:00:45.095
+Mỗi đường thẳng ứng với một điểm A x trên mặt phẳng cột.
+
+12
+00:00:45.095 --> 00:00:49.708
+Khoảng cách từ b tới A x chính là căn của tổng bình phương.
+
+13
+00:00:53.100 --> 00:00:57.217
+Ngắn nhất khi phần dư b trừ A x mũ vuông góc với mặt phẳng.
+
+14
+00:00:57.217 --> 00:01:02.450
+Phương trình chuẩn cho đường y bằng không phẩy chín cộng không phẩy chín t.
+
+15
+00:01:02.600 --> 00:01:06.186
+Thử đường khác: y bằng ba trừ không phẩy ba t.
+
+16
+00:01:06.186 --> 00:01:10.551
+A chuyển vị nhân phần dư khác không, nên chưa vuông góc.
+
+17
+00:01:10.551 --> 00:01:14.215
+Quay lại đường tốt nhất, phần dư lại vuông góc.
+
+18
+00:01:16.300 --> 00:01:18.021
+Kéo điểm cuối lên tám.
+
+19
+00:01:18.021 --> 00:01:22.011
+Đường thẳng bị kéo theo, độ dốc thành hai phẩy một.
+
+20
+00:01:22.011 --> 00:01:25.454
+Bình phương phạt rất nặng một khoảng hở lớn.
+
+21
+00:01:32.700 --> 00:01:38.546
+Tóm lại: làm tổng bình phương nhỏ nhất cũng là chiếu b xuống không gian cột.
+
+22
+00:01:42.900 --> 00:01:46.255
+Đưa điểm cuối về bốn và nhìn vectơ phần dư.
+
+23
+00:01:46.255 --> 00:01:50.936
+Nhân với từng cột của A đều ra không: đó chính là vuông góc.
+
+24
+00:01:50.936 --> 00:01:53.823
+Bình phương độ dài là không phẩy bảy.
+
+25
+00:01:57.900 --> 00:02:05.796
+Vì tổng phần dư bằng không, đường tốt nhất luôn đi qua điểm trung bình một phẩy năm, hai phẩy hai lăm.
+
+26
+00:02:05.796 --> 00:02:10.131
+Xoay đường quanh điểm đó: tổng bình phương chỉ tăng lên.
+
+27
+00:02:10.900 --> 00:02:22.131
+Giải hệ phương trình chuẩn bằng tay: nhân phương trình đầu với một phẩy năm, trừ đi, được d bằng không phẩy chín, rồi c cũng bằng không phẩy chín.
+
+28
+00:02:23.500 --> 00:02:26.373
+Gộp cả quá trình vào ma trận chiếu P.
+
+29
+00:02:26.373 --> 00:02:31.654
+P nhân b ra đúng bốn điểm trên đường thẳng, và P bình phương bằng P.
+
+30
+00:02:34.200 --> 00:02:38.458
+Thêm cột t bình phương vào A, ta khớp được một parabol.
+
+31
+00:02:38.458 --> 00:02:46.431
+Không gian cột lớn hơn nên b gần hơn: tổng bình phương giảm từ không phẩy bảy xuống không phẩy bốn lăm.
+
+32
+00:02:50.800 --> 00:02:54.409
+Câu đố: ba điểm không không, một một, hai một.
+
+33
+00:02:54.409 --> 00:02:57.548
+Đường thẳng bình phương tối thiểu là gì?
+
+34
+00:02:57.548 --> 00:02:58.646
+Bình luận nhé.
+

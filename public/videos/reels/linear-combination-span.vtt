@@ -1,0 +1,114 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.341
+Ta chỉ có hai mũi tên, a và b.
+
+2
+00:00:02.341 --> 00:00:05.385
+Liệu có đi tới được ngôi sao kia không?
+
+3
+00:00:06.500 --> 00:00:08.925
+Trước hết, nhân a với một số c.
+
+4
+00:00:08.925 --> 00:00:12.757
+Mũi tên dài ra, ngắn lại, rồi đảo chiều khi c âm.
+
+5
+00:00:12.757 --> 00:00:15.808
+Nhưng nó chỉ chạy trên một đường thẳng.
+
+6
+00:00:18.100 --> 00:00:21.600
+Giờ nối thêm d lần b vào đầu mũi tên đó.
+
+7
+00:00:22.000 --> 00:00:24.251
+Cho c và d thay đổi liên tục.
+
+8
+00:00:24.251 --> 00:00:30.538
+Đầu mũi tên c a cộng d b đi khắp nơi, không còn bị nhốt trên một đường thẳng nữa.
+
+9
+00:00:43.200 --> 00:00:48.354
+Lấy c và d là số nguyên, ta được một lưới mới, nghiêng theo a và b.
+
+10
+00:00:53.800 --> 00:00:58.764
+Ngôi sao nằm ở toạ độ một phẩy hai, một phẩy sáu trong lưới này.
+
+11
+00:00:58.764 --> 00:01:03.185
+Điểm thứ hai cần hệ số âm: trừ một phẩy năm a cộng một b.
+
+12
+00:01:08.500 --> 00:01:10.833
+Thực ra mọi điểm đều đạt được.
+
+13
+00:01:10.833 --> 00:01:15.577
+Tập các tổ hợp tuyến tính, gọi là span, phủ kín cả mặt phẳng.
+
+14
+00:01:17.900 --> 00:01:24.285
+Nhưng nếu kéo b dần về cùng phương với a, ô lưới dẹt lại, diện tích mỗi ô giảm dần.
+
+15
+00:01:28.000 --> 00:01:32.231
+Đến khi cùng phương, cả lưới sụp thành một đường thẳng.
+
+16
+00:01:33.000 --> 00:01:40.692
+Vậy span của a và b là cả mặt phẳng khi và chỉ khi a, b không cùng phương, tức định thức khác không.
+
+17
+00:01:41.200 --> 00:01:45.165
+Tìm c và d bằng tay cho điểm trừ một, hai phẩy năm.
+
+18
+00:01:45.165 --> 00:01:51.619
+Hai phương trình, nhân phương trình đầu với ba rồi trừ: c bằng trừ một, d bằng hai.
+
+19
+00:01:51.619 --> 00:01:55.662
+Vì định thức khác không, nghiệm luôn có và duy nhất.
+
+20
+00:01:59.600 --> 00:02:02.257
+Thêm vectơ thứ ba w bằng a cộng b.
+
+21
+00:02:02.257 --> 00:02:06.867
+Span không lớn thêm, chỉ có thêm cách đi tới cùng một điểm.
+
+22
+00:02:06.867 --> 00:02:09.523
+Ba vectơ này phụ thuộc tuyến tính.
+
+23
+00:02:14.300 --> 00:02:27.992
+Giới hạn c và d: c cộng d bằng một là đường thẳng qua hai đầu mũi tên; c, d không âm là một góc; thêm c cộng d không quá một là tam giác; c, d từ không tới một là hình bình hành.
+
+24
+00:02:28.900 --> 00:02:31.226
+Cho b quay một vòng quanh gốc.
+
+25
+00:02:31.226 --> 00:02:38.592
+Định thức đổi dấu mỗi khi b đi qua phương của a, và đúng lúc đó lưới dẹt thành một đường thẳng.
+
+26
+00:02:45.700 --> 00:02:48.913
+Câu đố: a bằng một, hai; b bằng hai, bốn.
+
+27
+00:02:48.913 --> 00:02:51.812
+Điểm ba, năm có nằm trong span không?
+
+28
+00:02:51.812 --> 00:02:54.085
+Bình luận đáp án của bạn nhé.
+
