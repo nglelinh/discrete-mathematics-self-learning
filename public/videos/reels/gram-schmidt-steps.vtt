@@ -1,0 +1,138 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.342
+Ba vectơ a một, a hai, a ba chĩa lệch nhau.
+
+2
+00:00:03.342 --> 00:00:07.462
+Làm sao biến chúng thành ba vectơ vuông góc từng đôi?
+
+3
+00:00:07.700 --> 00:00:12.919
+Bước một dễ nhất: a một dài căn hai, ta co nó lại cho dài đúng một.
+
+4
+00:00:12.919 --> 00:00:13.854
+Đó là q một.
+
+5
+00:00:18.000 --> 00:00:23.609
+Bước hai: chiếu a hai xuống q một, được cái bóng dài không phẩy bảy một.
+
+6
+00:00:23.609 --> 00:00:27.738
+Trừ cái bóng đó đi, phần còn lại vuông góc với q một.
+
+7
+00:00:27.738 --> 00:00:30.231
+Co nó về độ dài một, được q hai.
+
+8
+00:00:38.700 --> 00:00:42.862
+Bước ba: a ba có bóng trên q một, và bóng trên q hai.
+
+9
+00:00:42.862 --> 00:00:44.668
+Trừ lần lượt từng bóng.
+
+10
+00:00:44.668 --> 00:00:47.809
+Phần dư đứng thẳng góc với cả mặt phẳng.
+
+11
+00:00:47.809 --> 00:00:50.008
+Co về độ dài một, được q ba.
+
+12
+00:01:00.500 --> 00:01:04.631
+Giờ ba vectơ q vuông góc từng đôi, mỗi vectơ dài một.
+
+13
+00:01:04.631 --> 00:01:06.346
+Xoay quanh để thấy rõ.
+
+14
+00:01:10.500 --> 00:01:13.452
+Những con số vừa trừ không mất đi đâu.
+
+15
+00:01:13.452 --> 00:01:18.423
+Xếp chúng lại thành ma trận tam giác trên R, và A bằng Q nhân R.
+
+16
+00:01:20.900 --> 00:01:25.823
+Tóm lại: trừ đi các hình chiếu lên những q đã có, rồi chuẩn hoá.
+
+17
+00:01:31.100 --> 00:01:38.382
+Đọc ngược cột ba của R: cộng lần lượt các phần theo q một, q hai, q ba, ta dựng lại đúng a ba.
+
+18
+00:01:38.382 --> 00:01:41.946
+R tam giác trên vì a j chỉ dùng q một tới q j.
+
+19
+00:01:43.500 --> 00:01:46.542
+Nếu a ba bằng a một cộng a hai thì sao?
+
+20
+00:01:46.542 --> 00:01:49.583
+Trừ hai phần chiếu, phần dư bằng không.
+
+21
+00:01:49.583 --> 00:01:54.731
+Không chia được: các cột phụ thuộc, R có số không trên đường chéo.
+
+22
+00:01:59.500 --> 00:02:01.523
+Giải A x xấp xỉ b bằng QR.
+
+23
+00:02:01.523 --> 00:02:05.648
+Tính Q chuyển vị b, được hình chiếu p trên mặt phẳng.
+
+24
+00:02:05.648 --> 00:02:12.885
+Rồi giải R x bằng Q chuyển vị b từ dưới lên: x hai bằng năm phần sáu, x một bằng một phần ba.
+
+25
+00:02:15.800 --> 00:02:21.675
+Cùng thuật toán cho hàm, với tích vô hướng là tích phân từ trừ một tới một.
+
+26
+00:02:21.675 --> 00:02:23.477
+x đã vuông góc với một.
+
+27
+00:02:23.477 --> 00:02:28.490
+Từ x bình phương trừ đi một phần ba: hai phần diện tích bù nhau.
+
+28
+00:02:28.490 --> 00:02:30.762
+Từ x mũ ba trừ ba phần năm x.
+
+29
+00:02:30.762 --> 00:02:32.877
+Đó là các đa thức Legendre.
+
+30
+00:02:38.400 --> 00:02:44.208
+Xấp xỉ trị tuyệt đối của x: hệ số là tích vô hướng chia độ dài bình phương.
+
+31
+00:02:44.208 --> 00:02:50.015
+Ra một phần hai, các hàm lẻ cho không, và mười lăm phần mười sáu cho p hai.
+
+32
+00:02:50.700 --> 00:02:55.939
+Câu đố: trong mặt phẳng, a một bằng ba, bốn, a hai bằng một, không.
+
+33
+00:02:55.939 --> 00:02:59.067
+q một, q hai là gì, và R bằng bao nhiêu?
+
+34
+00:02:59.067 --> 00:03:00.162
+Bình luận nhé.
+

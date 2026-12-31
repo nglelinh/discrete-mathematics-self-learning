@@ -1,0 +1,126 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.231
+T đưa không gian ba chiều xuống mặt phẳng: đẩy mỗi điểm dọc hướng một, một, một xuống mặt sàn.
+
+2
+00:00:09.500 --> 00:00:15.174
+Hạt nhân là những điểm bị ép về gốc: cả đường thẳng t nhân một, một, một.
+
+3
+00:00:15.174 --> 00:00:16.885
+Hạt nhân có một chiều.
+
+4
+00:00:25.500 --> 00:00:34.423
+Mỗi đường thẳng song song với hạt nhân cũng bị ép, nhưng thành đúng một điểm của mặt phẳng, điểm nơi nó cắt mặt sàn.
+
+5
+00:00:42.800 --> 00:00:44.836
+Giờ ép cả khối lập phương.
+
+6
+00:00:44.836 --> 00:00:48.595
+Khối ba chiều trở thành một hình lục giác phẳng.
+
+7
+00:00:48.595 --> 00:00:51.492
+Ảnh của T là cả mặt phẳng, hai chiều.
+
+8
+00:01:10.000 --> 00:01:16.231
+Đếm chiều: mất một, còn hai, tổng là ba, đúng bằng số chiều của không gian nguồn.
+
+9
+00:01:19.900 --> 00:01:25.592
+Đó là định lý hạng, số khuyết: số chiều hạt nhân cộng số chiều ảnh bằng n.
+
+10
+00:01:30.100 --> 00:01:33.707
+Tìm hạt nhân bằng đại số: giải T v bằng không.
+
+11
+00:01:33.707 --> 00:01:36.373
+Trụ ở cột x và y, z là biến tự do.
+
+12
+00:01:36.373 --> 00:01:39.196
+Đặt z bằng t thì x và y cũng bằng t.
+
+13
+00:01:39.196 --> 00:01:42.254
+Một biến tự do, nên hạt nhân một chiều.
+
+14
+00:01:44.500 --> 00:01:47.533
+Ảnh của T là không gian sinh bởi các cột.
+
+15
+00:01:47.533 --> 00:01:51.306
+Hai cột đầu đã phủ cả mặt phẳng, nên hạng bằng hai.
+
+16
+00:01:51.306 --> 00:01:57.150
+Cộng cả ba cột thì quay về gốc: đó chính là vectơ một, một, một trong hạt nhân.
+
+17
+00:01:57.300 --> 00:01:59.952
+Giải T v bằng một, không phẩy năm.
+
+18
+00:01:59.952 --> 00:02:02.759
+Ví dụ v bằng hai, một phẩy năm, một.
+
+19
+00:02:02.759 --> 00:02:08.531
+Nhưng cả một đường thẳng cùng rơi vào điểm đó: nghiệm riêng cộng hạt nhân.
+
+20
+00:02:09.600 --> 00:02:13.120
+Một phép khác: chiếu lên đường một, một, một.
+
+21
+00:02:13.120 --> 00:02:16.874
+Cả khối dồn thành một đoạn thẳng, ảnh một chiều.
+
+22
+00:02:16.874 --> 00:02:21.568
+Hạt nhân là mặt phẳng x cộng y cộng z bằng không, hai chiều.
+
+23
+00:02:21.568 --> 00:02:23.523
+Hai cộng một vẫn bằng ba.
+
+24
+00:02:27.900 --> 00:02:33.830
+Phép trượt có định thức một: khối lập phương thành khối hộp xiên, không bẹp.
+
+25
+00:02:33.830 --> 00:02:37.107
+Hạt nhân chỉ có gốc, ảnh là cả không gian.
+
+26
+00:02:37.107 --> 00:02:38.823
+Không cộng ba bằng ba.
+
+27
+00:02:40.000 --> 00:02:48.144
+Tổng kết: ép xuống sàn, hạng hai cộng khuyết một; chiếu lên đường, một cộng hai; phép trượt, ba cộng không.
+
+28
+00:02:48.144 --> 00:02:51.950
+Hệ năm ẩn hạng ba thì nghiệm có hai tham số tự do.
+
+29
+00:02:52.100 --> 00:02:55.703
+Câu đố: T của x, y, z bằng x cộng y, y cộng z.
+
+30
+00:02:55.703 --> 00:02:59.542
+Hạt nhân là đường thẳng nào, và ảnh có mấy chiều?
+
+31
+00:02:59.542 --> 00:03:00.638
+Bình luận nhé.
+

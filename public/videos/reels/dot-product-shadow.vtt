@@ -1,0 +1,138 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.208
+Tích vô hướng a chấm b chỉ là một con số.
+
+2
+00:00:03.208 --> 00:00:04.538
+Vậy nó đo cái gì?
+
+3
+00:00:07.500 --> 00:00:10.845
+Chiếu đèn vuông góc với a: b in bóng lên a.
+
+4
+00:00:10.845 --> 00:00:14.346
+Bóng dài hai, a dài ba, ba nhân hai bằng sáu.
+
+5
+00:00:16.800 --> 00:00:17.658
+Giờ quay b.
+
+6
+00:00:17.658 --> 00:00:21.949
+Bóng ngắn dần, và đồ thị bên dưới vẽ a chấm b theo góc.
+
+7
+00:00:21.949 --> 00:00:27.723
+Đến chín mươi độ, bóng biến mất: a chấm b bằng không, hai vectơ vuông góc.
+
+8
+00:00:29.200 --> 00:00:36.176
+Quay tiếp quá chín mươi độ, bóng rơi sang phía ngược với a, nên tích vô hướng thành số âm.
+
+9
+00:00:36.176 --> 00:00:39.354
+Ở một trăm tám mươi độ, nó âm nhiều nhất.
+
+10
+00:00:48.700 --> 00:00:51.656
+Giữ nguyên góc sáu mươi độ, kéo dài b.
+
+11
+00:00:51.656 --> 00:00:55.700
+Bóng dài ra đúng theo tỉ lệ, tích vô hướng cũng vậy.
+
+12
+00:00:59.800 --> 00:01:01.041
+Nghiêng cả a đi.
+
+13
+00:01:01.041 --> 00:01:09.415
+Tính theo toạ độ, a một b một cộng a hai b hai, và tính bằng độ dài a nhân bóng, hai con số luôn trùng nhau.
+
+14
+00:01:22.000 --> 00:01:28.846
+Tóm lại: tổng các tích toạ độ, bằng hai độ dài nhân cos góc, và bằng không khi vuông góc.
+
+15
+00:01:30.200 --> 00:01:32.060
+Từ tích vô hướng ra góc.
+
+16
+00:01:32.060 --> 00:01:35.934
+Hai độ dài đều là căn năm, tích vô hướng bằng bốn.
+
+17
+00:01:35.934 --> 00:01:40.350
+Cos theta bằng bốn phần năm, theta khoảng ba mươi bảy độ.
+
+18
+00:01:40.500 --> 00:01:47.867
+Cái bóng thành vectơ: p bằng a chấm b chia a chấm a, nhân a, được một phẩy sáu, không phẩy tám.
+
+19
+00:01:47.867 --> 00:01:50.115
+Phần còn lại vuông góc với a.
+
+20
+00:01:50.600 --> 00:01:51.849
+Quay b một vòng.
+
+21
+00:01:51.849 --> 00:01:58.018
+Tích vô hướng dao động giữa trừ năm và năm, không bao giờ vượt tích hai độ dài.
+
+22
+00:01:58.018 --> 00:02:00.985
+Bằng nhau chỉ khi b cùng phương với a.
+
+23
+00:02:04.200 --> 00:02:09.725
+Mọi x có cùng a chấm x bằng c nằm trên một đường thẳng vuông góc với a.
+
+24
+00:02:09.725 --> 00:02:12.916
+Cho c tăng dần, đường trượt theo hướng a.
+
+25
+00:02:12.916 --> 00:02:17.585
+Đó là phương trình hai x cộng y bằng c, với a là pháp tuyến.
+
+26
+00:02:19.200 --> 00:02:23.405
+Nhân ma trận với vectơ: mỗi hàng cho một tích vô hướng.
+
+27
+00:02:23.405 --> 00:02:27.304
+Hàng một chấm b bằng bốn, hàng hai chấm b bằng năm.
+
+28
+00:02:27.304 --> 00:02:29.750
+Mỗi số là độ dài hàng nhân bóng.
+
+29
+00:02:29.900 --> 00:02:36.635
+Trong vật lý, công bằng lực nhân vô hướng quãng đường: chỉ phần lực dọc đường đi mới sinh công.
+
+30
+00:02:36.635 --> 00:02:39.046
+Lực vuông góc thì công bằng không.
+
+31
+00:02:39.046 --> 00:02:44.150
+Và hai, một nhân trừ một, hai bằng không: vuông góc mà không cần đo góc.
+
+32
+00:02:44.300 --> 00:02:49.136
+Câu đố: a bằng một phẩy hai, một phẩy sáu, b dài hai phẩy năm.
+
+33
+00:02:49.136 --> 00:02:54.285
+Hướng nào của b cho a chấm b lớn nhất, và lớn nhất bằng bao nhiêu?
+
+34
+00:02:54.285 --> 00:02:55.377
+Bình luận nhé.
+

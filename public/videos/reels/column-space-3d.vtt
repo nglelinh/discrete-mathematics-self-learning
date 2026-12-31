@@ -1,0 +1,134 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.769
+Ma trận A có ba cột, mỗi cột là một vectơ trong không gian ba chiều: a một, a hai, a ba.
+
+2
+00:00:08.500 --> 00:00:11.067
+Nhưng a ba bằng a một cộng a hai.
+
+3
+00:00:11.067 --> 00:00:15.346
+Cả ba cột nằm trên cùng một mặt phẳng: z bằng x cộng y.
+
+4
+00:00:19.700 --> 00:00:21.574
+Cho x chạy khắp quả cầu.
+
+5
+00:00:21.574 --> 00:00:26.885
+A x là tổ hợp các cột, nên dù x đi đâu, A x vẫn không rời mặt phẳng.
+
+6
+00:00:26.885 --> 00:00:29.931
+Dòng kiểm tra bên dưới luôn bằng không.
+
+7
+00:00:46.900 --> 00:00:50.314
+Điểm b bằng hai, một, ba nằm trên mặt phẳng.
+
+8
+00:00:50.314 --> 00:00:55.823
+Đi hai lần a một, rồi một lần a hai, ta tới b: hệ A x bằng b có nghiệm.
+
+9
+00:01:01.200 --> 00:01:05.547
+Còn b phẩy bằng một, một, không thì nằm ngoài mặt phẳng.
+
+10
+00:01:05.547 --> 00:01:09.815
+Không tổ hợp nào của các cột tới được nó: hệ vô nghiệm.
+
+11
+00:01:11.900 --> 00:01:13.310
+Hạng của A là hai.
+
+12
+00:01:13.310 --> 00:01:17.383
+Đường thẳng t nhân một, một, trừ một bị A ép về gốc.
+
+13
+00:01:17.383 --> 00:01:20.515
+Hạng hai cộng số khuyết một bằng ba cột.
+
+14
+00:01:22.700 --> 00:01:30.777
+Tóm lại: không gian cột là mọi tổ hợp của các cột, và A x bằng b có nghiệm khi và chỉ khi b nằm trong đó.
+
+15
+00:01:32.900 --> 00:01:38.425
+Các tổ hợp nguyên của a một và a hai tạo thành một lưới điểm trên mặt phẳng.
+
+16
+00:01:38.425 --> 00:01:42.206
+Cho hệ số chạy khắp số thực, lưới lấp kín mặt phẳng.
+
+17
+00:01:42.206 --> 00:01:46.350
+Thêm a ba không lấp thêm gì: nó chỉ là một điểm của lưới.
+
+18
+00:01:46.500 --> 00:01:52.021
+Khử Gauss: lấy hàng ba trừ hàng một, rồi trừ hàng hai, được hàng không.
+
+19
+00:01:52.021 --> 00:01:57.386
+Trụ ở cột một và hai, nên a một và a hai là cơ sở của không gian cột.
+
+20
+00:01:57.386 --> 00:02:00.885
+Cột ba không trụ: a ba bằng a một cộng a hai.
+
+21
+00:02:02.100 --> 00:02:05.996
+Phương trình A x bằng hai, một, ba có vô số nghiệm.
+
+22
+00:02:05.996 --> 00:02:11.267
+Đi ba bước a một, hai bước a hai, lùi một bước a ba, cũng tới đúng b.
+
+23
+00:02:11.267 --> 00:02:15.850
+Mọi nghiệm là một nghiệm riêng cộng t lần một, một, trừ một.
+
+24
+00:02:16.000 --> 00:02:18.903
+Một ma trận khác: ba cột cùng phương.
+
+25
+00:02:18.903 --> 00:02:23.217
+Cho x chạy khắp nơi, A x chỉ trượt dọc một đường thẳng.
+
+26
+00:02:23.217 --> 00:02:23.923
+Hạng một.
+
+27
+00:02:27.400 --> 00:02:29.281
+Hạng ba: ba cột độc lập.
+
+28
+00:02:29.281 --> 00:02:32.573
+Khối lập phương thành khối hộp, không bẹp.
+
+29
+00:02:32.573 --> 00:02:35.708
+Mọi b đều đạt được, với đúng một nghiệm.
+
+30
+00:02:39.000 --> 00:02:46.644
+Phép thử nhanh: pháp tuyến n vuông góc với cả ba cột, nên b nằm trong không gian cột khi n nhân b bằng không.
+
+31
+00:02:46.644 --> 00:02:50.150
+Hai, một, ba nằm trong; một, một, không nằm ngoài.
+
+32
+00:02:50.300 --> 00:02:55.826
+Câu đố: k bằng bao nhiêu thì điểm một, hai, k nằm trong không gian cột?
+
+33
+00:02:55.826 --> 00:02:56.915
+Bình luận nhé.
+

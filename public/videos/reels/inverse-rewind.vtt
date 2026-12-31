@@ -1,0 +1,146 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.750
+A biến dạng mặt phẳng.
+
+2
+00:00:01.750 --> 00:00:03.500
+Chạy ngược được không?
+
+3
+00:00:04.800 --> 00:00:08.531
+Chạy phim: A kéo từng điểm đi theo một vệt sáng.
+
+4
+00:00:08.531 --> 00:00:12.262
+Ô vuông vàng méo đi, nhưng diện tích vẫn là một.
+
+5
+00:00:16.500 --> 00:00:17.592
+Giờ tua ngược.
+
+6
+00:00:17.592 --> 00:00:22.507
+A nghịch đảo đưa từng điểm về đúng chỗ cũ, theo đúng vệt đã đi.
+
+7
+00:00:22.507 --> 00:00:27.500
+A nghịch đảo nhân A bằng I: làm rồi tua lại thì như chưa làm gì.
+
+8
+00:00:28.900 --> 00:00:31.006
+Cột của A nghịch đảo là gì?
+
+9
+00:00:31.006 --> 00:00:35.297
+Là điểm mà A đưa tới e một, và điểm mà A đưa tới e hai.
+
+10
+00:00:35.297 --> 00:00:39.900
+A nhân một, trừ một ra e một; A nhân trừ một, hai ra e hai.
+
+11
+00:00:45.100 --> 00:00:48.603
+Giờ đổi A dần dần để định thức tiến về không.
+
+12
+00:00:48.603 --> 00:00:53.197
+Lưới bẹp lại, còn các phần tử của A nghịch đảo phình to ra.
+
+13
+00:00:53.197 --> 00:00:57.946
+Đến khi định thức bằng không, A nghịch đảo không còn tồn tại.
+
+14
+00:01:02.600 --> 00:01:05.545
+Mặt phẳng bị ép thành một đường thẳng.
+
+15
+00:01:05.545 --> 00:01:12.908
+Hai điểm khác nhau, không một và một trừ một, rơi vào cùng một chỗ, và cả đường đỏ rơi vào gốc.
+
+16
+00:01:15.300 --> 00:01:18.025
+Tua ngược thì điểm này phải về đâu?
+
+17
+00:01:18.025 --> 00:01:21.762
+Có nhiều điểm gốc, nên không có cách chạy ngược.
+
+18
+00:01:24.000 --> 00:01:33.846
+Tóm lại: A nghịch đảo nhân A bằng I, công thức hai nhân hai chia cho định thức, và định thức bằng không thì không có nghịch đảo.
+
+19
+00:01:34.200 --> 00:01:38.914
+Ví dụ thứ hai: C quay và giãn căn hai lần, định thức bằng hai.
+
+20
+00:01:38.914 --> 00:01:45.833
+Theo công thức, C nghịch đảo bằng một nửa của một, trừ một; một, một: quay ngược và co lại.
+
+21
+00:01:45.833 --> 00:01:47.050
+Nhân lại được I.
+
+22
+00:01:47.200 --> 00:01:49.378
+Gauss Jordan: viết A cạnh I.
+
+23
+00:01:49.378 --> 00:01:53.500
+Lấy hàng một trừ hàng hai, rồi hàng hai trừ hàng một.
+
+24
+00:01:53.500 --> 00:02:01.123
+Mỗi phép biến đổi hàng tua ngược một phần, lưới về lại ô vuông, và bên phải chính là A nghịch đảo.
+
+25
+00:02:03.900 --> 00:02:07.026
+Giải A x bằng ba, hai: tua ngược điểm b.
+
+26
+00:02:07.026 --> 00:02:10.621
+Nó trở về một, một, góc trên của ô vuông vàng.
+
+27
+00:02:10.621 --> 00:02:13.669
+Kiểm tra: A nhân một, một bằng ba, hai.
+
+28
+00:02:17.100 --> 00:02:18.743
+Làm A trước rồi quay.
+
+29
+00:02:18.743 --> 00:02:22.969
+Muốn tua ngược, phải bỏ phép quay trước, rồi mới bỏ A.
+
+30
+00:02:22.969 --> 00:02:26.177
+Như mang tất rồi đi giày: cởi giày trước.
+
+31
+00:02:30.400 --> 00:02:34.219
+Gần suy biến, định thức chỉ không phẩy không bốn.
+
+32
+00:02:34.219 --> 00:02:38.506
+Cho b nhích một vòng tròn nhỏ, x chạy một vòng rất lớn.
+
+33
+00:02:38.506 --> 00:02:42.169
+Định thức nhỏ thì nghịch đảo khuếch đại sai số.
+
+34
+00:02:43.300 --> 00:02:45.798
+Câu đố: ma trận ba, một, k, hai.
+
+35
+00:02:45.798 --> 00:02:52.669
+k bằng bao nhiêu thì không thể chạy phim ngược, và khi đó mặt phẳng bị ép lên đường nào?
+
+36
+00:02:52.669 --> 00:02:53.762
+Bình luận nhé.
+

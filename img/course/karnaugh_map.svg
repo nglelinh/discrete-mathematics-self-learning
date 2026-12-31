@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" font-family="Source Sans Pro, Inter, Arial, sans-serif" role="img" aria-label="K-map 4-var blank">
+  <rect width="480" height="320" fill="#fafbfc"/>
+
+  <text x="240" y="26" text-anchor="middle" font-size="16" font-weight="600" fill="#1a1a2e">K-map 4 biến — cấu trúc</text>
+  <text x="240" y="48" text-anchor="middle" font-size="12" fill="#5c6370">Hàng ab · cột cd theo Gray · 16 ô</text>
+  <text x="94" y="58" text-anchor="end" font-size="11" fill="#5c6370">ab\cd</text>
+  <text x="124.0" y="62" text-anchor="middle" font-size="12" fill="#5c6370">00</text>
+  <text x="172.0" y="62" text-anchor="middle" font-size="12" fill="#5c6370">01</text>
+  <text x="220.0" y="62" text-anchor="middle" font-size="12" fill="#5c6370">11</text>
+  <text x="268.0" y="62" text-anchor="middle" font-size="12" fill="#5c6370">10</text>
+  <text x="92" y="98.0" text-anchor="end" font-size="12" fill="#5c6370">00</text>
+  <rect x="100" y="70" width="48" height="48" fill="#fff" stroke="#004586" stroke-width="1.5"/>
+  <text x="124.0" y="100.0" text-anchor="middle" font-size="17" font-weight="600" fill="#1a1a2e">0</text>
+  <rect x="148" y="70" width="48" height="48" fill="#dbeafe" stroke="#004586" stroke-width="1.5"/>
+  <text x="172.0" y="100.0" text-anchor="middle" font-size="17" font-weight="600" fill="#1a1a2e">1</text>
+  <rect x="196" y="70" width="48" height="48" fill="#fff" stroke="#004586" stroke-width="1.5"/>
+  <text x="220.0" y="100.0" text-anchor="middle" font-size="17" font-weight="600" fill="#1a1a2e">3</text>
+  <rect x="244" y="70" width="48" height="48" fill="#fff" stroke="#004586" stroke-width="1.5"/>
+  <text x="268.0" y="100.0" text-anchor="middle" font-size="17" font-weight="600" fill="#1a1a2e">2</text>
+  <text x="92" y="146.0" text-anchor="end" font-size="12" fill="#5c6370">01</text>
+  <rect x="100" y="118" width="48" height="48" fill="#fff" stroke="#004586" stroke-width="1.5"/>
+  <text x="124.0" y="148.0" text-anchor="middle" font-size="17" font-weight="600" fill="#1a1a2e">4</text>
+  <rect x="148" y="118" width="48" height="48" fill="#fff" stroke="#004586" stroke-width="1.5"/>
+  <text x="172.0" y="148.0" text-anchor="middle" font-size="17" font-weight="600" fill="#1a1a2e">5</text>
+  <rect x="196" y="118" width="48" height="48" fill="#fff" stroke="#004586" stroke-width="1.5"/>
+  <text x="220.0" y="148.0" text-anchor="middle" font-size="17" font-weight="600" fill="#1a1a2e">7</text>
+  <rect x="244" y="118" width="48" height="48" fill="#fff" stroke="#004586" stroke-width="1.5"/>
+  <text x="268.0" y="148.0" text-anchor="middle" font-size="17" font-weight="600" fill="#1a1a2e">6</text>
+  <text x="92" y="194.0" text-anchor="end" font-size="12" fill="#5c6370">11</text>
+  <rect x="100" y="166" width="48" height="48" fill="#dbeafe" stroke="#004586" stroke-width="1.5"/>
+  <text x="124.0" y="196.0" text-anchor="middle" font-size="17" font-weight="600" fill="#1a1a2e">12</text>
+  <rect x="148" y="166" width="48" height="48" fill="#dbeafe" stroke="#004586" stroke-width="1.5"/>
+  <text x="172.0" y="196.0" text-anchor="middle" font-size="17" font-weight="600" fill="#1a1a2e">13</text>
+  <rect x="196" y="166" width="48" height="48" fill="#dbeafe" stroke="#004586" stroke-width="1.5"/>
+  <text x="220.0" y="196.0" text-anchor="middle" font-size="17" font-weight="600" fill="#1a1a2e">15</text>
+  <rect x="244" y="166" width="48" height="48" fill="#dbeafe" stroke="#004586" stroke-width="1.5"/>
+  <text x="268.0" y="196.0" text-anchor="middle" font-size="17" font-weight="600" fill="#1a1a2e">14</text>
+  <text x="92" y="242.0" text-anchor="end" font-size="12" fill="#5c6370">10</text>
+  <rect x="100" y="214" width="48" height="48" fill="#fff" stroke="#004586" stroke-width="1.5"/>
+  <text x="124.0" y="244.0" text-anchor="middle" font-size="17" font-weight="600" fill="#1a1a2e">8</text>
+  <rect x="148" y="214" width="48" height="48" fill="#fff" stroke="#004586" stroke-width="1.5"/>
+  <text x="172.0" y="244.0" text-anchor="middle" font-size="17" font-weight="600" fill="#1a1a2e">9</text>
+  <rect x="196" y="214" width="48" height="48" fill="#dbeafe" stroke="#004586" stroke-width="1.5"/>
+  <text x="220.0" y="244.0" text-anchor="middle" font-size="17" font-weight="600" fill="#1a1a2e">11</text>
+  <rect x="244" y="214" width="48" height="48" fill="#dbeafe" stroke="#004586" stroke-width="1.5"/>
+  <text x="268.0" y="244.0" text-anchor="middle" font-size="17" font-weight="600" fill="#1a1a2e">10</text>
+  <text x="240" y="290" text-anchor="middle" font-size="12" fill="#5c6370">Số trong ô = chỉ số minterm mᵢ</text>
+</svg>

@@ -1,0 +1,98 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.750
+Tại sao cộng trừ các phương trình trong một hệ lại không bao giờ làm thay đổi nghiệm của hệ đó?
+
+2
+00:00:04.900 --> 00:00:10.438
+Phần một: ba phép biến đổi sơ cấp hàng, bí quyết giải mọi hệ tuyến tính.
+
+3
+00:00:12.600 --> 00:00:20.831
+Phép một là đổi chỗ hai hàng, chỉ là viết lại thứ tự các phương trình nên tập nghiệm hiển nhiên giữ nguyên.
+
+4
+00:00:22.000 --> 00:00:29.692
+Phép hai là nhân một hàng với hằng số c khác không, giúp đưa hệ số trụ về một mà vẫn đảo ngược được.
+
+5
+00:00:31.400 --> 00:00:38.938
+Phép ba là cộng vào một hàng bội k lần của hàng khác, đây là phép khử chính dùng để triệt tiêu ẩn.
+
+6
+00:00:41.600 --> 00:00:47.600
+Phần hai: nhìn hình học để thấy đường thẳng xoay nhưng giao điểm thì bất biến.
+
+7
+00:00:48.100 --> 00:00:53.150
+Hệ ban đầu gồm hai đường cắt nhau tại đúng một điểm nghiệm là một, hai.
+
+8
+00:00:53.300 --> 00:01:01.150
+Khi ta thực hiện dần phép thay thế hàng hai bằng hàng hai trừ hai lần hàng một, đường thẳng thứ hai bắt đầu xoay quanh giao điểm.
+
+9
+00:01:01.300 --> 00:01:06.685
+Đến khi hoàn tất, đường thứ hai xoay thành đường nằm ngang y bằng hai.
+
+10
+00:01:07.000 --> 00:01:13.538
+Nhưng suốt quá trình xoay, nó luôn đi qua giao điểm một, hai không hề lệch đi một li.
+
+11
+00:01:14.800 --> 00:01:20.185
+Phần ba: tự tay biến đổi ma trận mở rộng A gạch b cho hệ hai nhân hai.
+
+12
+00:01:22.000 --> 00:01:25.692
+Ta viết ma trận mở rộng với trụ hàng một là một.
+
+13
+00:01:31.400 --> 00:01:39.862
+Bước một, khử xuống bằng cách lấy hàng hai trừ hai lần hàng một rồi chia cho trừ ba, đọc ngay được y bằng hai.
+
+14
+00:01:40.800 --> 00:01:50.569
+Bước hai, khử ngược lên bằng cách lấy hàng một trừ hàng hai, thu được ma trận đơn vị bên trái và nghiệm x bằng một, y bằng hai.
+
+15
+00:01:51.000 --> 00:01:54.041
+Phần bốn: tại sao tập nghiệm không đổi?
+
+16
+00:01:54.041 --> 00:01:56.692
+Câu trả lời nằm ở tính khả nghịch.
+
+17
+00:01:58.200 --> 00:02:02.508
+Đổi chỗ hai hàng thì làm lại lần nữa sẽ quay về ban đầu.
+
+18
+00:02:07.600 --> 00:02:16.062
+Nhân hàng với c khác không thì chia lại cho c sẽ khôi phục nguyên vẹn, đó là lý do c bắt buộc phải khác không.
+
+19
+00:02:17.000 --> 00:02:20.957
+Cộng k lần hàng j thì chỉ cần trừ lại k lần hàng j.
+
+20
+00:02:20.957 --> 00:02:25.923
+Đi xuôi và đi ngược đều hợp lệ nên hai hệ tương đương tuyệt đối.
+
+21
+00:02:27.200 --> 00:02:30.700
+Phần năm: câu hỏi tự kiểm nhanh.
+
+22
+00:02:33.900 --> 00:02:42.592
+Có được phép thay hàng hai bằng hai lần hàng hai trừ hai lần hàng hai, hay chép đè hàng một xuống hàng hai không?
+
+23
+00:02:45.800 --> 00:02:47.040
+Tuyệt đối không.
+
+24
+00:02:47.040 --> 00:02:56.415
+Làm vậy tương đương nhân hàng với không, tức là xóa mất một phương trình và làm phình tập nghiệm từ một điểm thành vô số.
+

@@ -1,0 +1,142 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.041
+Điểm b nằm ngoài mặt phẳng nghiêng này.
+
+2
+00:00:03.041 --> 00:00:05.769
+Điểm nào trên mặt phẳng gần b nhất?
+
+3
+00:00:06.800 --> 00:00:11.314
+Cho p chạy lung tung trên mặt phẳng và đo đoạn từ b tới p.
+
+4
+00:00:11.314 --> 00:00:13.415
+Đoạn này lúc dài, lúc ngắn.
+
+5
+00:00:25.400 --> 00:00:26.801
+Kéo p lại gần dần.
+
+6
+00:00:26.801 --> 00:00:32.092
+Độ dài giảm, giảm, rồi chạm đáy ở căn hai, khi p bằng một, một, một.
+
+7
+00:00:40.400 --> 00:00:44.283
+Ngay tại đó, đoạn b trừ p vuông góc với mặt phẳng.
+
+8
+00:00:44.283 --> 00:00:48.400
+Hai ô vuông nhỏ: nó vuông góc với cả a một lẫn a hai.
+
+9
+00:00:49.400 --> 00:00:52.201
+Xoay camera nhìn dọc theo mặt phẳng.
+
+10
+00:00:52.201 --> 00:00:56.169
+Mặt phẳng thành một đường, và góc vuông hiện ra rõ.
+
+11
+00:01:06.400 --> 00:01:11.823
+Vuông góc với cả hai cột nghĩa là A chuyển vị nhân b trừ p bằng không.
+
+12
+00:01:11.823 --> 00:01:17.323
+Giải ra x mũ bằng một, một: đi một bước a một, một bước a hai là tới p.
+
+13
+00:01:20.700 --> 00:01:26.162
+Tóm lại: hình chiếu là điểm gần nhất, và b trừ p vuông góc với mọi cột.
+
+14
+00:01:31.900 --> 00:01:37.766
+Ma trận chiếu P bằng A nhân nghịch đảo của A chuyển vị A, nhân A chuyển vị.
+
+15
+00:01:37.766 --> 00:01:39.878
+Nó chiếu mọi điểm cùng lúc.
+
+16
+00:01:39.878 --> 00:01:41.990
+P nhân b cho một, một, một.
+
+17
+00:01:41.990 --> 00:01:45.823
+Chiếu hai lần không đổi gì: P bình phương bằng P.
+
+18
+00:01:46.500 --> 00:01:49.387
+Gốc, p và b tạo thành tam giác vuông.
+
+19
+00:01:49.387 --> 00:01:55.862
+Độ dài b bình phương bằng năm, p bình phương bằng ba, phần dư bình phương bằng hai.
+
+20
+00:01:55.862 --> 00:01:57.500
+Năm bằng ba cộng hai.
+
+21
+00:01:57.800 --> 00:02:05.198
+Mọi vectơ b tách thành hai phần: P b nằm trong mặt phẳng, và I trừ P nhân b nằm dọc pháp tuyến.
+
+22
+00:02:05.198 --> 00:02:08.001
+Cho b chạy, hai phần luôn vuông góc.
+
+23
+00:02:08.001 --> 00:02:10.415
+I trừ P cũng là một phép chiếu.
+
+24
+00:02:13.700 --> 00:02:17.440
+Chiếu lên một đường thẳng chỉ cần một tích vô hướng.
+
+25
+00:02:17.440 --> 00:02:20.676
+Trên đường qua a một, p bằng một, không, một.
+
+26
+00:02:20.676 --> 00:02:25.350
+Khoảng cách căn ba, xa hơn căn hai, vì đường nằm trong mặt phẳng.
+
+27
+00:02:25.500 --> 00:02:28.534
+Ứng dụng: khớp đường thẳng với ba điểm.
+
+28
+00:02:28.534 --> 00:02:34.991
+Hệ vô nghiệm, nên giải phương trình chuẩn: c bằng năm phần sáu, d bằng ba phần hai.
+
+29
+00:02:34.991 --> 00:02:39.192
+Các sai số chính là b trừ p, vuông góc với cả hai cột.
+
+30
+00:02:40.100 --> 00:02:43.846
+Kiểm tra lại: khoảng cách từ b tới p là căn hai.
+
+31
+00:02:43.846 --> 00:02:47.670
+Hai điểm khác trên mặt phẳng đều cách b đúng hai.
+
+32
+00:02:47.670 --> 00:02:50.869
+Theo Pythagore, mọi điểm khác đều xa hơn.
+
+33
+00:02:52.400 --> 00:02:56.389
+Câu đố: vẫn mặt phẳng đó, b bằng hai, không, không.
+
+34
+00:02:56.389 --> 00:03:00.613
+Hình chiếu là điểm nào, và khoảng cách bằng bao nhiêu?
+
+35
+00:03:00.613 --> 00:03:01.708
+Bình luận nhé.
+

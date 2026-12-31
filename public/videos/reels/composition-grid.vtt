@@ -1,0 +1,126 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.500
+Làm A rồi làm B: kết quả có phải một ma trận?
+
+2
+00:00:04.200 --> 00:00:07.240
+Bước một: A trượt mặt phẳng sang ngang.
+
+3
+00:00:07.240 --> 00:00:10.046
+Cột của A là ảnh của e một và e hai.
+
+4
+00:00:13.400 --> 00:00:16.672
+Bước hai: B quay tất cả thêm chín mươi độ.
+
+5
+00:00:16.672 --> 00:00:19.554
+Theo dõi e một và e hai qua hai bước.
+
+6
+00:00:23.400 --> 00:00:28.209
+Giờ làm lại từ đầu, nhưng chỉ một bước, bằng ma trận B nhân A.
+
+7
+00:00:28.209 --> 00:00:32.785
+Lá cờ rơi trùng khít vào chỗ cũ: B A nhân x bằng B của A x.
+
+8
+00:00:37.200 --> 00:00:38.697
+Đổi thứ tự thì sao?
+
+9
+00:00:38.697 --> 00:00:40.430
+Quay trước, trượt sau.
+
+10
+00:00:40.430 --> 00:00:43.502
+Lá cờ nằm ở chỗ khác hẳn: A B khác B A.
+
+11
+00:00:43.502 --> 00:00:47.046
+Thứ tự trong phép nhân ma trận là quan trọng.
+
+12
+00:00:55.100 --> 00:00:57.050
+Cột của B A tính thế nào?
+
+13
+00:00:57.050 --> 00:01:00.638
+Lấy từng cột của A, rồi cho B tác động lên nó.
+
+14
+00:01:08.700 --> 00:01:10.423
+Lặp lại B A nhiều lần.
+
+15
+00:01:10.423 --> 00:01:14.965
+Sau ba lần, lá cờ lộn ngược qua gốc: B A mũ ba bằng trừ I.
+
+16
+00:01:14.965 --> 00:01:17.392
+Sau sáu lần, nó về đúng chỗ cũ.
+
+17
+00:01:31.200 --> 00:01:38.662
+Tóm lại: tích là hợp hai phép biến đổi, cột của tích là B nhân cột của A, và A B thường khác B A.
+
+18
+00:01:39.900 --> 00:01:45.092
+Tính BA bằng tay: mỗi phần tử là một hàng của B nhân một cột của A.
+
+19
+00:01:45.092 --> 00:01:50.362
+Ra không, trừ một, một, một: khớp với hai cột ta vừa thấy trên lưới.
+
+20
+00:01:58.700 --> 00:02:03.758
+Quay ba mươi độ rồi quay bốn mươi lăm độ là quay bảy mươi lăm độ.
+
+21
+00:02:03.758 --> 00:02:06.792
+Với phép quay, thứ tự không quan trọng.
+
+22
+00:02:06.792 --> 00:02:12.162
+Và công thức cộng góc lượng giác chính là phép nhân hai ma trận quay.
+
+23
+00:02:12.900 --> 00:02:17.021
+Phản xạ qua trục x, rồi phản xạ qua đường ba mươi độ.
+
+24
+00:02:17.021 --> 00:02:24.484
+Lật hai lần thì không còn lật nữa: kết quả là phép quay sáu mươi độ, gấp đôi góc giữa hai gương.
+
+25
+00:02:24.484 --> 00:02:27.438
+Định thức âm một nhân âm một bằng một.
+
+26
+00:02:28.900 --> 00:02:31.392
+Khi nào thứ tự không quan trọng?
+
+27
+00:02:31.392 --> 00:02:39.412
+Hai phép co giãn theo trục: làm theo thứ tự nào cũng ra cùng chỗ, vì ma trận đường chéo luôn giao hoán.
+
+28
+00:02:39.412 --> 00:02:41.592
+Còn trượt và quay thì không.
+
+29
+00:02:48.100 --> 00:02:54.120
+Câu đố: quay chín mươi độ rồi lật qua trục hoành, hay lật trước rồi mới quay.
+
+30
+00:02:54.120 --> 00:02:56.544
+Lá cờ có về cùng một chỗ không?
+
+31
+00:02:56.544 --> 00:02:57.638
+Bình luận nhé.
+
