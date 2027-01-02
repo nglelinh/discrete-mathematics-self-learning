@@ -2,6 +2,70 @@
   "use strict";
   const STORAGE_KEY = "dm-explore-lang";
   const GROUPS = [
+{
+  "title": {
+    "vi": "Phòng thí nghiệm tích hợp (11)",
+    "en": "Built-in Interactive Labs (11)"
+  },
+  "items": [
+    {
+      "vi": "Mảng & Mảng động (Amortized O(1))",
+      "en": "Arrays & Dynamic Arrays",
+      "url": "./labs/arrays-dynamic-arrays.html"
+    },
+    {
+      "vi": "Danh sách liên kết (Linked Lists)",
+      "en": "Linked Lists",
+      "url": "./labs/linked-lists.html"
+    },
+    {
+      "vi": "Ngăn xếp (Stack) & Hàng đợi (Queue)",
+      "en": "Stacks & Queues",
+      "url": "./labs/stacks-and-queues.html"
+    },
+    {
+      "vi": "Trực quan Thuật toán Sắp xếp nổi bọt",
+      "en": "Bubble Sort Visualization",
+      "url": "./labs/bubble-sort.html"
+    },
+    {
+      "vi": "Bộ lọc Bloom (Bloom Filter)",
+      "en": "Bloom Filter",
+      "url": "./labs/bloom-filter.html"
+    },
+    {
+      "vi": "Thuật toán Bao lồi (Graham Scan & Jarvis)",
+      "en": "Convex Hull Algorithms",
+      "url": "./labs/convex-hull-algorithms.html"
+    },
+    {
+      "vi": "Nền tảng Lý thuyết Đồ thị",
+      "en": "Graph Theory Fundamentals",
+      "url": "./labs/graph-fundamentals.html"
+    },
+    {
+      "vi": "Duyệt Đồ thị (BFS & DFS)",
+      "en": "Graph Traversal (BFS & DFS)",
+      "url": "./labs/graph-traversal.html"
+    },
+    {
+      "vi": "Đường đi ngắn nhất (Dijkstra & A*)",
+      "en": "Shortest Path (Dijkstra & A*)",
+      "url": "./labs/shortest-path.html"
+    },
+    {
+      "vi": "Luồng cực đại & Lát cắt cực tiểu (Max-Flow)",
+      "en": "Network Flow & Min-Cut",
+      "url": "./labs/network-flow.html"
+    },
+    {
+      "vi": "Phân tích Mạng xã hội & PageRank",
+      "en": "Social Network Analysis",
+      "url": "./labs/social-network-analysis.html"
+    }
+  ]
+},
+
   {
     "title": {
       "vi": "Logic & Cấu trúc rời rạc",

@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mảng & Mảng động (Amortized O(1)) · Khám phá Toán Rời rạc & Cấu trúc Dữ liệu</title>
+  <link rel="stylesheet" href="lab-shell.css">
+  <script data-mj-inline="1">
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body class="explore-lab-2pane" data-theme-key="dm-explore-theme">
+  <header class="topbar">
+    <div class="topbar-left">
+      <a class="btn" href="../../">← Trang chủ</a>
+      <a class="btn" href="../">☰ Khám phá</a>
+      <span class="brand"><span class="brand-dot"></span><span>Mảng & Mảng động (Amortized O(1))</span></span>
+      <nav class="breadcrumb" aria-label="Vị trí"><span>/</span><span class="crumb-current">Interactive Lab</span></nav>
+    </div>
+    <div class="topbar-right">
+      <button type="button" class="btn" id="lab-theme-toggle">☾ Tối</button>
+    </div>
+  </header>
+
+  <div class="chipbar" role="tablist" aria-label="Các bước thực hành">
+    <span class="chip-label">Các bước</span>
+    <button type="button" class="chip active" role="tab" data-step-target="1"><span class="chip-dot"></span> 1. Phòng thí nghiệm tương tác</button>
+  </div>
+
+  <main class="workspace">
+    <section class="stage-pane" aria-label="Khu vực tương tác">
+      <div class="step-banner">
+        <span class="step-badge" id="lab-step-badge">BƯỚC 1/1</span>
+        <span id="lab-step-summary">Thay đổi tham số và quan sát kết quả trực quan cho Mảng & Mảng động (Amortized O(1)).</span>
+      </div>
+      <div class="stage-body">
+        <div class="lab-step-panel is-active" data-lab-step="1" data-step-summary="Thay đổi tham số và quan sát kết quả trực quan cho Mảng & Mảng động (Amortized O(1)).">
+<div class="lab-card"><div class="lesson-section" id="operations">
+<div class="visualization-area">
+<h3>⚙️ Interactive Array Operations</h3>
+<div class="array-container" id="interactiveArray">
+<!-- Dynamic content will be inserted here -->
+</div>
+<div class="wk-drag-hint">✋ Tua quá trình chèn 1 → 16 phần tử để thấy mảng động nhân đôi dung lượng (Amortized O(1))</div>
+<canvas height="200" id="wk-arr-canvas" width="600"></canvas>
+<div id="wk-arr-scrubber"></div>
+<div id="wk-arr-challenge"></div>
+<div class="controls">
+<div class="control-group">
+<label>Add Element:</label>
+<input id="newElement" placeholder="Enter value" type="number"/>
+<button onclick="addElement()">➕ Add to End</button>
+<button onclick="addAtPosition()">🔄 Add at Position</button>
+</div>
+<div class="control-group">
+<label>Position (for insert/delete):</label>
+<input id="position" min="0" placeholder="Index" type="number"/>
+<button onclick="removeElement()">🗑️ Remove</button>
+<button onclick="updateElement()">✏️ Update</button>
+</div>
+<div class="control-group">
+<label>Search/Access:</label>
+<input id="searchValue" placeholder="Value to find" type="number"/>
+<button onclick="searchElement()">🔍 Search</button>
+<button onclick="accessElement()">📖 Access by Index</button>
+</div>
+<div class="control-group">
+<label>Array Operations:</label>
+<button onclick="clearArray()">🧹 Clear All</button>
+<button onclick="generateRandom()">🎲 Random Array</button>
+<button onclick="sortArray()">📊 Sort</button>
+<button onclick="reverseArray()">🔄 Reverse</button>
+</div>
+</div>
+<div class="operation-log" id="operationLog">
+<strong>Operation Log:</strong><br/>
+                    Ready for operations...
+                </div>
+</div>
+</div></div><div class="lab-card"><div class="lesson-section" id="interactive">
+<div class="visualization-area">
+<h3>🎮 Advanced Array Algorithms</h3>
+<div class="controls">
+<div class="control-group">
+<label>Algorithm Selection:</label>
+<button onclick="demonstrateBinarySearch()">🔍 Binary Search</button>
+<button onclick="demonstrateKadane()">📊 Maximum Subarray</button>
+<button onclick="demonstrateTwoPointers()">👆 Two Pointers</button>
+<button onclick="demonstrateSlidingWindow()">🪟 Sliding Window</button>
+</div>
+</div>
+<div class="array-container" id="algorithmArray">
+<!-- Algorithm visualization will appear here -->
+</div>
+<div class="operation-log" id="algorithmLog">
+<strong>Algorithm Demonstration:</strong><br/>
+                    Select an algorithm to see it in action...
+                </div>
+</div>
+</div></div>
+        </div>
+      </div>
+      <div class="stage-controls">
+        <button type="button" class="btn" id="lab-prev-btn">← Bước trước</button>
+        <span class="ctrl-hint" id="lab-step-hint">Bước 1 / 1 · Dùng phím ← / → để chuyển bước</span>
+        <button type="button" class="btn btn-primary" id="lab-next-btn">Bước tiếp →</button>
+      </div>
+    </section>
+
+    <aside class="info-pane" aria-label="Giải thích lý thuyết">
+      <div class="lab-info-panel is-active" data-lab-info="1">
+        <span class="level-tag">Bước 1 / 1 · Thực hành & Lý thuyết</span>
+        <h1 class="info-title">Mảng & Mảng động (Amortized O(1))</h1>
+        <p class="info-lead">Quan sát quá trình cấp phát nhân đôi dung lượng và phân tích chi phí khấu hao.</p>
+<div class="info-sec"><h2>Câu chuyện mở đầu: Tại sao `push_back` của mảng động tốn $O(1)$ trung bình dù thỉnh thoảng phải copy toàn bộ mảng?</h2>
+<p>Khi mảng động đầy, nó cấp phát vùng nhớ mới <strong>gấp đôi</strong> kích thước cũ và chép toàn bộ phần tử sang. Nhờ tăng gấp đôi theo lũy thừa 2, tổng chi phí sao chép cho $n$ lần thêm chỉ là $1 + 2 + 4 + \dots + n &lt; 2n$, nên chi phí khấu hao (amortized) vẫn là $O(1)$!</p>
+</div>
+<div class="info-sec">
+<h2>✏️ Ví dụ tính tay: Chi phí khấu hao sau $n = 8$ lần `append`</h2>
+<p>1. Các lần mở rộng kích thước xảy ra tại $1\to 2\to 4\to 8$: tổng số phép copy $= 1 + 2 + 4 = 7$.<br/>2. Cộng 8 phép ghi trực tiếp $= 15$ thao tác cho 8 phần tử ⇒ trung bình chỉ $1{,}875 = O(1)$ thao tác/phần tử!</p>
+</div>
+<div class="fact-box accent">
+<strong>🗺️ Bản đồ kiến thức:</strong> <strong>Trọng tâm: Mảng tĩnh, Mảng động ($O(1)$ khấu hao), Two Pointers &amp; Sliding Window</strong> → Mở rộng: <a href="linked_lists.html">Danh sách Liên kết</a>
+</div><div class="info-sec"><div class="lesson-section active" id="overview">
+<div class="introduction">
+<h2>🎯 Arrays - The Foundation of Data Structures</h2>
+<p><strong>Arrays</strong> are the most fundamental data structure - a collection of elements stored in contiguous memory locations, accessed by index.</p>
+<p>🏆 <strong>Key Properties:</strong></p>
+<ul>
+<li><strong>🎯 Random Access:</strong> O(1) access time to any element</li>
+<li><strong>📍 Index-based:</strong> Elements accessed via numerical indices</li>
+<li><strong>🗂️ Homogeneous:</strong> All elements of same data type</li>
+<li><strong>💾 Contiguous Memory:</strong> Elements stored next to each other</li>
+</ul>
+</div>
+<div class="grid-layout">
+<div class="example-box">
+<h3>🏗️ Real-world Applications</h3>
+<ul>
+<li><strong>📊 Data Processing:</strong> Storing and processing datasets</li>
+<li><strong>🎮 Game Development:</strong> Player inventories, game boards</li>
+<li><strong>🖼️ Image Processing:</strong> Pixel data representation</li>
+<li><strong>📈 Algorithms:</strong> Foundation for sorting, searching</li>
+<li><strong>💻 System Programming:</strong> Buffers, caches</li>
+</ul>
+</div>
+<div class="example-box">
+<h3>🔄 Array vs Other Structures</h3>
+<ul>
+<li><strong>✅ Pros:</strong> Fast access, memory efficient, cache-friendly</li>
+<li><strong>❌ Cons:</strong> Fixed size (static), expensive insertions/deletions</li>
+<li><strong>🆚 vs Linked Lists:</strong> Better access time, worse insertion</li>
+<li><strong>🆚 vs Hash Tables:</strong> Ordered, predictable memory layout</li>
+</ul>
+</div>
+</div>
+<div class="visualization-area">
+<h3>📊 Array Visualization</h3>
+<div class="array-container" id="demoArray">
+<div class="array-element">10<div class="array-index">0</div></div>
+<div class="array-element">25<div class="array-index">1</div></div>
+<div class="array-element">7<div class="array-index">2</div></div>
+<div class="array-element">42<div class="array-index">3</div></div>
+<div class="array-element">13<div class="array-index">4</div></div>
+</div>
+<p style="text-align: center; color: #95a5a6;">
+                    Memory Address: 0x1000, 0x1004, 0x1008, 0x100C, 0x1010<br/>
+                    Each element takes 4 bytes (int), stored contiguously
+                </p>
+</div>
+</div></div><div class="info-sec"><div class="lesson-section" id="static-arrays">
+<div class="theory-section">
+<h2>📏 Static Arrays</h2>
+<p><strong>Static Arrays</strong> have fixed size determined at compile time. Size cannot change during runtime.</p>
+<div class="code-block">
+// C++ Static Array Declaration
+int arr[5] = {10, 25, 7, 42, 13};
+
+// Memory layout:
+// [10][25][7][42][13]
+//  ↑   ↑   ↑   ↑   ↑
+// 0x1000 0x1004 0x1008 0x100C 0x1010
+                </div>
+<div class="example-box">
+<h3>🔍 Memory Calculation</h3>
+<p>For array <code>arr[i]</code>, memory address is:</p>
+<div style="text-align: center; font-size: 1.2em; margin: 15px 0;">
+<strong>Address = base_address + (i × element_size)</strong>
+</div>
+<p>Example: arr[3] = 0x1000 + (3 × 4) = 0x100C</p>
+</div>
+<h3>⚙️ Basic Operations</h3>
+<div class="grid-layout">
+<div class="complexity-box">
+<h4>📖 Access/Read</h4>
+<p><strong>Time:</strong> $\O(1)$ - Constant</p>
+<p><strong>Why:</strong> Direct calculation using index</p>
+<div class="code-block">value = arr[index];</div>
+</div>
+<div class="complexity-box">
+<h4>✏️ Update/Write</h4>
+<p><strong>Time:</strong> $\O(1)$ - Constant</p>
+<p><strong>Why:</strong> Direct access to memory location</p>
+<div class="code-block">arr[index] = new_value;</div>
+</div>
+<div class="complexity-box">
+<h4>🔍 Search</h4>
+<p><strong>Time:</strong> $\O(n)$ - Linear</p>
+<p><strong>Why:</strong> Must check each element</p>
+<div class="code-block">
+for(int i = 0; i &lt; n; i++) {
+    if(arr[i] == target) return i;
+}
+                        </div>
+</div>
+<div class="complexity-box">
+<h4>➕ Insert/Delete</h4>
+<p><strong>Time:</strong> $\O(n)$ - Linear</p>
+<p><strong>Why:</strong> Need to shift elements</p>
+<p><strong>Note:</strong> Size is fixed!</p>
+</div>
+</div>
+</div>
+</div></div><div class="info-sec"><div class="lesson-section" id="dynamic-arrays">
+<div class="theory-section">
+<h2>📈 Dynamic Arrays</h2>
+<p><strong>Dynamic Arrays</strong> can grow and shrink during runtime. Examples: C++ vector, Java ArrayList, Python list.</p>
+<div class="example-box">
+<h3>🔄 Resizing Strategy</h3>
+<p>When array is full and needs to grow:</p>
+<ol>
+<li><strong>🆕 Allocate:</strong> New array with 2× capacity</li>
+<li><strong>📋 Copy:</strong> All elements to new array</li>
+<li><strong>🗑️ Delete:</strong> Old array</li>
+<li><strong>🔗 Update:</strong> Pointer to new array</li>
+</ol>
+</div>
+<div class="grid-layout">
+<div class="complexity-box">
+<h4>➕ Append (push_back)</h4>
+<p><strong>Amortized:</strong> $\O(1)$</p>
+<p><strong>Worst case:</strong> $\O(n)$ (when resizing)</p>
+<p><strong>Average:</strong> Constant due to doubling strategy</p>
+</div>
+<div class="complexity-box">
+<h4>➖ Pop (remove last)</h4>
+<p><strong>Time:</strong> $\O(1)$</p>
+<p><strong>Space:</strong> May trigger shrinking</p>
+</div>
+<div class="complexity-box">
+<h4>🔄 Insert at position</h4>
+<p><strong>Time:</strong> $\O(n)$</p>
+<p><strong>Why:</strong> Shift elements + possible resize</p>
+</div>
+<div class="complexity-box">
+<h4>🗑️ Delete at position</h4>
+<p><strong>Time:</strong> $\O(n)$</p>
+<p><strong>Why:</strong> Shift elements left</p>
+</div>
+</div>
+<div class="code-block">
+// C++ Dynamic Array (vector)
+std::vector&lt;int&gt; vec;
+vec.push_back(10);     // O(1) amortized
+vec.push_back(25);     // O(1) amortized
+vec.insert(1, 15);     // O(n) - insert at position 1
+vec.erase(0);          // O(n) - remove at position 0
+                </div>
+</div>
+</div></div><div class="info-sec"><div class="lesson-section" id="complexity">
+<div class="theory-section">
+<h2>⚡ Time &amp; Space Complexity Analysis</h2>
+<div class="grid-layout">
+<div class="complexity-box">
+<h3>📊 Time Complexity Summary</h3>
+<table style="width: 100%; border-collapse: collapse; margin: 15px 0;">
+<tr>
+<th>Operation</th>
+<th>Static Array</th>
+<th>Dynamic Array</th>
+</tr>
+<tr>
+<td>Access</td>
+<td>O(1)</td>
+<td>O(1)</td>
+</tr>
+<tr>
+<td>Search</td>
+<td>O(n)</td>
+<td>O(n)</td>
+</tr>
+<tr>
+<td>Insert End</td>
+<td>N/A</td>
+<td>O(1)*</td>
+</tr>
+<tr>
+<td>Insert Middle</td>
+<td>O(n)</td>
+<td>O(n)</td>
+</tr>
+<tr>
+<td>Delete</td>
+<td>O(n)</td>
+<td>O(n)</td>
+</tr>
+</table>
+<p style="font-size: 0.9em; color: #95a5a6;">*Amortized complexity</p>
+</div>
+<div class="complexity-box">
+<h3>💾 Space Complexity</h3>
+<ul>
+<li><strong>Static Array:</strong> O(n) - exactly n elements</li>
+<li><strong>Dynamic Array:</strong> O(n) - typically 1.5n to 2n capacity</li>
+<li><strong>Memory Overhead:</strong> Dynamic arrays have extra metadata</li>
+<li><strong>Cache Performance:</strong> Both excellent due to contiguous memory</li>
+</ul>
+</div>
+</div>
+<div class="example-box">
+<h3>🎯 Amortized Analysis Example</h3>
+<p>Dynamic array growth with doubling strategy:</p>
+<div class="code-block">
+Insertions: 1, 2, 3, 4, 5, 6, 7, 8, 9...
+Capacities: 1, 2, 4, 4, 8, 8, 8, 8, 16...
+Copies:     0, 1, 2, 0, 4, 0, 0, 0, 8...
+
+Total copies for n insertions ≤ 2n
+Therefore: Amortized O(1) per insertion
+                    </div>
+</div>
+</div>
+</div></div><div class="info-sec"><h2>🎬 Video tham khảo</h2><ul class="lesson-links"><li><a href="https://www.youtube.com/watch?v=MTl8djZFWE0" target="_blank" rel="noopener noreferrer">↗ What is Amortized Time Complexity? - Dynamic Array</a></li><li><a href="https://www.youtube.com/watch?v=0XC9lFGGpME" target="_blank" rel="noopener noreferrer">↗ Dynamic Arrays, aka ArrayLists</a></li></ul></div>
+      </div>
+    </aside>
+  </main>
+
+<script>
+
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                packages: {'[+]': ['ams', 'newcommand', 'mathtools', 'bm']},
+                macros: {
+                    O: ['\\mathcal{O}'],
+                    Theta: ['\\Theta'],
+                    Omega: ['\\Omega']
+                }
+            }
+        };
+    
+        function demonstrateTwoPointers() {
+            const sample = [1, 3, 4, 6, 8, 11, 15];
+            const target = 14;
+            let l = 0, r = sample.length - 1, steps = [];
+            while (l < r) {
+                const s = sample[l] + sample[r];
+                steps.push(`L=${l}(${sample[l]}) + R=${r}(${sample[r]}) = ${s}`);
+                if (s === target) { steps.push(`✓ Tìm thấy cặp (${sample[l]}, ${sample[r]}) = ${target} trong O(n)!`); break; }
+                if (s < target) l++; else r--;
+            }
+            const out = document.getElementById('operationLog') || document.getElementById('arrayInfo') || document.querySelector('.info-panel');
+            if (out) out.innerHTML = '<strong>Two Pointers (tổng = 14 trên [1,3,4,6,8,11,15]):</strong><br>' + steps.join('<br>');
+        }
+        function demonstrateSlidingWindow() {
+            const sample = [2, 1, 5, 1, 3, 2], k = 3;
+            let wSum = 0, maxSum = -Infinity, steps = [];
+            for (let i = 0; i < sample.length; i++) {
+                wSum += sample[i];
+                if (i >= k - 1) {
+                    maxSum = Math.max(maxSum, wSum);
+                    steps.push(`Cửa sổ [${i-k+1}..${i}] = [${sample.slice(i-k+1, i+1).join(',')}] → tổng = ${wSum}`);
+                    wSum -= sample[i - (k - 1)];
+                }
+            }
+            steps.push(`✓ Tổng lớn nhất cỡ k=${k}: ${maxSum} (độ phức tạp O(n))`);
+            const out = document.getElementById('operationLog') || document.getElementById('arrayInfo') || document.querySelector('.info-panel');
+            if (out) out.innerHTML = '<strong>Sliding Window (k = 3 trên [2,1,5,1,3,2]):</strong><br>' + steps.join('<br>');
+        }
+
+    
+</script>
+<script>
+
+        // Global array for interactive operations
+        let interactiveArr = [10, 25, 7, 42, 13, 88, 31];
+        let currentStep = 0;
+        let animationSpeed = 1000;
+
+        // Show/hide sections
+        function showSection(sectionId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.lesson-section');
+            sections.forEach(section => section.classList.remove('active'));
+            
+            // Remove active class from all buttons
+            const buttons = document.querySelectorAll('.nav-button');
+            buttons.forEach(button => button.classList.remove('active'));
+            
+            // Show selected section
+            document.getElementById(sectionId).classList.add('active');
+            
+            // Add active class to clicked button
+            event.target.classList.add('active');
+
+            // Initialize interactive array if needed
+            if (sectionId === 'operations') {
+                renderInteractiveArray();
+            }
+        }
+
+        // Render interactive array
+        function renderInteractiveArray() {
+            const container = document.getElementById('interactiveArray');
+            container.innerHTML = '';
+            
+            interactiveArr.forEach((value, index) => {
+                const element = document.createElement('div');
+                element.className = 'array-element';
+                element.innerHTML = `${value}<div class="array-index">${index}</div>`;
+                element.onclick = () => highlightElement(index);
+                container.appendChild(element);
+            });
+        }
+
+        // Add element to end
+        function addElement() {
+            const input = document.getElementById('newElement');
+            const value = parseInt(input.value);
+            
+            if (isNaN(value)) {
+                logOperation('❌ Please enter a valid number');
+                return;
+            }
+            
+            interactiveArr.push(value);
+            renderInteractiveArray();
+            logOperation(`➕ Added ${value} to end. Array size: ${interactiveArr.length}`);
+            input.value = '';
+        }
+
+        // Add element at specific position
+        function addAtPosition() {
+            const valueInput = document.getElementById('newElement');
+            const posInput = document.getElementById('position');
+            const value = parseInt(valueInput.value);
+            const pos = parseInt(posInput.value);
+            
+            if (isNaN(value) || isNaN(pos)) {
+                logOperation('❌ Please enter valid numbers');
+                return;
+            }
+            
+            if (pos < 0 || pos > interactiveArr.length) {
+                logOperation(`❌ Position must be between 0 and ${interactiveArr.length}`);
+                return;
+            }
+            
+            interactiveArr.splice(pos, 0, value);
+            renderInteractiveArray();
+            logOperation(`🔄 Inserted ${value} at position ${pos}. Elements shifted right.`);
+            valueInput.value = '';
+            posInput.value = '';
+        }
+
+        // Remove element
+        function removeElement() {
+            const posInput = document.getElementById('position');
+            const pos = parseInt(posInput.value);
+            
+            if (isNaN(pos) || pos < 0 || pos >= interactiveArr.length) {
+                logOperation(`❌ Invalid position. Must be between 0 and ${interactiveArr.length - 1}`);
+                return;
+            }
+            
+            const removed = interactiveArr.splice(pos, 1)[0];
+            renderInteractiveArray();
+            logOperation(`🗑️ Removed ${removed} from position ${pos}. Elements shifted left.`);
+            posInput.value = '';
+        }
+
+        // Update element
+        function updateElement() {
+            const valueInput = document.getElementById('newElement');
+            const posInput = document.getElementById('position');
+            const value = parseInt(valueInput.value);
+            const pos = parseInt(posInput.value);
+            
+            if (isNaN(value) || isNaN(pos)) {
+                logOperation('❌ Please enter valid numbers');
+                return;
+            }
+            
+            if (pos < 0 || pos >= interactiveArr.length) {
+                logOperation(`❌ Position must be between 0 and ${interactiveArr.length - 1}`);
+                return;
+            }
+            
+            const oldValue = interactiveArr[pos];
+            interactiveArr[pos] = value;
+            renderInteractiveArray();
+            logOperation(`✏️ Updated position ${pos}: ${oldValue} → ${value}`);
+            valueInput.value = '';
+            posInput.value = '';
+        }
+
+        // Search element
+        function searchElement() {
+            const searchInput = document.getElementById('searchValue');
+            const value = parseInt(searchInput.value);
+            
+            if (isNaN(value)) {
+                logOperation('❌ Please enter a valid number to search');
+                return;
+            }
+            
+            let found = false;
+            interactiveArr.forEach((element, index) => {
+                if (element === value) {
+                    highlightElement(index);
+                    logOperation(`🔍 Found ${value} at position ${index}`);
+                    found = true;
+                }
+            });
+            
+            if (!found) {
+                logOperation(`🔍 ${value} not found in array`);
+            }
+            
+            searchInput.value = '';
+        }
+
+        // Access element by index
+        function accessElement() {
+            const posInput = document.getElementById('position');
+            const pos = parseInt(posInput.value);
+            
+            if (isNaN(pos) || pos < 0 || pos >= interactiveArr.length) {
+                logOperation(`❌ Invalid position. Must be between 0 and ${interactiveArr.length - 1}`);
+                return;
+            }
+            
+            highlightElement(pos);
+            logOperation(`📖 arr[${pos}] = ${interactiveArr[pos]}`);
+            posInput.value = '';
+        }
+
+        // Highlight element
+        function highlightElement(index) {
+            const elements = document.querySelectorAll('#interactiveArray .array-element');
+            elements.forEach(el => el.classList.remove('highlight'));
+            elements[index].classList.add('highlight');
+            
+            setTimeout(() => {
+                elements[index].classList.remove('highlight');
+            }, 2000);
+        }
+
+        // Clear array
+        function clearArray() {
+            interactiveArr = [];
+            renderInteractiveArray();
+            logOperation('🧹 Array cleared');
+        }
+
+        // Generate random array
+        function generateRandom() {
+            interactiveArr = [];
+            const size = Math.floor(Math.random() * 8) + 3; // 3-10 elements
+            
+            for (let i = 0; i < size; i++) {
+                interactiveArr.push(Math.floor(Math.random() * 100) + 1);
+            }
+            
+            renderInteractiveArray();
+            logOperation(`🎲 Generated random array with ${size} elements`);
+        }
+
+        // Sort array
+        function sortArray() {
+            interactiveArr.sort((a, b) => a - b);
+            renderInteractiveArray();
+            logOperation('📊 Array sorted in ascending order');
+        }
+
+        // Reverse array
+        function reverseArray() {
+            interactiveArr.reverse();
+            renderInteractiveArray();
+            logOperation('🔄 Array reversed');
+        }
+
+        // Log operation
+        function logOperation(message) {
+            const log = document.getElementById('operationLog');
+            const timestamp = new Date().toLocaleTimeString();
+            log.innerHTML += `<br>[${timestamp}] ${message}`;
+            log.scrollTop = log.scrollHeight;
+        }
+
+        // Algorithm demonstrations
+        function demonstrateBinarySearch() {
+            // First sort the array
+            interactiveArr.sort((a, b) => a - b);
+            renderAlgorithmArray();
+            
+            const target = interactiveArr[Math.floor(Math.random() * interactiveArr.length)];
+            logAlgorithm(`🔍 Binary Search for ${target} in sorted array`);
+            
+            let left = 0;
+            let right = interactiveArr.length - 1;
+            let step = 1;
+            
+            const searchStep = () => {
+                if (left <= right) {
+                    const mid = Math.floor((left + right) / 2);
+                    highlightAlgorithmElements([left, mid, right], ['comparing', 'highlight', 'comparing']);
+                    
+                    logAlgorithm(`Step ${step}: Check middle element arr[${mid}] = ${interactiveArr[mid]}`);
+                    
+                    if (interactiveArr[mid] === target) {
+                        logAlgorithm(`✅ Found ${target} at position ${mid}!`);
+                        return;
+                    } else if (interactiveArr[mid] < target) {
+                        left = mid + 1;
+                        logAlgorithm(`${interactiveArr[mid]} < ${target}, search right half`);
+                    } else {
+                        right = mid - 1;
+                        logAlgorithm(`${interactiveArr[mid]} > ${target}, search left half`);
+                    }
+                    
+                    step++;
+                    setTimeout(searchStep, 1500);
+                }
+            };
+            
+            searchStep();
+        }
+
+        function demonstrateKadane() {
+            // Generate array with positive and negative numbers
+            interactiveArr = [-2, 1, -3, 4, -1, 2, 1, -5, 4];
+            renderAlgorithmArray();
+            
+            logAlgorithm('📊 Kadane\'s Algorithm - Maximum Subarray Sum');
+            
+            let maxSoFar = interactiveArr[0];
+            let maxEndingHere = interactiveArr[0];
+            let start = 0, end = 0, tempStart = 0;
+            
+            highlightAlgorithmElements([0], ['highlight']);
+            logAlgorithm(`Initial: maxSoFar = ${maxSoFar}, maxEndingHere = ${maxEndingHere}`);
+            
+            let i = 1;
+            const kadaneStep = () => {
+                if (i < interactiveArr.length) {
+                    highlightAlgorithmElements([i], ['highlight']);
+                    
+                    if (maxEndingHere < 0) {
+                        maxEndingHere = interactiveArr[i];
+                        tempStart = i;
+                        logAlgorithm(`Step ${i}: Reset subarray, maxEndingHere = ${maxEndingHere}`);
+                    } else {
+                        maxEndingHere += interactiveArr[i];
+                        logAlgorithm(`Step ${i}: Extend subarray, maxEndingHere = ${maxEndingHere}`);
+                    }
+                    
+                    if (maxEndingHere > maxSoFar) {
+                        maxSoFar = maxEndingHere;
+                        start = tempStart;
+                        end = i;
+                        logAlgorithm(`New maximum found: ${maxSoFar} from index ${start} to ${end}`);
+                    }
+                    
+                    i++;
+                    setTimeout(kadaneStep, 1500);
+                } else {
+                    highlightAlgorithmElements(Array.from({length: end - start + 1}, (_, k) => start + k), 
+                                             Array(end - start + 1).fill('highlight'));
+                    logAlgorithm(`✅ Maximum subarray sum: ${maxSoFar} (indices ${start} to ${end})`);
+                }
+            };
+            
+            setTimeout(kadaneStep, 1000);
+        }
+
+        // Helper functions for algorithm visualization
+        function renderAlgorithmArray() {
+            const container = document.getElementById('algorithmArray');
+            container.innerHTML = '';
+            
+            interactiveArr.forEach((value, index) => {
+                const element = document.createElement('div');
+                element.className = 'array-element';
+                element.innerHTML = `${value}<div class="array-index">${index}</div>`;
+                container.appendChild(element);
+            });
+        }
+
+        function highlightAlgorithmElements(indices, classes) {
+            const elements = document.querySelectorAll('#algorithmArray .array-element');
+            elements.forEach(el => {
+                el.classList.remove('highlight', 'comparing');
+            });
+            
+            indices.forEach((index, i) => {
+                if (elements[index]) {
+                    elements[index].classList.add(classes[i] || 'highlight');
+                }
+            });
+        }
+
+        function logAlgorithm(message) {
+            const log = document.getElementById('algorithmLog');
+            const timestamp = new Date().toLocaleTimeString();
+            log.innerHTML += `<br>[${timestamp}] ${message}`;
+            log.scrollTop = log.scrollHeight;
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            renderInteractiveArray();
+        });
+    
+</script>
+  <script src="lab-shell.js"></script>
+</body>
+</html>

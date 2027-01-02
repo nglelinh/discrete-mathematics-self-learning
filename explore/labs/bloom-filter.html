@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bộ lọc Bloom (Bloom Filter) · Khám phá Toán Rời rạc & Cấu trúc Dữ liệu</title>
+  <link rel="stylesheet" href="lab-shell.css">
+  <script data-mj-inline="1">
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body class="explore-lab-2pane" data-theme-key="dm-explore-theme">
+  <header class="topbar">
+    <div class="topbar-left">
+      <a class="btn" href="../../">← Trang chủ</a>
+      <a class="btn" href="../">☰ Khám phá</a>
+      <span class="brand"><span class="brand-dot"></span><span>Bộ lọc Bloom (Bloom Filter)</span></span>
+      <nav class="breadcrumb" aria-label="Vị trí"><span>/</span><span class="crumb-current">Interactive Lab</span></nav>
+    </div>
+    <div class="topbar-right">
+      <button type="button" class="btn" id="lab-theme-toggle">☾ Tối</button>
+    </div>
+  </header>
+
+  <div class="chipbar" role="tablist" aria-label="Các bước thực hành">
+    <span class="chip-label">Các bước</span>
+    <button type="button" class="chip active" role="tab" data-step-target="1"><span class="chip-dot"></span> 1. Trực quan nhanh</button>
+    <button type="button" class="chip" role="tab" data-step-target="2"><span class="chip-dot blue"></span> 2. Phòng thí nghiệm tương tác</button>
+  </div>
+
+  <main class="workspace">
+    <section class="stage-pane" aria-label="Khu vực tương tác">
+      <div class="step-banner">
+        <span class="step-badge" id="lab-step-badge">BƯỚC 1/2</span>
+        <span id="lab-step-summary">Thử nghiệm tương tác trực quan cốt lõi của Bộ lọc Bloom (Bloom Filter).</span>
+      </div>
+      <div class="stage-body">
+        <div class="lab-step-panel is-active" data-lab-step="1" data-step-summary="Thử nghiệm tương tác trực quan cốt lõi của Bộ lọc Bloom (Bloom Filter).">
+<div class="lab-card"><section class="active-explorable" style="max-width:960px;margin:28px auto;padding:22px;background:#161b2e;border:1px solid #2d3748;border-radius:12px;color:#e2e8f0;">
+<h2 style="color:#6cb6ff;margin-top:0;">🎯 Dự đoán → Thử nghiệm: Mảng Bit Bloom Filter (m = 16, k = 3)</h2>
+<p style="margin-bottom:12px;"><strong>Thử thách:</strong> Nếu chèn 3 phần tử vào mảng 16 bit với 3 hàm băm, xác suất dương tính giả lý thuyết là \((1 - e^{-kn/m})^k \approx 8.0\%\). Hãy thử chèn từ khóa và quan sát các bit bật lên!</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px;">
+<input id="bf-svg-input" placeholder="Nhập từ (vd: euler, gauss)" type="text"/>
+<button id="bf-svg-add" type="button">Chèn vào Bloom Filter</button>
+<button id="bf-svg-check" type="button">Kiểm tra tồn tại</button>
+<button id="bf-svg-reset" style="padding:8px 14px;border-radius:6px;border:1px solid #4a5568;background:transparent;color:#cbd5e1;cursor:pointer;" type="button">Đặt lại</button>
+</div>
+<svg id="bf-svg-viz" style="max-height:110px;background:#0b1120;border-radius:8px;" viewbox="0 0 640 90" width="100%"></svg>
+<p id="bf-svg-status" style="margin:10px 0 0;font-family:monospace;color:#f5c542;">Chưa chèn phần tử nào. Tỷ lệ bit = 1: 0/16 (0%).</p>
+
+</section></div>
+        </div>
+        <div class="lab-step-panel" data-lab-step="2" data-step-summary="Thay đổi tham số và quan sát kết quả trực quan cho Bộ lọc Bloom (Bloom Filter).">
+<div class="lab-card"><div class="section">
+<h2>🎮 Interactive Bloom Filter Demo</h2>
+<div class="optimization-panel">
+<h3>⚙️ Tối ưu hóa tham số</h3>
+<div class="slider-container">
+<label>Kích thước bit array (m): <span id="sizeValue">100</span></label><br/>
+<input class="slider" id="sizeSlider" max="200" min="50" type="range" value="100"/>
+</div>
+<div class="slider-container">
+<label>Số hash functions (k): <span id="hashValue">3</span></label><br/>
+<input class="slider" id="hashSlider" max="7" min="1" type="range" value="3"/>
+</div>
+<div class="slider-container">
+<label>Số phần tử dự kiến (n): <span id="elementsValue">20</span></label><br/>
+<input class="slider" id="elementsSlider" max="50" min="5" type="range" value="20"/>
+</div>
+<div class="formula" id="falsePositiveRate"></div>
+</div>
+<div class="bloom-filter-container">
+<div class="controls">
+<input id="inputElement" placeholder="Nhập phần tử..." type="text"/>
+<button onclick="addElement()">Thêm vào Filter</button>
+<button class="test" onclick="testElement()">Kiểm tra có tồn tại?</button>
+<button class="clear" onclick="clearFilter()">Xóa Filter</button>
+</div>
+<div class="bit-array" id="bitArray"></div>
+<div class="hash-functions" id="hashFunctions">
+<h4>🔨 Hash Functions được sử dụng:</h4>
+</div>
+<div id="result"></div>
+</div>
+<div class="stats">
+<div class="stat-card">
+<h4>📊 Số phần tử đã thêm</h4>
+<div id="elementsAdded">0</div>
+</div>
+<div class="stat-card">
+<h4>🎯 Bits được set</h4>
+<div id="bitsSet">0</div>
+</div>
+<div class="stat-card">
+<h4>📈 Load factor</h4>
+<div id="loadFactor">0%</div>
+</div>
+<div class="stat-card">
+<h4>⚠️ False positive rate</h4>
+<div id="currentFPR">0%</div>
+</div>
+</div>
+</div></div>
+        </div>
+      </div>
+      <div class="stage-controls">
+        <button type="button" class="btn" id="lab-prev-btn">← Bước trước</button>
+        <span class="ctrl-hint" id="lab-step-hint">Bước 1 / 2 · Dùng phím ← / → để chuyển bước</span>
+        <button type="button" class="btn btn-primary" id="lab-next-btn">Bước tiếp →</button>
+      </div>
+    </section>
+
+    <aside class="info-pane" aria-label="Giải thích lý thuyết">
+      <div class="lab-info-panel is-active" data-lab-info="1">
+        <span class="level-tag">Bước 1 / 2 · Trực quan</span>
+        <h1 class="info-title">Bộ lọc Bloom (Bloom Filter)</h1>
+        <p class="info-lead">Cấu trúc dữ liệu xác suất siêu gọn dùng $k$ hàm băm và đánh đổi tỷ lệ dương tính giả.</p>
+<div class="info-sec"><h2>Câu chuyện mở đầu: Trình duyệt kiểm tra 1 tỷ URL độc hại chỉ trong vài megabyte RAM bằng cách nào?</h2>
+<p>Lưu toàn bộ danh sách URL cần hàng chục GB. <strong>Bloom Filter</strong> dùng một mảng bit nhỏ cùng $k$ hàm băm: nếu trả lời 'KHÔNG' thì chắc chắn 100% không có; nếu trả lời 'CÓ' thì chỉ có một tỷ lệ dương tính giả rất nhỏ kiểm soát được!</p>
+</div>
+<div class="info-sec">
+<h2>✏️ Ví dụ tính tay: Xác suất dương tính giả với $m = 16$ bit, $k = 3$ hàm băm, $n = 3$ phần tử</h2>
+<p>1. Xác suất 1 bit vẫn bằng 0 sau khi chèn $n$ phần tử: $p_0 \approx e^{-kn/m} = e^{-9/16} \approx 0{,}570$.<br/>2. Xác suất dương tính giả: $p_{\text{FP}} \approx (1 - p_0)^k = (0{,}430)^3 \approx 7{,}95\%$.</p>
+</div>
+<div class="fact-box accent">
+<strong>🗺️ Bản đồ kiến thức:</strong> Nền tảng: <a href="bubble_sort_visualization.html">Bubble Sort</a> → <strong>Trọng tâm: Cấu trúc xác suất Bloom Filter &amp; tỷ lệ dương tính giả</strong> → Mở rộng: <a href="drunken_bishop.html">Drunken Bishop (SSH)</a>
+</div><div class="info-sec"><h2>🎬 Video tham khảo</h2><ul class="lesson-links"><li><a href="https://www.youtube.com/watch?v=bgzUdBVr5tE" target="_blank" rel="noopener noreferrer">↗ What are Bloom Filters? - Hashing</a></li><li><a href="https://www.youtube.com/watch?v=hedNhh-ORS8" target="_blank" rel="noopener noreferrer">↗ Bloom Filter Explained: Definitely No, Maybe Yes</a></li></ul></div>
+      </div>
+      <div class="lab-info-panel" data-lab-info="2">
+        <span class="level-tag">Bước 2 / 2 · Thực hành & Lý thuyết</span>
+        <h1 class="info-title">Bộ lọc Bloom (Bloom Filter)</h1>
+        <p class="info-lead">Cấu trúc dữ liệu xác suất siêu gọn dùng $k$ hàm băm và đánh đổi tỷ lệ dương tính giả.</p>
+<div class="info-sec"><div class="section">
+<h2>📖 Bloom Filter là gì?</h2>
+<p><strong>Bloom Filter</strong> là một probabilistic data structure được sử dụng để kiểm tra xem một phần tử có thuộc về một tập hợp hay không. Đây là một cấu trúc dữ liệu space-efficient nhưng có thể cho false positives (nhưng không bao giờ false negatives).</p>
+<div class="theory-section">
+<h3>🔍 Đặc điểm chính:</h3>
+<ul>
+<li><strong>Space efficient:</strong> Sử dụng ít bộ nhớ hơn set thông thường</li>
+<li><strong>Fast operations:</strong> Insert và lookup đều O(k) với k là số hash functions</li>
+<li><strong>False positives possible:</strong> Có thể nói "có thể có" khi thực tế không có</li>
+<li><strong>No false negatives:</strong> Nếu nói "không có" thì chắc chắn không có</li>
+<li><strong>Cannot delete:</strong> Không thể xóa phần tử đã thêm</li>
+</ul>
+</div>
+</div></div><div class="info-sec"><div class="section">
+<h2>📐 Toán học đằng sau Bloom Filter</h2>
+<div class="theory-section">
+<h3>🧮 Công thức tính toán:</h3>
+<div class="formula">
+<strong>False Positive Rate:</strong><br/>
+                    \( P_{fp} = \left(1 - e^{-kn/m}\right)^k \)
+                </div>
+<div class="formula">
+<strong>Optimal number of hash functions:</strong><br/>
+                    \( k_{opt} = \frac{m}{n} \ln(2) \)
+                </div>
+<div class="formula">
+<strong>Optimal bit array size:</strong><br/>
+                    \( m_{opt} = -\frac{n \ln(P_{fp})}{\ln^2(2)} \)
+                </div>
+<p><strong>Giải thích:</strong></p>
+<ul>
+<li><strong>m:</strong> Kích thước bit array</li>
+<li><strong>n:</strong> Số phần tử được thêm</li>
+<li><strong>k:</strong> Số hash functions</li>
+<li><strong>P<sub>fp</sub>:</strong> False positive rate</li>
+</ul>
+</div>
+</div></div><div class="info-sec"><div class="section">
+<h2>🚀 Ứng dụng thực tế</h2>
+<div class="applications">
+<div class="application-card">
+<h4>🌐 Web Browsers</h4>
+<p>Chrome sử dụng Bloom Filter để kiểm tra URLs có phải là malicious không trước khi gửi request đầy đủ đến Google Safe Browsing.</p>
+</div>
+<div class="application-card">
+<h4>💾 Database Systems</h4>
+<p>Cassandra, BigTable sử dụng để tránh disk lookups không cần thiết - nếu Bloom Filter nói "không có" thì chắc chắn không cần đọc disk.</p>
+</div>
+<div class="application-card">
+<h4>📊 Big Data</h4>
+<p>Apache Spark, Hadoop sử dụng để optimize joins - loại bỏ partitions không có dữ liệu matching.</p>
+</div>
+<div class="application-card">
+<h4>🔍 Search Engines</h4>
+<p>Elasticsearch sử dụng để quickly eliminate documents không chứa search terms.</p>
+</div>
+<div class="application-card">
+<h4>💰 Cryptocurrency</h4>
+<p>Bitcoin sử dụng trong SPV (Simplified Payment Verification) để clients có thể verify transactions mà không cần download toàn bộ blockchain.</p>
+</div>
+<div class="application-card">
+<h4>📱 Mobile Apps</h4>
+<p>WhatsApp sử dụng để kiểm tra contact có sử dụng app không mà không cần upload toàn bộ phone book.</p>
+</div>
+</div>
+</div></div><div class="info-sec"><div class="section">
+<h2>💡 Design Trade-offs</h2>
+<div class="theory-section">
+<h3>✅ Ưu điểm:</h3>
+<ul>
+<li><strong>Memory efficient:</strong> Chỉ cần m bits cho n phần tử</li>
+<li><strong>Fast operations:</strong> O(k) insert và lookup</li>
+<li><strong>Privacy preserving:</strong> Không thể reconstruct original data</li>
+<li><strong>Scalable:</strong> Performance không phụ thuộc vào số phần tử đã thêm</li>
+</ul>
+<h3>❌ Nhược điểm:</h3>
+<ul>
+<li><strong>False positives:</strong> Có thể báo sai "có" khi thực tế "không có"</li>
+<li><strong>Cannot delete:</strong> Không thể xóa phần tử (trừ khi dùng Counting Bloom Filter)</li>
+<li><strong>No enumeration:</strong> Không thể list tất cả phần tử trong filter</li>
+<li><strong>Parameter sensitivity:</strong> Cần tune m, k, n cẩn thận</li>
+</ul>
+</div>
+</div></div><div class="info-sec"><div class="section">
+<h2>🔧 Implementation Tips</h2>
+<div class="theory-section">
+<h3>🎯 Best Practices:</h3>
+<ul>
+<li><strong>Choose k carefully:</strong> Sử dụng k = (m/n) * ln(2) để minimize false positive rate</li>
+<li><strong>Good hash functions:</strong> Sử dụng independent, uniform hash functions (MurmurHash, SHA-1)</li>
+<li><strong>Monitor load factor:</strong> Khi quá nhiều bits được set, false positive rate tăng exponentially</li>
+<li><strong>Consider variants:</strong> Counting Bloom Filter cho deletion, Cuckoo Filter cho better performance</li>
+</ul>
+<h3>⚡ Performance Optimization:</h3>
+<ul>
+<li><strong>Bit-level operations:</strong> Sử dụng bitwise operations thay vì arrays</li>
+<li><strong>Cache-friendly:</strong> Arrange hash functions để minimize cache misses</li>
+<li><strong>Parallel hashing:</strong> Compute multiple hashes simultaneously</li>
+</ul>
+</div>
+</div></div>
+      </div>
+    </aside>
+  </main>
+
+<script>
+
+        class BloomFilter {
+            constructor(size, numHashFunctions) {
+                this.size = size;
+                this.numHashFunctions = numHashFunctions;
+                this.bitArray = new Array(size).fill(0);
+                this.elementsAdded = 0;
+                this.addedElements = new Set(); // For tracking what we actually added
+            }
+
+            // Simple hash functions based on string hashing
+            hash(item, seed) {
+                let hash = seed;
+                for (let i = 0; i < item.length; i++) {
+                    hash = ((hash << 5) + hash + item.charCodeAt(i)) & 0x7fffffff;
+                }
+                return hash % this.size;
+            }
+
+            add(item) {
+                const positions = [];
+                for (let i = 0; i < this.numHashFunctions; i++) {
+                    const position = this.hash(item, i + 1);
+                    positions.push(position);
+                    this.bitArray[position] = 1;
+                }
+                this.elementsAdded++;
+                this.addedElements.add(item);
+                return positions;
+            }
+
+            test(item) {
+                const positions = [];
+                for (let i = 0; i < this.numHashFunctions; i++) {
+                    const position = this.hash(item, i + 1);
+                    positions.push(position);
+                    if (this.bitArray[position] === 0) {
+                        return { result: false, positions, type: 'definite' };
+                    }
+                }
+                // All positions are 1, so it might be in the set
+                const actuallyAdded = this.addedElements.has(item);
+                return { 
+                    result: true, 
+                    positions, 
+                    type: actuallyAdded ? 'true_positive' : 'false_positive' 
+                };
+            }
+
+            getBitsSet() {
+                return this.bitArray.reduce((sum, bit) => sum + bit, 0);
+            }
+
+            getLoadFactor() {
+                return (this.getBitsSet() / this.size * 100).toFixed(1);
+            }
+
+            clear() {
+                this.bitArray.fill(0);
+                this.elementsAdded = 0;
+                this.addedElements.clear();
+            }
+
+            // Calculate theoretical false positive rate
+            getFalsePositiveRate() {
+                const k = this.numHashFunctions;
+                const m = this.size;
+                const n = this.elementsAdded;
+                if (n === 0) return 0;
+                const rate = Math.pow(1 - Math.exp(-k * n / m), k);
+                return (rate * 100).toFixed(3);
+            }
+        }
+
+        let bloomFilter = new BloomFilter(100, 3);
+
+        function initializeBloomFilter() {
+            const size = parseInt(document.getElementById('sizeSlider').value);
+            const numHash = parseInt(document.getElementById('hashSlider').value);
+            bloomFilter = new BloomFilter(size, numHash);
+            updateDisplay();
+            updateHashFunctions();
+            updateOptimalParameters();
+        }
+
+        function updateDisplay() {
+            const bitArrayDiv = document.getElementById('bitArray');
+            bitArrayDiv.innerHTML = '';
+            
+            for (let i = 0; i < bloomFilter.size; i++) {
+                const bit = document.createElement('div');
+                bit.className = `bit ${bloomFilter.bitArray[i] ? 'one' : 'zero'}`;
+                bit.textContent = bloomFilter.bitArray[i];
+                bit.title = `Position ${i}`;
+                bitArrayDiv.appendChild(bit);
+            }
+
+            // Update stats
+            document.getElementById('elementsAdded').textContent = bloomFilter.elementsAdded;
+            document.getElementById('bitsSet').textContent = bloomFilter.getBitsSet();
+            document.getElementById('loadFactor').textContent = bloomFilter.getLoadFactor() + '%';
+            document.getElementById('currentFPR').textContent = bloomFilter.getFalsePositiveRate() + '%';
+        }
+
+        function updateHashFunctions() {
+            const hashDiv = document.getElementById('hashFunctions');
+            let html = '<h4>🔨 Hash Functions được sử dụng:</h4>';
+            for (let i = 1; i <= bloomFilter.numHashFunctions; i++) {
+                html += `<div class="hash-function">hash${i}(x) = ((x << 5) + x + charCodes) % ${bloomFilter.size} với seed=${i}</div>`;
+            }
+            hashDiv.innerHTML = html;
+        }
+
+        function highlightPositions(positions) {
+            // Remove previous highlights
+            document.querySelectorAll('.bit').forEach(bit => bit.classList.remove('highlight'));
+            
+            // Add highlights to new positions
+            positions.forEach(pos => {
+                const bitElements = document.querySelectorAll('.bit');
+                if (bitElements[pos]) {
+                    bitElements[pos].classList.add('highlight');
+                }
+            });
+
+            // Remove highlights after 2 seconds
+            setTimeout(() => {
+                document.querySelectorAll('.bit').forEach(bit => bit.classList.remove('highlight'));
+            }, 2000);
+        }
+
+        function addElement() {
+            const input = document.getElementById('inputElement');
+            const element = input.value.trim();
+            
+            if (!element) {
+                alert('Vui lòng nhập một phần tử!');
+                return;
+            }
+
+            const positions = bloomFilter.add(element);
+            updateDisplay();
+            highlightPositions(positions);
+
+            document.getElementById('result').innerHTML = `
+                <div class="result positive">
+                    ✅ Đã thêm "${element}" vào Bloom Filter<br>
+                    Positions set: ${positions.join(', ')}
+                </div>
+            `;
+
+            input.value = '';
+        }
+
+        function testElement() {
+            const input = document.getElementById('inputElement');
+            const element = input.value.trim();
+            
+            if (!element) {
+                alert('Vui lòng nhập một phần tử để kiểm tra!');
+                return;
+            }
+
+            const testResult = bloomFilter.test(element);
+            highlightPositions(testResult.positions);
+
+            let resultHtml = '';
+            if (!testResult.result) {
+                resultHtml = `
+                    <div class="result negative">
+                        ❌ "${element}" CHẮC CHẮN KHÔNG có trong filter<br>
+                        (Tìm thấy bit 0 tại position ${testResult.positions.find(pos => bloomFilter.bitArray[pos] === 0)})
+                    </div>
+                `;
+            } else {
+                if (testResult.type === 'true_positive') {
+                    resultHtml = `
+                        <div class="result positive">
+                            ✅ "${element}" CÓ TRONG filter (True Positive)<br>
+                            Tất cả positions ${testResult.positions.join(', ')} đều là 1
+                        </div>
+                    `;
+                } else {
+                    resultHtml = `
+                        <div class="result maybe">
+                            ⚠️ "${element}" CÓ THỂ có trong filter (False Positive!)<br>
+                            Tất cả positions ${testResult.positions.join(', ')} đều là 1 nhưng phần tử này chưa được thêm
+                        </div>
+                    `;
+                }
+            }
+
+            document.getElementById('result').innerHTML = resultHtml;
+        }
+
+        function clearFilter() {
+            bloomFilter.clear();
+            updateDisplay();
+            document.getElementById('result').innerHTML = '';
+        }
+
+        function updateOptimalParameters() {
+            const m = parseInt(document.getElementById('sizeSlider').value);
+            const n = parseInt(document.getElementById('elementsSlider').value);
+            const k = parseInt(document.getElementById('hashSlider').value);
+            
+            // Calculate theoretical false positive rate
+            const fpr = Math.pow(1 - Math.exp(-k * n / m), k);
+            const optimalK = (m / n) * Math.log(2);
+            
+            document.getElementById('falsePositiveRate').innerHTML = `
+                <strong>Theoretical False Positive Rate:</strong> ${(fpr * 100).toFixed(3)}%<br>
+                <strong>Optimal k for current m,n:</strong> ${optimalK.toFixed(2)}
+            `;
+        }
+
+        // Event listeners for sliders
+        document.getElementById('sizeSlider').addEventListener('input', function() {
+            document.getElementById('sizeValue').textContent = this.value;
+            initializeBloomFilter();
+        });
+
+        document.getElementById('hashSlider').addEventListener('input', function() {
+            document.getElementById('hashValue').textContent = this.value;
+            initializeBloomFilter();
+        });
+
+        document.getElementById('elementsSlider').addEventListener('input', function() {
+            document.getElementById('elementsValue').textContent = this.value;
+            updateOptimalParameters();
+        });
+
+        // Allow Enter key to add/test elements
+        document.getElementById('inputElement').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                addElement();
+            }
+        });
+
+        // Initialize
+        initializeBloomFilter();
+
+        // Add some sample data for demonstration
+        setTimeout(() => {
+            const samples = ['apple', 'banana', 'cherry', 'date'];
+            samples.forEach(item => {
+                document.getElementById('inputElement').value = item;
+                addElement();
+            });
+            document.getElementById('inputElement').value = '';
+        }, 1000);
+    
+</script>
+<script>
+
+  (function(){
+    var bits = new Array(16).fill(0), inserted = new Set();
+    var svg = document.getElementById("bf-svg-viz"), st = document.getElementById("bf-svg-status");
+    function hashes(s){
+      var h1=0,h2=0,h3=0;
+      for(var i=0;i<s.length;i++){ var c=s.charCodeAt(i); h1=(h1*31+c)%16; h2=(h2*131+c+7)%16; h3=(h3*17+c*3+11)%16; }
+      return [h1,h2,h3];
+    }
+    function render(hi){
+      var html="";
+      for(var i=0;i<16;i++){
+        var x=16+i*38, fill=bits[i]?"#0f766e":"#1e293b", stroke=(hi&&hi.indexOf(i)!==-1)?"#f5c542":"#475569";
+        html += '<rect x="'+x+'" y="18" width="32" height="36" rx="4" fill="'+fill+'" stroke="'+stroke+'" stroke-width="2"/>';
+        html += '<text x="'+(x+16)+'" y="41" text-anchor="middle" fill="#fff" font-size="14" font-family="monospace">'+bits[i]+'</text>';
+        html += '<text x="'+(x+16)+'" y="72" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="monospace">'+i+'</text>';
+      }
+      svg.innerHTML = html;
+    }
+    document.getElementById("bf-svg-add").onclick = function(){
+      var v = (document.getElementById("bf-svg-input").value || "").trim().toLowerCase();
+      if(!v) return;
+      var hs = hashes(v);
+      hs.forEach(function(i){ bits[i]=1; });
+      inserted.add(v);
+      render(hs);
+      var ones = bits.reduce(function(a,b){return a+b;},0);
+      var fp = Math.pow(ones/16, 3)*100;
+      st.textContent = 'Đã chèn "'+v+'" -> bật bit ['+hs.join(", ")+']. Số bit 1: '+ones+'/16. Xác suất dương tính giả ước tính: '+fp.toFixed(1)+'%.';
+    };
+    document.getElementById("bf-svg-check").onclick = function(){
+      var v = (document.getElementById("bf-svg-input").value || "").trim().toLowerCase();
+      if(!v) return;
+      var hs = hashes(v);
+      var allOne = hs.every(function(i){ return bits[i]===1; });
+      render(hs);
+      if(!allOne) st.textContent = '"'+v+'" -> CHẮC CHẮN KHÔNG CÓ (ít nhất 1 bit = 0 tại ['+hs.join(", ")+']).';
+      else if(inserted.has(v)) st.textContent = '"'+v+'" -> CÓ THỂ CÓ (đúng — đã được chèn, bit ['+hs.join(", ")+'] đều = 1).';
+      else st.textContent = '"'+v+'" -> DƯƠNG TÍNH GIẢ! Chưa từng chèn nhưng 3 bit ['+hs.join(", ")+'] đều đã bật!';
+    };
+    document.getElementById("bf-svg-reset").onclick = function(){
+      bits.fill(0); inserted.clear(); render([]);
+      st.textContent = "Đã đặt lại mảng bit.";
+    };
+    render([]);
+  })();
+  
+</script>
+  <script src="lab-shell.js"></script>
+</body>
+</html>

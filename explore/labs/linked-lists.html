@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Danh sách liên kết (Linked Lists) · Khám phá Toán Rời rạc & Cấu trúc Dữ liệu</title>
+  <link rel="stylesheet" href="lab-shell.css">
+  <script data-mj-inline="1">
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body class="explore-lab-2pane" data-theme-key="dm-explore-theme">
+  <header class="topbar">
+    <div class="topbar-left">
+      <a class="btn" href="../../">← Trang chủ</a>
+      <a class="btn" href="../">☰ Khám phá</a>
+      <span class="brand"><span class="brand-dot"></span><span>Danh sách liên kết (Linked Lists)</span></span>
+      <nav class="breadcrumb" aria-label="Vị trí"><span>/</span><span class="crumb-current">Interactive Lab</span></nav>
+    </div>
+    <div class="topbar-right">
+      <button type="button" class="btn" id="lab-theme-toggle">☾ Tối</button>
+    </div>
+  </header>
+
+  <div class="chipbar" role="tablist" aria-label="Các bước thực hành">
+    <span class="chip-label">Các bước</span>
+    <button type="button" class="chip active" role="tab" data-step-target="1"><span class="chip-dot"></span> 1. Phòng thí nghiệm tương tác</button>
+  </div>
+
+  <main class="workspace">
+    <section class="stage-pane" aria-label="Khu vực tương tác">
+      <div class="step-banner">
+        <span class="step-badge" id="lab-step-badge">BƯỚC 1/1</span>
+        <span id="lab-step-summary">Thay đổi tham số và quan sát kết quả trực quan cho Danh sách liên kết (Linked Lists).</span>
+      </div>
+      <div class="stage-body">
+        <div class="lab-step-panel is-active" data-lab-step="1" data-step-summary="Thay đổi tham số và quan sát kết quả trực quan cho Danh sách liên kết (Linked Lists).">
+<div class="lab-card"><div class="lesson-section" id="operations">
+<div class="visualization-area">
+<h3>⚙️ Interactive Linked List Operations</h3>
+<div class="linked-list-container" id="interactiveList">
+<!-- Dynamic content will be inserted here -->
+</div>
+<div class="wk-drag-hint">✋ Tua từng vi-bước đảo ngược danh sách (prev → curr → next) để thấy vì sao không mất con trỏ</div>
+<div id="wk-ll-presets"></div>
+<div id="wk-ll-scrubber"></div>
+<div id="wk-ll-challenge"></div>
+<div class="controls">
+<div class="control-group">
+<label>Add Element:</label>
+<input id="newElement" placeholder="Enter value" type="number"/>
+<button onclick="insertAtHead()">➕ Add to Head</button>
+<button onclick="insertAtTail()">➕ Add to Tail</button>
+</div>
+<div class="control-group">
+<label>Insert at Position:</label>
+<input id="insertValue" placeholder="Value" type="number"/>
+<input id="insertPosition" min="0" placeholder="Position" type="number"/>
+<button onclick="insertAtPosition()">🔄 Insert</button>
+</div>
+<div class="control-group">
+<label>Search/Delete:</label>
+<input id="searchValue" placeholder="Value" type="number"/>
+<button onclick="searchElement()">🔍 Search</button>
+<button onclick="deleteElement()">🗑️ Delete</button>
+</div>
+<div class="control-group">
+<label>List Operations:</label>
+<button class="secondary" onclick="reverseList()">🔄 Reverse</button>
+<button class="secondary" onclick="findMiddle()">🎯 Find Middle</button>
+<button class="secondary" onclick="detectCycle()">🔄 Detect Cycle</button>
+<button onclick="clearList()">🧹 Clear</button>
+</div>
+</div>
+<div class="operation-log" id="operationLog">
+<strong>Operation Log:</strong><br/>
+                    Linked List ready for operations...
+                </div>
+</div>
+</div></div><div class="lab-card"><div class="lesson-section" id="interactive">
+<div class="visualization-area">
+<h3>🎮 Advanced Linked List Algorithms</h3>
+<div class="controls">
+<div class="control-group">
+<label>Classic Algorithms:</label>
+<button onclick="demonstrateFloydCycle()">🐢🐰 Floyd's Cycle Detection</button>
+<button onclick="demonstrateMergeSort()">📊 Merge Sort on List</button>
+<button onclick="demonstrateReverse()">🔄 Reverse Linked List</button>
+<button onclick="demonstratePalindrome()">🎭 Palindrome Check</button>
+</div>
+</div>
+<div class="linked-list-container" id="algorithmList">
+<!-- Algorithm visualization will appear here -->
+</div>
+<div class="operation-log" id="algorithmLog">
+<strong>Algorithm Demonstration:</strong><br/>
+                    Select an algorithm to see it in action...
+                </div>
+</div>
+</div></div>
+        </div>
+      </div>
+      <div class="stage-controls">
+        <button type="button" class="btn" id="lab-prev-btn">← Bước trước</button>
+        <span class="ctrl-hint" id="lab-step-hint">Bước 1 / 1 · Dùng phím ← / → để chuyển bước</span>
+        <button type="button" class="btn btn-primary" id="lab-next-btn">Bước tiếp →</button>
+      </div>
+    </section>
+
+    <aside class="info-pane" aria-label="Giải thích lý thuyết">
+      <div class="lab-info-panel is-active" data-lab-info="1">
+        <span class="level-tag">Bước 1 / 1 · Thực hành & Lý thuyết</span>
+        <h1 class="info-title">Danh sách liên kết (Linked Lists)</h1>
+        <p class="info-lead">Thao tác chèn, xóa và đảo ngược con trỏ trên danh sách liên kết đơn/đôi.</p>
+<div class="info-sec"><h2>Câu chuyện mở đầu: Chèn một toa tàu vào giữa đoàn tàu mà không phải đẩy lùi cả trăm toa phía sau</h2>
+<p>Mảng bắt bạn dịch chuyển $O(n)$ phần tử khi chèn ở đầu/giữa. Danh sách liên kết lưu các nút rải rác trong RAM và nối nhau bằng con trỏ `next` — chỉ cần đổi 2 con trỏ ($O(1)$) là chèn hoặc xóa xong!</p>
+</div>
+<div class="info-sec">
+<h2>✏️ Ví dụ tính tay: Đổi 2 con trỏ để chèn nút $X$ sau nút $A$ trong $A \to B$</h2>
+<p>1. Bước 1: `X.next = A.next` (trỏ $X$ tới $B$ trước để không làm mất phần đuôi).<br/>2. Bước 2: `A.next = X` ⇒ thu được $A \to X \to B$ chỉ với $O(1)$ thao tác!</p>
+</div>
+<div class="fact-box accent">
+<strong>🗺️ Bản đồ kiến thức:</strong> Nền tảng: <a href="arrays_and_dynamic_arrays.html">Mảng &amp; Mảng động</a> → <strong>Trọng tâm: Danh sách liên kết đơn/đôi &amp; kỹ thuật Con trỏ Nhanh–Chậm (Floyd)</strong> → Mở rộng: <a href="stacks_and_queues.html">Ngăn xếp &amp; Hàng đợi</a>
+</div><div class="info-sec"><div class="lesson-section active" id="overview">
+<div class="introduction">
+<h2>🎯 Linked Lists - Dynamic Linear Data Structure</h2>
+<p><strong>Linked Lists</strong> are linear data structures where elements are stored in nodes, each containing data and a pointer/reference to the next node.</p>
+<p>🏆 <strong>Key Characteristics:</strong></p>
+<ul>
+<li><strong>🔗 Dynamic Size:</strong> Can grow/shrink during runtime</li>
+<li><strong>📍 Non-contiguous Memory:</strong> Nodes scattered in memory</li>
+<li><strong>➡️ Sequential Access:</strong> Must traverse from head to reach any element</li>
+<li><strong>🔄 Efficient Insertion/Deletion:</strong> O(1) at known positions</li>
+</ul>
+</div>
+<div class="grid-layout">
+<div class="example-box">
+<h3>✅ Advantages</h3>
+<ul>
+<li><strong>Dynamic Size:</strong> No need to declare size beforehand</li>
+<li><strong>Memory Efficient:</strong> Allocate only what's needed</li>
+<li><strong>Easy Insertion/Deletion:</strong> No shifting elements</li>
+<li><strong>Flexible:</strong> Can implement stacks, queues easily</li>
+</ul>
+</div>
+<div class="example-box">
+<h3>❌ Disadvantages</h3>
+<ul>
+<li><strong>No Random Access:</strong> Must traverse to reach elements</li>
+<li><strong>Extra Memory:</strong> Storing pointers</li>
+<li><strong>Poor Cache Performance:</strong> Non-contiguous memory</li>
+<li><strong>Not Thread-safe:</strong> Requires synchronization</li>
+</ul>
+</div>
+</div>
+<div class="visualization-area">
+<h3>🔗 Basic Linked List Structure</h3>
+<div class="linked-list-container">
+<div class="node">
+<div class="head-pointer">HEAD</div>
+<div class="data-part">10</div>
+<div class="pointer-part">→</div>
+</div>
+<div class="arrow">→</div>
+<div class="node">
+<div class="data-part">25</div>
+<div class="pointer-part">→</div>
+</div>
+<div class="arrow">→</div>
+<div class="node">
+<div class="data-part">7</div>
+<div class="pointer-part">→</div>
+</div>
+<div class="arrow">→</div>
+<div class="node">
+<div class="data-part">42</div>
+<div class="pointer-part">→</div>
+</div>
+<div class="arrow">→</div>
+<div class="null-pointer">NULL</div>
+</div>
+<p style="text-align: center; color: #95a5a6;">
+                    Each node contains: [Data | Next Pointer] → Next Node<br/>
+                    Memory addresses: scattered, connected via pointers
+                </p>
+</div>
+<div class="code-block">
+// Basic Node Structure in C++
+struct ListNode {
+    int data;
+    ListNode* next;
+    
+    ListNode(int val) : data(val), next(nullptr) {}
+};
+
+// Creating a linked list
+ListNode* head = new ListNode(10);
+head-&gt;next = new ListNode(25);
+head-&gt;next-&gt;next = new ListNode(7);
+            </div>
+</div></div><div class="info-sec"><div class="lesson-section" id="singly">
+<div class="theory-section">
+<h2>➡️ Singly Linked Lists</h2>
+<p><strong>Singly Linked Lists</strong> have nodes with data and one pointer to the next node. Traversal is unidirectional.</p>
+<div class="example-box">
+<h3>🏗️ Node Structure</h3>
+<div class="code-block">
+class Node {
+public:
+    int data;        // Data stored in node
+    Node* next;      // Pointer to next node
+    
+    Node(int value) {
+        data = value;
+        next = nullptr;
+    }
+};
+
+class SinglyLinkedList {
+private:
+    Node* head;      // Pointer to first node
+    int size;        // Track list size
+    
+public:
+    SinglyLinkedList() : head(nullptr), size(0) {}
+    // Methods...
+};
+                    </div>
+</div>
+<h3>⚙️ Core Operations</h3>
+<div class="grid-layout">
+<div class="complexity-box">
+<h4>➕ Insert at Beginning</h4>
+<p><strong>Time:</strong> $\O(1)$ - Constant</p>
+<div class="code-block">
+void insertAtHead(int value) {
+    Node* newNode = new Node(value);
+    newNode-&gt;next = head;
+    head = newNode;
+    size++;
+}
+                        </div>
+</div>
+<div class="complexity-box">
+<h4>➕ Insert at End</h4>
+<p><strong>Time:</strong> $\O(n)$ - Linear</p>
+<div class="code-block">
+void insertAtTail(int value) {
+    Node* newNode = new Node(value);
+    if (!head) {
+        head = newNode;
+        return;
+    }
+    Node* curr = head;
+    while (curr-&gt;next) {
+        curr = curr-&gt;next;
+    }
+    curr-&gt;next = newNode;
+    size++;
+}
+                        </div>
+</div>
+<div class="complexity-box">
+<h4>🔍 Search</h4>
+<p><strong>Time:</strong> $\O(n)$ - Linear</p>
+<div class="code-block">
+bool search(int value) {
+    Node* curr = head;
+    while (curr) {
+        if (curr-&gt;data == value) {
+            return true;
+        }
+        curr = curr-&gt;next;
+    }
+    return false;
+}
+                        </div>
+</div>
+<div class="complexity-box">
+<h4>🗑️ Delete</h4>
+<p><strong>Time:</strong> $\O(n)$ - Linear</p>
+<div class="code-block">
+bool deleteNode(int value) {
+    if (!head) return false;
+    
+    if (head-&gt;data == value) {
+        Node* temp = head;
+        head = head-&gt;next;
+        delete temp;
+        size--;
+        return true;
+    }
+    
+    Node* curr = head;
+    while (curr-&gt;next &amp;&amp; curr-&gt;next-&gt;data != value) {
+        curr = curr-&gt;next;
+    }
+    
+    if (curr-&gt;next) {
+        Node* temp = curr-&gt;next;
+        curr-&gt;next = curr-&gt;next-&gt;next;
+        delete temp;
+        size--;
+        return true;
+    }
+    return false;
+}
+                        </div>
+</div>
+</div>
+</div>
+</div></div><div class="info-sec"><div class="lesson-section" id="doubly">
+<div class="theory-section">
+<h2>↔️ Doubly Linked Lists</h2>
+<p><strong>Doubly Linked Lists</strong> have nodes with data and two pointers: next and previous. Allows bidirectional traversal.</p>
+<div class="visualization-area">
+<h3>↔️ Doubly Linked List Structure</h3>
+<div class="linked-list-container">
+<div class="null-pointer">NULL</div>
+<div class="arrow">←</div>
+<div class="node" style="width: 100px;">
+<div class="head-pointer">HEAD</div>
+<div class="pointer-part">←</div>
+<div class="data-part">10</div>
+<div class="pointer-part">→</div>
+</div>
+<div class="arrow">→</div>
+<div class="node" style="width: 100px;">
+<div class="pointer-part">←</div>
+<div class="data-part">25</div>
+<div class="pointer-part">→</div>
+</div>
+<div class="arrow">→</div>
+<div class="node" style="width: 100px;">
+<div class="pointer-part">←</div>
+<div class="data-part">7</div>
+<div class="pointer-part">→</div>
+</div>
+<div class="arrow">→</div>
+<div class="null-pointer">NULL</div>
+</div>
+</div>
+<div class="example-box">
+<h3>🏗️ Doubly Linked Node</h3>
+<div class="code-block">
+class DoublyNode {
+public:
+    int data;
+    DoublyNode* next;
+    DoublyNode* prev;
+    
+    DoublyNode(int value) {
+        data = value;
+        next = nullptr;
+        prev = nullptr;
+    }
+};
+
+class DoublyLinkedList {
+private:
+    DoublyNode* head;
+    DoublyNode* tail;   // Extra tail pointer for efficiency
+    int size;
+    
+public:
+    DoublyLinkedList() : head(nullptr), tail(nullptr), size(0) {}
+};
+                    </div>
+</div>
+<div class="grid-layout">
+<div class="complexity-box">
+<h4>✅ Advantages of Doubly Linked</h4>
+<ul>
+<li><strong>Bidirectional Traversal:</strong> Can move forward/backward</li>
+<li><strong>Efficient Deletion:</strong> Given node, can delete in O(1)</li>
+<li><strong>Insert Before:</strong> Easy insertion before a node</li>
+<li><strong>Tail Operations:</strong> O(1) operations at end</li>
+</ul>
+</div>
+<div class="complexity-box">
+<h4>❌ Disadvantages</h4>
+<ul>
+<li><strong>Extra Memory:</strong> Additional prev pointer per node</li>
+<li><strong>More Complex:</strong> More pointers to maintain</li>
+<li><strong>Slower Insertion:</strong> Must update two pointers</li>
+<li><strong>Cache Performance:</strong> Larger nodes</li>
+</ul>
+</div>
+</div>
+</div>
+</div></div><div class="info-sec"><div class="lesson-section" id="complexity">
+<div class="theory-section">
+<h2>⚡ Complexity Analysis</h2>
+<div class="comparison-table">
+<table>
+<tr>
+<th>Operation</th>
+<th>Array</th>
+<th>Singly Linked List</th>
+<th>Doubly Linked List</th>
+</tr>
+<tr>
+<td>Access by Index</td>
+<td>O(1)</td>
+<td>O(n)</td>
+<td>O(n)</td>
+</tr>
+<tr>
+<td>Search</td>
+<td>O(n)</td>
+<td>O(n)</td>
+<td>O(n)</td>
+</tr>
+<tr>
+<td>Insert at Beginning</td>
+<td>O(n)</td>
+<td>O(1)</td>
+<td>O(1)</td>
+</tr>
+<tr>
+<td>Insert at End</td>
+<td>O(1)*</td>
+<td>O(n) or O(1)**</td>
+<td>O(1)</td>
+</tr>
+<tr>
+<td>Insert at Middle</td>
+<td>O(n)</td>
+<td>O(n)</td>
+<td>O(n)</td>
+</tr>
+<tr>
+<td>Delete at Beginning</td>
+<td>O(n)</td>
+<td>O(1)</td>
+<td>O(1)</td>
+</tr>
+<tr>
+<td>Delete by Value</td>
+<td>O(n)</td>
+<td>O(n)</td>
+<td>O(n)</td>
+</tr>
+<tr>
+<td>Space Complexity</td>
+<td>O(n)</td>
+<td>O(n)</td>
+<td>O(n)</td>
+</tr>
+</table>
+</div>
+<p style="font-size: 0.9em; color: #95a5a6;">
+                    *Dynamic arrays with amortized analysis<br/>
+                    **O(1) if tail pointer is maintained
+                </p>
+<div class="grid-layout">
+<div class="example-box">
+<h3>💾 Memory Analysis</h3>
+<h4>Memory per Node:</h4>
+<ul>
+<li><strong>Array Element:</strong> 4 bytes (int)</li>
+<li><strong>Singly Linked Node:</strong> 4 + 8 = 12 bytes</li>
+<li><strong>Doubly Linked Node:</strong> 4 + 8 + 8 = 20 bytes</li>
+</ul>
+<p><strong>Memory Overhead:</strong> Linked lists use 2-5x more memory than arrays for the same data.</p>
+</div>
+<div class="example-box">
+<h3>🚀 Cache Performance</h3>
+<ul>
+<li><strong>Arrays:</strong> Excellent locality, prefetching works well</li>
+<li><strong>Linked Lists:</strong> Poor locality, random memory access</li>
+<li><strong>Impact:</strong> Arrays can be 10-100x faster for traversal</li>
+<li><strong>When to use LL:</strong> Frequent insertions/deletions</li>
+</ul>
+</div>
+</div>
+</div>
+</div></div><div class="info-sec"><h2>🎬 Video tham khảo</h2><ul class="lesson-links"><li><a href="https://www.youtube.com/watch?v=zQI3FyWm144" target="_blank" rel="noopener noreferrer">↗ Singly-Linked Lists - CS50 Shorts</a></li></ul></div>
+      </div>
+    </aside>
+  </main>
+
+<script>
+
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                packages: {'[+]': ['ams', 'newcommand', 'mathtools', 'bm']},
+                macros: {
+                    O: ['\\mathcal{O}'],
+                    Theta: ['\\Theta'],
+                    Omega: ['\\Omega']
+                }
+            }
+        };
+    
+        function _llLog(title, lines) {
+            const box = document.getElementById('operationLog') || document.querySelector('.info-panel') || document.querySelector('.results-panel');
+            if (box) box.innerHTML = `<strong>${title}</strong><br>${lines.join('<br>')}`;
+        }
+        function detectCycle() {
+            _llLog('Floyd Tortoise & Hare (Phát hiện chu trình O(n), bộ nhớ O(1)):', [
+                '1. Con trỏ chậm (slow) đi 1 bước, con trỏ nhanh (fast) đi 2 bước.',
+                '2. Nếu fast chạm null → Danh sách KHÔNG có chu trình.',
+                '3. Nếu slow === fast → Có chu trình! Đặt lại 1 con trỏ về head, cùng đi 1 bước để tìm điểm vào chu trình.'
+            ]);
+        }
+        function demonstrateMergeSort() {
+            _llLog('Merge Sort trên Linked List (O(n log n), không cần mảng phụ):', [
+                '1. Tách đôi danh sách bằng slow/fast pointer: [4→2→1→3] ⇒ [4→2] và [1→3].',
+                '2. Sắp xếp đệ quy từng nửa: [2→4] và [1→3].',
+                '3. Trộn tuyến tính bằng đổi con trỏ next: [1→2→3→4].'
+            ]);
+        }
+        function demonstratePalindrome() {
+            _llLog('Kiểm tra Palindrome trên Linked List (O(n) thời gian, O(1) bộ nhớ):', [
+                '1. Tìm điểm giữa bằng slow/fast pointer trên [1→2→3→2→1].',
+                '2. Đảo ngược nửa sau tại chỗ: [1→2] và [1→2].',
+                '3. So sánh từng cặp nút → Khớp hoàn toàn: ĐÂY LÀ PALINDROME!'
+            ]);
+        }
+
+    
+</script>
+<script>
+
+        // Linked List Node class
+        class ListNode {
+            constructor(data) {
+                this.data = data;
+                this.next = null;
+            }
+        }
+
+        // Linked List class
+        class LinkedList {
+            constructor() {
+                this.head = null;
+                this.size = 0;
+            }
+
+            insertAtHead(data) {
+                const newNode = new ListNode(data);
+                newNode.next = this.head;
+                this.head = newNode;
+                this.size++;
+            }
+
+            insertAtTail(data) {
+                const newNode = new ListNode(data);
+                if (!this.head) {
+                    this.head = newNode;
+                } else {
+                    let current = this.head;
+                    while (current.next) {
+                        current = current.next;
+                    }
+                    current.next = newNode;
+                }
+                this.size++;
+            }
+
+            insertAtPosition(data, position) {
+                if (position < 0 || position > this.size) {
+                    return false;
+                }
+                
+                if (position === 0) {
+                    this.insertAtHead(data);
+                    return true;
+                }
+
+                const newNode = new ListNode(data);
+                let current = this.head;
+                
+                for (let i = 0; i < position - 1; i++) {
+                    current = current.next;
+                }
+                
+                newNode.next = current.next;
+                current.next = newNode;
+                this.size++;
+                return true;
+            }
+
+            search(data) {
+                let current = this.head;
+                let position = 0;
+                
+                while (current) {
+                    if (current.data === data) {
+                        return position;
+                    }
+                    current = current.next;
+                    position++;
+                }
+                return -1;
+            }
+
+            delete(data) {
+                if (!this.head) return false;
+
+                if (this.head.data === data) {
+                    this.head = this.head.next;
+                    this.size--;
+                    return true;
+                }
+
+                let current = this.head;
+                while (current.next && current.next.data !== data) {
+                    current = current.next;
+                }
+
+                if (current.next) {
+                    current.next = current.next.next;
+                    this.size--;
+                    return true;
+                }
+                return false;
+            }
+
+            reverse() {
+                let prev = null;
+                let current = this.head;
+                let next = null;
+
+                while (current) {
+                    next = current.next;
+                    current.next = prev;
+                    prev = current;
+                    current = next;
+                }
+                this.head = prev;
+            }
+
+            toArray() {
+                const result = [];
+                let current = this.head;
+                while (current) {
+                    result.push(current.data);
+                    current = current.next;
+                }
+                return result;
+            }
+
+            clear() {
+                this.head = null;
+                this.size = 0;
+            }
+        }
+
+        // Global linked list instance
+        let linkedList = new LinkedList();
+
+        // Initialize with some data
+        [10, 25, 7, 42, 13].forEach(val => linkedList.insertAtTail(val));
+
+        // Show/hide sections
+        function showSection(sectionId) {
+            const sections = document.querySelectorAll('.lesson-section');
+            sections.forEach(section => section.classList.remove('active'));
+            
+            const buttons = document.querySelectorAll('.nav-button');
+            buttons.forEach(button => button.classList.remove('active'));
+            
+            document.getElementById(sectionId).classList.add('active');
+            event.target.classList.add('active');
+
+            if (sectionId === 'operations') {
+                renderLinkedList();
+            }
+        }
+
+        // Render linked list visualization
+        function renderLinkedList() {
+            const container = document.getElementById('interactiveList');
+            container.innerHTML = '';
+            
+            if (!linkedList.head) {
+                container.innerHTML = '<div class="null-pointer">Empty List</div>';
+                return;
+            }
+
+            let current = linkedList.head;
+            let isFirst = true;
+            
+            while (current) {
+                if (!isFirst) {
+                    const arrow = document.createElement('div');
+                    arrow.className = 'arrow';
+                    arrow.textContent = '→';
+                    container.appendChild(arrow);
+                }
+                
+                const node = document.createElement('div');
+                node.className = 'node';
+                if (isFirst) {
+                    const headPointer = document.createElement('div');
+                    headPointer.className = 'head-pointer';
+                    headPointer.textContent = 'HEAD';
+                    node.appendChild(headPointer);
+                }
+                
+                const dataPart = document.createElement('div');
+                dataPart.className = 'data-part';
+                dataPart.textContent = current.data;
+                node.appendChild(dataPart);
+                
+                const pointerPart = document.createElement('div');
+                pointerPart.className = 'pointer-part';
+                pointerPart.textContent = '→';
+                node.appendChild(pointerPart);
+                
+                node.onclick = () => highlightNode(current.data);
+                container.appendChild(node);
+                
+                current = current.next;
+                isFirst = false;
+            }
+            
+            const arrow = document.createElement('div');
+            arrow.className = 'arrow';
+            arrow.textContent = '→';
+            container.appendChild(arrow);
+            
+            const nullNode = document.createElement('div');
+            nullNode.className = 'null-pointer';
+            nullNode.textContent = 'NULL';
+            container.appendChild(nullNode);
+        }
+
+        // Highlight node
+        function highlightNode(data) {
+            const nodes = document.querySelectorAll('#interactiveList .node');
+            nodes.forEach(node => node.classList.remove('highlight'));
+            
+            let current = linkedList.head;
+            let index = 0;
+            
+            while (current) {
+                if (current.data === data) {
+                    nodes[index].classList.add('highlight');
+                    setTimeout(() => {
+                        nodes[index].classList.remove('highlight');
+                    }, 2000);
+                    break;
+                }
+                current = current.next;
+                index++;
+            }
+        }
+
+        // Insert at head
+        function insertAtHead() {
+            const input = document.getElementById('newElement');
+            const value = parseInt(input.value);
+            
+            if (isNaN(value)) {
+                logOperation('❌ Please enter a valid number');
+                return;
+            }
+            
+            linkedList.insertAtHead(value);
+            renderLinkedList();
+            logOperation(`➕ Inserted ${value} at head. List size: ${linkedList.size}`);
+            input.value = '';
+        }
+
+        // Insert at tail
+        function insertAtTail() {
+            const input = document.getElementById('newElement');
+            const value = parseInt(input.value);
+            
+            if (isNaN(value)) {
+                logOperation('❌ Please enter a valid number');
+                return;
+            }
+            
+            linkedList.insertAtTail(value);
+            renderLinkedList();
+            logOperation(`➕ Inserted ${value} at tail. List size: ${linkedList.size}`);
+            input.value = '';
+        }
+
+        // Insert at position
+        function insertAtPosition() {
+            const valueInput = document.getElementById('insertValue');
+            const posInput = document.getElementById('insertPosition');
+            const value = parseInt(valueInput.value);
+            const position = parseInt(posInput.value);
+            
+            if (isNaN(value) || isNaN(position)) {
+                logOperation('❌ Please enter valid numbers');
+                return;
+            }
+            
+            if (linkedList.insertAtPosition(value, position)) {
+                renderLinkedList();
+                logOperation(`🔄 Inserted ${value} at position ${position}`);
+            } else {
+                logOperation(`❌ Invalid position. Must be between 0 and ${linkedList.size}`);
+            }
+            
+            valueInput.value = '';
+            posInput.value = '';
+        }
+
+        // Search element
+        function searchElement() {
+            const input = document.getElementById('searchValue');
+            const value = parseInt(input.value);
+            
+            if (isNaN(value)) {
+                logOperation('❌ Please enter a valid number');
+                return;
+            }
+            
+            const position = linkedList.search(value);
+            if (position !== -1) {
+                highlightNode(value);
+                logOperation(`🔍 Found ${value} at position ${position}`);
+            } else {
+                logOperation(`🔍 ${value} not found in the list`);
+            }
+            
+            input.value = '';
+        }
+
+        // Delete element
+        function deleteElement() {
+            const input = document.getElementById('searchValue');
+            const value = parseInt(input.value);
+            
+            if (isNaN(value)) {
+                logOperation('❌ Please enter a valid number');
+                return;
+            }
+            
+            if (linkedList.delete(value)) {
+                renderLinkedList();
+                logOperation(`🗑️ Deleted ${value} from the list. Size: ${linkedList.size}`);
+            } else {
+                logOperation(`❌ ${value} not found in the list`);
+            }
+            
+            input.value = '';
+        }
+
+        // Reverse list
+        function reverseList() {
+            linkedList.reverse();
+            renderLinkedList();
+            logOperation('🔄 Linked list reversed');
+        }
+
+        // Find middle element
+        function findMiddle() {
+            if (!linkedList.head) {
+                logOperation('❌ List is empty');
+                return;
+            }
+            
+            let slow = linkedList.head;
+            let fast = linkedList.head;
+            
+            while (fast && fast.next) {
+                slow = slow.next;
+                fast = fast.next.next;
+            }
+            
+            highlightNode(slow.data);
+            logOperation(`🎯 Middle element: ${slow.data}`);
+        }
+
+        // Clear list
+        function clearList() {
+            linkedList.clear();
+            renderLinkedList();
+            logOperation('🧹 Linked list cleared');
+        }
+
+        // Log operation
+        function logOperation(message) {
+            const log = document.getElementById('operationLog');
+            const timestamp = new Date().toLocaleTimeString();
+            log.innerHTML += `<br>[${timestamp}] ${message}`;
+            log.scrollTop = log.scrollHeight;
+        }
+
+        // Advanced algorithm demonstrations
+        function demonstrateFloydCycle() {
+            logAlgorithm('🐢🐰 Floyd\'s Cycle Detection Algorithm (Tortoise and Hare)');
+            logAlgorithm('Creating a cycle for demonstration...');
+            
+            // For demo, we'll simulate without actually creating a cycle
+            setTimeout(() => {
+                logAlgorithm('Slow pointer moves 1 step, Fast pointer moves 2 steps');
+                logAlgorithm('If there\'s a cycle, they will eventually meet');
+                logAlgorithm('✅ No cycle detected in current list');
+            }, 1000);
+        }
+
+        function demonstrateReverse() {
+            logAlgorithm('🔄 Reversing Linked List Algorithm');
+            const originalArray = linkedList.toArray();
+            logAlgorithm(`Original: [${originalArray.join(' → ')}]`);
+            
+            setTimeout(() => {
+                linkedList.reverse();
+                renderLinkedList();
+                const reversedArray = linkedList.toArray();
+                logAlgorithm(`Reversed: [${reversedArray.join(' → ')}]`);
+                logAlgorithm('✅ Algorithm: Use 3 pointers (prev, current, next)');
+            }, 1000);
+        }
+
+        function logAlgorithm(message) {
+            const log = document.getElementById('algorithmLog');
+            const timestamp = new Date().toLocaleTimeString();
+            log.innerHTML += `<br>[${timestamp}] ${message}`;
+            log.scrollTop = log.scrollHeight;
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            renderLinkedList();
+        });
+    
+</script>
+  <script src="lab-shell.js"></script>
+</body>
+</html>
