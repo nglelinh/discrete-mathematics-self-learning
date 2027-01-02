@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trực quan Thuật toán Sắp xếp nổi bọt · Khám phá Toán Rời rạc & Cấu trúc Dữ liệu</title>
+  <link rel="stylesheet" href="lab-shell.css">
+  <script data-mj-inline="1">
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body class="explore-lab-2pane" data-theme-key="dm-explore-theme">
+  <header class="topbar">
+    <div class="topbar-left">
+      <a class="btn" href="../../">← Trang chủ</a>
+      <a class="btn" href="../">☰ Khám phá</a>
+      <span class="brand"><span class="brand-dot"></span><span>Trực quan Thuật toán Sắp xếp nổi bọt</span></span>
+      <nav class="breadcrumb" aria-label="Vị trí"><span>/</span><span class="crumb-current">Interactive Lab</span></nav>
+    </div>
+    <div class="topbar-right">
+      <button type="button" class="btn" id="lab-theme-toggle">☾ Tối</button>
+    </div>
+  </header>
+
+  <div class="chipbar" role="tablist" aria-label="Các bước thực hành">
+    <span class="chip-label">Các bước</span>
+    <button type="button" class="chip active" role="tab" data-step-target="1"><span class="chip-dot"></span> 1. Phòng thí nghiệm tương tác</button>
+  </div>
+
+  <main class="workspace">
+    <section class="stage-pane" aria-label="Khu vực tương tác">
+      <div class="step-banner">
+        <span class="step-badge" id="lab-step-badge">BƯỚC 1/1</span>
+        <span id="lab-step-summary">Thay đổi tham số và quan sát kết quả trực quan cho Trực quan Thuật toán Sắp xếp nổi bọt.</span>
+      </div>
+      <div class="stage-body">
+        <div class="lab-step-panel is-active" data-lab-step="1" data-step-summary="Thay đổi tham số và quan sát kết quả trực quan cho Trực quan Thuật toán Sắp xếp nổi bọt.">
+<div class="lab-card"><div class="lesson-section" id="visualization">
+<div class="visualization-area">
+<h3>📊 Interactive Bubble Sort Visualization</h3>
+<div class="pass-indicator" id="passIndicator">
+                    Ready to sort! Click 'Start Sorting' to begin
+                </div>
+<div class="array-container" id="sortingArray">
+<!-- Bars will be generated here -->
+</div>
+<div id="wk-bs-presets"></div>
+<div id="wk-bs-scrubber"></div>
+<div id="wk-bs-challenge"></div>
+<div class="algorithm-stats" id="algorithmStats">
+<div class="stat-item">
+<div class="stat-value" id="comparisons">0</div>
+<div class="stat-label">Comparisons</div>
+</div>
+<div class="stat-item">
+<div class="stat-value" id="swaps">0</div>
+<div class="stat-label">Swaps</div>
+</div>
+<div class="stat-item">
+<div class="stat-value" id="currentPass">0</div>
+<div class="stat-label">Current Pass</div>
+</div>
+<div class="stat-item">
+<div class="stat-value" id="arrayAccesses">0</div>
+<div class="stat-label">Array Accesses</div>
+</div>
+</div>
+<div class="controls">
+<div class="control-group">
+<label>Array Size: <span id="arraySizeValue">10</span></label>
+<input id="arraySize" max="20" min="5" onchange="updateArraySize()" type="range" value="10"/>
+<button onclick="generateRandomArray()">🎲 Random Array</button>
+<button onclick="generateSortedArray()">📊 Sorted Array</button>
+<button onclick="generateReversedArray()">🔄 Reversed Array</button>
+</div>
+<div class="control-group">
+<label>Speed Control: <span id="speedValue">Medium</span></label>
+<input id="animationSpeed" max="5" min="1" onchange="updateSpeed()" type="range" value="3"/>
+<button id="sortButton" onclick="startSorting()">▶️ Start Sorting</button>
+<button disabled="" id="pauseButton" onclick="pauseSorting()">⏸️ Pause</button>
+<button id="resetButton" onclick="resetArray()">🔄 Reset</button>
+</div>
+<div class="control-group">
+<label>Manual Control:</label>
+<button disabled="" id="stepButton" onclick="stepForward()">⏭️ Next Step</button>
+<button disabled="" id="finishButton" onclick="finishSorting()">⏩ Finish</button>
+</div>
+</div>
+<div class="algorithm-log" id="algorithmLog">
+<strong>Algorithm Log:</strong><br/>
+                    Ready to start bubble sort visualization...
+                </div>
+</div>
+</div></div>
+        </div>
+      </div>
+      <div class="stage-controls">
+        <button type="button" class="btn" id="lab-prev-btn">← Bước trước</button>
+        <span class="ctrl-hint" id="lab-step-hint">Bước 1 / 1 · Dùng phím ← / → để chuyển bước</span>
+        <button type="button" class="btn btn-primary" id="lab-next-btn">Bước tiếp →</button>
+      </div>
+    </section>
+
+    <aside class="info-pane" aria-label="Giải thích lý thuyết">
+      <div class="lab-info-panel is-active" data-lab-info="1">
+        <span class="level-tag">Bước 1 / 1 · Thực hành & Lý thuyết</span>
+        <h1 class="info-title">Trực quan Thuật toán Sắp xếp nổi bọt</h1>
+        <p class="info-lead">Theo dõi từng phép so sánh, hoán đổi và đếm số nghịch thế trên mảng dữ liệu.</p>
+<div class="info-sec"><h2>Câu chuyện mở đầu: Bọt khí nổi lên mặt nước — bài học đầu tiên về độ phức tạp $O(n^2)$</h2>
+<p>Bubble Sort so sánh từng cặp phần tử kề nhau và hoán đổi nếu sai thứ tự; sau mỗi lượt duyệt, phần tử lớn nhất 'nổi' về đúng cuối mảng. Dù chậm ($O(n^2)$) với dữ liệu lớn, nó giúp hiểu rõ số phép so sánh, tính ổn định (stability) và điều kiện dừng sớm $O(n)$.</p>
+</div>
+<div class="info-sec">
+<h2>✏️ Ví dụ tính tay: Số cặp so sánh tối đa với mảng $n = 10$ phần tử</h2>
+<p>1. Tổng số phép so sánh trường hợp xấu nhất (mảng ngược): $\frac{n(n-1)}{2} = \frac{10 \times 9}{2} = 45$.<br/>2. Nếu mảng đã có thứ tự sẵn và bật cờ `swapped`, thuật toán dừng ngay sau lượt đầu ($9$ phép so sánh = $O(n)$).</p>
+</div>
+<div class="fact-box accent">
+<strong>🗺️ Bản đồ kiến thức:</strong> Nền tảng: <a href="stacks_and_queues.html">Stack &amp; Queue</a> → <strong>Trọng tâm: Bubble Sort, tính ổn định &amp; phân tích $O(n^2)$</strong> → Mở rộng: <a href="bloom_filter.html">Bloom Filter</a>
+</div><div class="info-sec"><div class="lesson-section active" id="overview">
+<!-- Historical Section -->
+<div>
+<h2 style="color: #FFD700; text-align: center; margin-bottom: 25px;">📚 Lịch Sử Bubble Sort</h2>
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px;">
+<div style="background: rgba(255, 255, 255, 0.1); padding: 20px; border-radius: 10px;">
+<h4 style="color: #00d4ff; margin-bottom: 15px;">📊 Nguồn gốc (1950s)</h4>
+<p><strong>Thuật toán cổ điển:</strong> Bubble Sort là một trong những thuật toán sắp xếp đầu tiên được nghiên cứu trong khoa học máy tính. Tên gọi xuất phát từ cách các phần tử "nổi lên" như bong bóng nước.</p>
+</div>
+<div style="background: rgba(255, 255, 255, 0.1); padding: 20px; border-radius: 10px;">
+<h4 style="color: #ff6b6b; margin-bottom: 15px;">🎓 Giá trị giáo dục</h4>
+<p><strong>Công cụ học tập:</strong> Mặc dù không hiệu quả cho dữ liệu lớn, Bubble Sort vẫn được sử dụng rộng rãi trong giáo dục vì tính đơn giản và dễ hiểu.</p>
+</div>
+</div>
+<div style="background: rgba(255, 215, 0, 0.1); padding: 20px; border-radius: 10px; margin: 20px 0;">
+<h4 style="color: #FFD700; margin-bottom: 15px;">⚡ Tại sao vẫn quan trọng?</h4>
+<ul>
+<li><strong>Tính trực quan:</strong> Dễ dàng hình dung và debug</li>
+<li><strong>Stable sorting:</strong> Giữ nguyên thứ tự các phần tử bằng nhau</li>
+<li><strong>Nền tảng lý thuyết:</strong> Giúp hiểu về complexity analysis</li>
+<li><strong>Optimized variants:</strong> Cơ sở cho các thuật toán cải tiến</li>
+</ul>
+</div>
+<div style="background: rgba(76, 175, 80, 0.15); padding: 20px; border-radius: 10px;">
+<h4 style="color: #4caf50; margin-bottom: 15px;">🌟 Di sản</h4>
+<p>Bubble Sort đại diện cho bước đầu tiên trong lịch sử phát triển các thuật toán sắp xếp, mở đường cho những thuật toán hiệu quả hơn như Quick Sort và Merge Sort.</p>
+</div>
+</div>
+<div class="introduction">
+<h2>🎯 Bubble Sort - The Classic Sorting Algorithm</h2>
+<p><strong>Bubble Sort</strong> is one of the simplest sorting algorithms to understand and implement. It repeatedly compares adjacent elements and swaps them if they're in the wrong order.</p>
+<p>🏆 <strong>Key Characteristics:</strong></p>
+<ul>
+<li><strong>🔄 Comparison-based:</strong> Compares adjacent elements</li>
+<li><strong>🔃 In-place:</strong> Sorts without extra space</li>
+<li><strong>✅ Stable:</strong> Maintains relative order of equal elements</li>
+<li><strong>🎓 Educational:</strong> Great for learning sorting concepts</li>
+</ul>
+</div>
+<div class="grid-layout">
+<div class="example-box">
+<h3>✅ Advantages</h3>
+<ul>
+<li><strong>Simple Implementation:</strong> Easy to understand and code</li>
+<li><strong>In-place Sorting:</strong> O(1) extra space</li>
+<li><strong>Stable Algorithm:</strong> Preserves order of equal elements</li>
+<li><strong>Adaptive:</strong> Performs better on nearly sorted arrays</li>
+<li><strong>Educational Value:</strong> Great for teaching sorting concepts</li>
+</ul>
+</div>
+<div class="example-box">
+<h3>❌ Disadvantages</h3>
+<ul>
+<li><strong>Poor Performance:</strong> O(n²) time complexity</li>
+<li><strong>Not Practical:</strong> Too slow for large datasets</li>
+<li><strong>Many Comparisons:</strong> Always compares adjacent elements</li>
+<li><strong>Many Swaps:</strong> Can perform up to n²/2 swaps</li>
+</ul>
+</div>
+</div>
+<div class="visualization-area">
+<h3>📊 How Bubble Sort Works</h3>
+<p style="text-align: center; margin-bottom: 20px;">
+                    Larger elements "bubble up" to their correct positions, like air bubbles rising in water.
+                </p>
+<div class="array-container" id="demoArray">
+<div class="bar" style="height: 64px;">64</div>
+<div class="bar" style="height: 34px;">34</div>
+<div class="bar" style="height: 25px;">25</div>
+<div class="bar" style="height: 12px;">12</div>
+<div class="bar" style="height: 22px;">22</div>
+<div class="bar" style="height: 11px;">11</div>
+<div class="bar" style="height: 90px;">90</div>
+</div>
+<p style="text-align: center; color: #95a5a6;">
+                    Initial array: [64, 34, 25, 12, 22, 11, 90]<br/>
+                    The algorithm will compare adjacent pairs and swap if needed
+                </p>
+</div>
+</div></div><div class="info-sec"><div class="lesson-section" id="algorithm">
+<div class="theory-section">
+<h2>⚙️ Bubble Sort Algorithm</h2>
+<div class="example-box">
+<h3>🔄 Algorithm Steps</h3>
+<ol>
+<li><strong>Pass 1:</strong> Compare adjacent elements, swap if left &gt; right</li>
+<li><strong>Bubble Up:</strong> Largest element moves to the end</li>
+<li><strong>Pass 2:</strong> Repeat for remaining n-1 elements</li>
+<li><strong>Continue:</strong> Until no swaps are needed</li>
+<li><strong>Complete:</strong> Array is sorted</li>
+</ol>
+</div>
+<div class="code-block">
+// Basic Bubble Sort Implementation
+void bubbleSort(int arr[], int n) {
+    for (int i = 0; i &lt; n - 1; i++) {
+        // Last i elements are already sorted
+        for (int j = 0; j &lt; n - i - 1; j++) {
+            // Compare adjacent elements
+            if (arr[j] &gt; arr[j + 1]) {
+                // Swap if they're in wrong order
+                swap(arr[j], arr[j + 1]);
+            }
+        }
+    }
+}
+                </div>
+<div class="grid-layout">
+<div class="complexity-box">
+<h4>🔍 Detailed Analysis</h4>
+<p><strong>Outer Loop:</strong> Runs n-1 times</p>
+<p><strong>Inner Loop:</strong> Runs (n-1), (n-2), ..., 1 times</p>
+<p><strong>Total Comparisons:</strong></p>
+<div style="text-align: center; margin: 15px 0; font-size: 1.1em;">
+                            $(n-1) + (n-2) + ... + 1 = \frac{n(n-1)}{2}$
+                        </div>
+<p><strong>Therefore:</strong> O(n²) comparisons</p>
+</div>
+<div class="complexity-box">
+<h4>🎯 Pass-by-Pass Breakdown</h4>
+<p><strong>Pass 1:</strong> n-1 comparisons, largest element moves to end</p>
+<p><strong>Pass 2:</strong> n-2 comparisons, second largest bubbles up</p>
+<p><strong>Pass k:</strong> n-k comparisons, kth largest in position</p>
+<p><strong>Result:</strong> Each pass places one element correctly</p>
+</div>
+</div>
+<div class="example-box">
+<h3>📝 Trace Example: [64, 34, 25, 12, 22, 11, 90]</h3>
+<div class="code-block">
+Pass 1: [64,34,25,12,22,11,90] → [34,64,25,12,22,11,90] → [34,25,64,12,22,11,90] 
+        → [34,25,12,64,22,11,90] → [34,25,12,22,64,11,90] → [34,25,12,22,11,64,90] 
+        → [34,25,12,22,11,64,90] (90 is in place)
+
+Pass 2: [34,25,12,22,11,64] → [25,34,12,22,11,64] → [25,12,34,22,11,64] 
+        → [25,12,22,34,11,64] → [25,12,22,11,34,64] (64 is in place)
+
+Pass 3: [25,12,22,11,34] → [12,25,22,11,34] → [12,22,25,11,34] 
+        → [12,22,11,25,34] (34 is in place)
+
+... continues until sorted
+                    </div>
+</div>
+</div>
+</div></div><div class="info-sec"><div class="lesson-section" id="complexity">
+<div class="theory-section">
+<h2>⚡ Complexity Analysis</h2>
+<div class="grid-layout">
+<div class="complexity-box">
+<h3>⏱️ Time Complexity</h3>
+<div style="text-align: center; margin: 20px 0;">
+<div style="font-size: 1.5em; margin: 10px 0;">
+<strong>Best Case:</strong> $\Omega(n)$
+                            </div>
+<p>Array is already sorted - optimized version</p>
+<div style="font-size: 1.5em; margin: 10px 0;">
+<strong>Average Case:</strong> $\Theta(n^2)$
+                            </div>
+<p>Random order elements</p>
+<div style="font-size: 1.5em; margin: 10px 0;">
+<strong>Worst Case:</strong> $\O(n^2)$
+                            </div>
+<p>Array sorted in reverse order</p>
+</div>
+</div>
+<div class="complexity-box">
+<h3>💾 Space Complexity</h3>
+<div style="text-align: center; margin: 20px 0;">
+<div style="font-size: 1.5em; margin: 10px 0;">
+<strong>Space:</strong> $\O(1)$
+                            </div>
+<p>In-place sorting algorithm</p>
+<p>Only uses constant extra space for variables</p>
+</div>
+</div>
+</div>
+<div class="example-box">
+<h3>🔢 Mathematical Analysis</h3>
+<p><strong>Number of Comparisons:</strong></p>
+<div style="text-align: center; margin: 15px 0; font-size: 1.1em;">
+                        $\sum_{i=1}^{n-1} i = \frac{n(n-1)}{2} = \frac{n^2 - n}{2}$
+                    </div>
+<p><strong>Number of Swaps (Worst Case):</strong></p>
+<div style="text-align: center; margin: 15px 0; font-size: 1.1em;">
+                        Same as comparisons: $\frac{n(n-1)}{2}$
+                    </div>
+<p><strong>For large n:</strong> Dominated by n² term, hence O(n²)</p>
+</div>
+<div class="algorithm-stats">
+<div class="stat-item">
+<div class="stat-value">O(n²)</div>
+<div class="stat-label">Time Complexity</div>
+</div>
+<div class="stat-item">
+<div class="stat-value">O(1)</div>
+<div class="stat-label">Space Complexity</div>
+</div>
+<div class="stat-item">
+<div class="stat-value">Yes</div>
+<div class="stat-label">Stable</div>
+</div>
+<div class="stat-item">
+<div class="stat-value">Yes</div>
+<div class="stat-label">In-place</div>
+</div>
+</div>
+</div>
+</div></div><div class="info-sec"><div class="lesson-section" id="comparison">
+<div class="theory-section">
+<h2>🔄 Bubble Sort vs Other Algorithms</h2>
+<div class="comparison-table" style="overflow-x: auto; margin: 25px 0;">
+<table style="width: 100%; border-collapse: collapse; background: rgba(255, 255, 255, 0.1); border-radius: 10px; overflow: hidden;">
+<tr style="background: rgba(0, 0, 0, 0.3);">
+<th style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1); color: #2ecc71;">Algorithm</th>
+<th style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">Best Case</th>
+<th style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">Average Case</th>
+<th style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">Worst Case</th>
+<th style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">Space</th>
+<th style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">Stable</th>
+</tr>
+<tr>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1); font-weight: bold;">Bubble Sort</td>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">O(n)</td>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">O(n²)</td>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">O(n²)</td>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">O(1)</td>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">Yes</td>
+</tr>
+<tr>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">Selection Sort</td>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">O(n²)</td>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">O(n²)</td>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">O(n²)</td>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">O(1)</td>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">No</td>
+</tr>
+<tr>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">Insertion Sort</td>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">O(n)</td>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">O(n²)</td>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">O(n²)</td>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">O(1)</td>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">Yes</td>
+</tr>
+<tr>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">Merge Sort</td>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">O(n log n)</td>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">O(n log n)</td>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">O(n log n)</td>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">O(n)</td>
+<td style="padding: 15px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">Yes</td>
+</tr>
+<tr>
+<td style="padding: 15px;">Quick Sort</td>
+<td style="padding: 15px;">O(n log n)</td>
+<td style="padding: 15px;">O(n log n)</td>
+<td style="padding: 15px;">O(n²)</td>
+<td style="padding: 15px;">O(log n)</td>
+<td style="padding: 15px;">No</td>
+</tr>
+</table>
+</div>
+<div class="grid-layout">
+<div class="example-box">
+<h3>📊 When to Use Bubble Sort</h3>
+<ul>
+<li><strong>Educational purposes:</strong> Teaching sorting concepts</li>
+<li><strong>Very small datasets:</strong> n &lt; 20</li>
+<li><strong>Nearly sorted data:</strong> With optimization</li>
+<li><strong>Simple implementation needed:</strong> Few lines of code</li>
+<li><strong>Memory is extremely limited:</strong> O(1) space</li>
+</ul>
+</div>
+<div class="example-box">
+<h3>🚫 When NOT to Use Bubble Sort</h3>
+<ul>
+<li><strong>Large datasets:</strong> n &gt; 100</li>
+<li><strong>Performance critical applications:</strong> Too slow</li>
+<li><strong>Production systems:</strong> Use efficient algorithms</li>
+<li><strong>Real-time systems:</strong> Unpredictable worst case</li>
+</ul>
+</div>
+</div>
+</div>
+</div></div><div class="info-sec"><div class="lesson-section" id="optimization">
+<div class="theory-section">
+<h2>🚀 Bubble Sort Optimizations</h2>
+<div class="example-box">
+<h3>💡 Optimization 1: Early Termination</h3>
+<p>If no swaps occur in a pass, the array is already sorted.</p>
+<div class="code-block">
+// Optimized Bubble Sort - Early termination
+void optimizedBubbleSort(int arr[], int n) {
+    for (int i = 0; i &lt; n - 1; i++) {
+        bool swapped = false;
+        
+        for (int j = 0; j &lt; n - i - 1; j++) {
+            if (arr[j] &gt; arr[j + 1]) {
+                swap(arr[j], arr[j + 1]);
+                swapped = true;
+            }
+        }
+        
+        // If no swapping occurred, array is sorted
+        if (!swapped) {
+            break;
+        }
+    }
+}
+                    </div>
+<p><strong>Improvement:</strong> Best case becomes O(n) instead of O(n²)</p>
+</div>
+<div class="example-box">
+<h3>🎯 Optimization 2: Cocktail Shaker Sort</h3>
+<p>Sort in both directions - bubbling largest up and smallest down.</p>
+<div class="code-block">
+// Cocktail Shaker Sort (Bidirectional Bubble Sort)
+void cocktailSort(int arr[], int n) {
+    bool swapped = true;
+    int start = 0;
+    int end = n - 1;
+    
+    while (swapped) {
+        swapped = false;
+        
+        // Forward pass
+        for (int i = start; i &lt; end; i++) {
+            if (arr[i] &gt; arr[i + 1]) {
+                swap(arr[i], arr[i + 1]);
+                swapped = true;
+            }
+        }
+        end--;
+        
+        if (!swapped) break;
+        swapped = false;
+        
+        // Backward pass
+        for (int i = end; i &gt; start; i--) {
+            if (arr[i] &lt; arr[i - 1]) {
+                swap(arr[i], arr[i - 1]);
+                swapped = true;
+            }
+        }
+        start++;
+    }
+}
+                    </div>
+<p><strong>Improvement:</strong> Better performance on certain input patterns</p>
+</div>
+<div class="grid-layout">
+<div class="complexity-box">
+<h4>📈 Performance Comparison</h4>
+<p><strong>Standard Bubble Sort:</strong></p>
+<ul>
+<li>Best: O(n²)</li>
+<li>Average: O(n²)</li>
+<li>Worst: O(n²)</li>
+</ul>
+<p><strong>Optimized Bubble Sort:</strong></p>
+<ul>
+<li>Best: O(n)</li>
+<li>Average: O(n²)</li>
+<li>Worst: O(n²)</li>
+</ul>
+</div>
+<div class="complexity-box">
+<h4>🎪 Real-world Applications</h4>
+<p>While bubble sort is rarely used in production:</p>
+<ul>
+<li><strong>GPU sorting:</strong> Simple parallel implementation</li>
+<li><strong>Embedded systems:</strong> Low memory requirements</li>
+<li><strong>Teaching:</strong> Algorithm visualization</li>
+<li><strong>Interview questions:</strong> Basic sorting understanding</li>
+</ul>
+</div>
+</div>
+</div>
+</div></div><div class="info-sec"><h2>🎬 Video tham khảo</h2><ul class="lesson-links"><li><a href="https://www.youtube.com/watch?v=RT-hUXUWQ2I" target="_blank" rel="noopener noreferrer">↗ Bubble Sort - CS50 Shorts</a></li><li><a href="https://www.youtube.com/watch?v=Cq7SMsQBEUw" target="_blank" rel="noopener noreferrer">↗ Bubble Sort</a></li><li><a href="https://www.youtube.com/watch?v=kgBjXUE_Nwc" target="_blank" rel="noopener noreferrer">↗ Getting Sorted & Big O Notation - Computerphile</a></li></ul></div>
+      </div>
+    </aside>
+  </main>
+
+<script>
+
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                packages: {'[+]': ['ams', 'newcommand', 'mathtools', 'bm']},
+                macros: {
+                    O: ['\\mathcal{O}'],
+                    Theta: ['\\Theta'],
+                    Omega: ['\\Omega']
+                }
+            }
+        };
+    
+        function stepForward() {
+            if (typeof nextStep === 'function') return nextStep();
+            if (typeof bubbleSortStep === 'function') return bubbleSortStep();
+            if (typeof startSorting === 'function') return startSorting();
+        }
+
+    
+</script>
+<script>
+
+        // Global variables for visualization
+        let sortingArray = [];
+        let isAnimating = false;
+        let isPaused = false;
+        let currentI = 0;
+        let currentJ = 0;
+        let animationSpeed = 500;
+        let stats = {
+            comparisons: 0,
+            swaps: 0,
+            currentPass: 0,
+            arrayAccesses: 0
+        };
+
+        // Show/hide sections
+        function showSection(sectionId) {
+            const sections = document.querySelectorAll('.lesson-section');
+            sections.forEach(section => section.classList.remove('active'));
+            
+            const buttons = document.querySelectorAll('.nav-button');
+            buttons.forEach(button => button.classList.remove('active'));
+            
+            document.getElementById(sectionId).classList.add('active');
+            event.target.classList.add('active');
+
+            if (sectionId === 'visualization') {
+                generateRandomArray();
+            }
+        }
+
+        // Update array size display
+        function updateArraySize() {
+            const size = document.getElementById('arraySize').value;
+            document.getElementById('arraySizeValue').textContent = size;
+            generateRandomArray();
+        }
+
+        // Update animation speed
+        function updateSpeed() {
+            const speed = document.getElementById('animationSpeed').value;
+            const speeds = ['Very Slow', 'Slow', 'Medium', 'Fast', 'Very Fast'];
+            const delays = [1000, 750, 500, 250, 100];
+            
+            document.getElementById('speedValue').textContent = speeds[speed - 1];
+            animationSpeed = delays[speed - 1];
+        }
+
+        // Generate arrays
+        function generateRandomArray() {
+            const size = parseInt(document.getElementById('arraySize').value);
+            sortingArray = [];
+            
+            for (let i = 0; i < size; i++) {
+                sortingArray.push(Math.floor(Math.random() * 200) + 10);
+            }
+            
+            renderArray();
+            resetStats();
+            logMessage('Generated random array: [' + sortingArray.join(', ') + ']');
+        }
+
+        function generateSortedArray() {
+            const size = parseInt(document.getElementById('arraySize').value);
+            sortingArray = [];
+            
+            for (let i = 0; i < size; i++) {
+                sortingArray.push((i + 1) * 15 + 10);
+            }
+            
+            renderArray();
+            resetStats();
+            logMessage('Generated sorted array: [' + sortingArray.join(', ') + ']');
+        }
+
+        function generateReversedArray() {
+            const size = parseInt(document.getElementById('arraySize').value);
+            sortingArray = [];
+            
+            for (let i = size; i > 0; i--) {
+                sortingArray.push(i * 15 + 10);
+            }
+            
+            renderArray();
+            resetStats();
+            logMessage('Generated reverse sorted array: [' + sortingArray.join(', ') + ']');
+        }
+
+        // Render array visualization
+        function renderArray() {
+            const container = document.getElementById('sortingArray');
+            container.innerHTML = '';
+            
+            const maxValue = Math.max(...sortingArray);
+            const maxHeight = 250;
+            
+            sortingArray.forEach((value, index) => {
+                const bar = document.createElement('div');
+                bar.className = 'bar';
+                bar.style.height = `${(value / maxValue) * maxHeight}px`;
+                bar.textContent = value;
+                bar.id = `bar-${index}`;
+                container.appendChild(bar);
+            });
+        }
+
+        // Reset statistics
+        function resetStats() {
+            stats = {
+                comparisons: 0,
+                swaps: 0,
+                currentPass: 0,
+                arrayAccesses: 0
+            };
+            updateStatsDisplay();
+        }
+
+        // Update statistics display
+        function updateStatsDisplay() {
+            document.getElementById('comparisons').textContent = stats.comparisons;
+            document.getElementById('swaps').textContent = stats.swaps;
+            document.getElementById('currentPass').textContent = stats.currentPass;
+            document.getElementById('arrayAccesses').textContent = stats.arrayAccesses;
+        }
+
+        // Highlight bars
+        function highlightBars(indices, className = 'comparing') {
+            // Remove all highlights
+            document.querySelectorAll('.bar').forEach(bar => {
+                bar.classList.remove('comparing', 'swapping', 'current-pass');
+            });
+            
+            // Add new highlights
+            indices.forEach(index => {
+                const bar = document.getElementById(`bar-${index}`);
+                if (bar) bar.classList.add(className);
+            });
+        }
+
+        // Swap animation
+        async function animateSwap(i, j) {
+            return new Promise(resolve => {
+                highlightBars([i, j], 'swapping');
+                
+                setTimeout(() => {
+                    // Swap array elements
+                    [sortingArray[i], sortingArray[j]] = [sortingArray[j], sortingArray[i]];
+                    
+                    // Re-render array
+                    renderArray();
+                    
+                    // Update stats
+                    stats.swaps++;
+                    stats.arrayAccesses += 4; // 2 reads + 2 writes
+                    updateStatsDisplay();
+                    
+                    resolve();
+                }, animationSpeed / 2);
+            });
+        }
+
+        // Main sorting animation
+        async function bubbleSortAnimation() {
+            const n = sortingArray.length;
+            let swapped;
+            
+            for (let i = 0; i < n - 1 && !isPaused; i++) {
+                swapped = false;
+                stats.currentPass = i + 1;
+                updateStatsDisplay();
+                
+                document.getElementById('passIndicator').textContent = 
+                    `Pass ${i + 1}: Bubbling up the ${getOrdinal(i + 1)} largest element`;
+                
+                logMessage(`Starting pass ${i + 1}`);
+                
+                for (let j = 0; j < n - i - 1 && !isPaused; j++) {
+                    // Highlight comparison
+                    highlightBars([j, j + 1], 'comparing');
+                    
+                    // Update stats
+                    stats.comparisons++;
+                    stats.arrayAccesses += 2; // 2 reads for comparison
+                    updateStatsDisplay();
+                    
+                    logMessage(`Comparing ${sortingArray[j]} and ${sortingArray[j + 1]}`);
+                    
+                    await new Promise(resolve => setTimeout(resolve, animationSpeed));
+                    
+                    if (sortingArray[j] > sortingArray[j + 1]) {
+                        logMessage(`${sortingArray[j]} > ${sortingArray[j + 1]}, swapping...`);
+                        await animateSwap(j, j + 1);
+                        swapped = true;
+                    } else {
+                        logMessage(`${sortingArray[j]} ≤ ${sortingArray[j + 1]}, no swap needed`);
+                    }
+                }
+                
+                // Mark sorted elements
+                markSorted(n - i - 1);
+                
+                // Early termination optimization
+                if (!swapped) {
+                    logMessage('No swaps in this pass - array is sorted!');
+                    break;
+                }
+            }
+            
+            // Mark all as sorted
+            for (let k = 0; k < n; k++) {
+                markSorted(k);
+            }
+            
+            document.getElementById('passIndicator').textContent = 
+                '✅ Sorting complete! Array is now sorted.';
+            
+            logMessage('🎉 Bubble sort completed!');
+            
+            // Re-enable controls
+            isAnimating = false;
+            document.getElementById('sortButton').disabled = false;
+            document.getElementById('pauseButton').disabled = true;
+            document.getElementById('resetButton').disabled = false;
+            document.getElementById('stepButton').disabled = true;
+            document.getElementById('finishButton').disabled = true;
+        }
+
+        // Mark element as sorted
+        function markSorted(index) {
+            const bar = document.getElementById(`bar-${index}`);
+            if (bar) {
+                bar.classList.remove('comparing', 'swapping');
+                bar.classList.add('sorted');
+            }
+        }
+
+        // Get ordinal number
+        function getOrdinal(num) {
+            const suffixes = ['th', 'st', 'nd', 'rd'];
+            const v = num % 100;
+            return num + (suffixes[(v - 20) % 10] || suffixes[v] || suffixes[0]);
+        }
+
+        // Control functions
+        function startSorting() {
+            if (!isAnimating) {
+                isAnimating = true;
+                isPaused = false;
+                
+                document.getElementById('sortButton').disabled = true;
+                document.getElementById('pauseButton').disabled = false;
+                document.getElementById('resetButton').disabled = true;
+                document.getElementById('stepButton').disabled = true;
+                document.getElementById('finishButton').disabled = false;
+                
+                bubbleSortAnimation();
+            }
+        }
+
+        function pauseSorting() {
+            isPaused = true;
+            isAnimating = false;
+            
+            document.getElementById('sortButton').disabled = false;
+            document.getElementById('pauseButton').disabled = true;
+            document.getElementById('stepButton').disabled = false;
+        }
+
+        function resetArray() {
+            isPaused = true;
+            isAnimating = false;
+            currentI = 0;
+            currentJ = 0;
+            
+            generateRandomArray();
+            
+            document.getElementById('sortButton').disabled = false;
+            document.getElementById('pauseButton').disabled = true;
+            document.getElementById('resetButton').disabled = false;
+            document.getElementById('stepButton').disabled = true;
+            document.getElementById('finishButton').disabled = true;
+            
+            document.getElementById('passIndicator').textContent = 
+                'Ready to sort! Click "Start Sorting" to begin';
+        }
+
+        function finishSorting() {
+            // Sort instantly without animation
+            sortingArray.sort((a, b) => a - b);
+            renderArray();
+            
+            // Mark all as sorted
+            for (let i = 0; i < sortingArray.length; i++) {
+                markSorted(i);
+            }
+            
+            document.getElementById('passIndicator').textContent = 
+                '⚡ Sorting completed instantly!';
+            
+            logMessage('⚡ Sorting finished instantly');
+            
+            // Reset controls
+            isAnimating = false;
+            isPaused = false;
+            document.getElementById('sortButton').disabled = false;
+            document.getElementById('pauseButton').disabled = true;
+            document.getElementById('resetButton').disabled = false;
+            document.getElementById('stepButton').disabled = true;
+            document.getElementById('finishButton').disabled = true;
+        }
+
+        // Log messages
+        function logMessage(message) {
+            const log = document.getElementById('algorithmLog');
+            const timestamp = new Date().toLocaleTimeString();
+            log.innerHTML += `<br>[${timestamp}] ${message}`;
+            log.scrollTop = log.scrollHeight;
+        }
+
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            generateRandomArray();
+            updateSpeed();
+        });
+    
+</script>
+  <script src="lab-shell.js"></script>
+</body>
+</html>
